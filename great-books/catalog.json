@@ -1,0 +1,2218 @@
+{
+  "https://standardebooks.org/ebooks/aeschylus/agamemnon/gilbert-murray": {
+    "title": "Agamemnon",
+    "author": "Aeschylus",
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/aeschylus/agamemnon/gilbert-murray",
+    "sha256": "80d418026355358471ce49b55e21536de0f134b97cd277ddd808f2381d7979be",
+    "bytes": 507001,
+    "sections": 10,
+    "file": "epub/aeschylus_agamemnon_gilbert-murray.epub",
+    "entries": [
+      [
+        5,
+        "Agamemnon"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1": {
+    "title": "The Declaration of Independence of the United States of America",
+    "author": "Thomas Jefferson",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1",
+    "sha256": "f9bdcd2a6d3e8008f0a970a545abad2de48f55de8bf12a44c44ee6e42ec2d29c",
+    "bytes": 2444217,
+    "sections": 7,
+    "file": "epub/pg1.epub",
+    "entries": [
+      [
+        43,
+        "Declaration of Independence"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/100": {
+    "title": "The Complete Works of William Shakespeare",
+    "author": "William Shakespeare",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/100",
+    "sha256": "0e476e231294635c89e609632446341633509e39dcbdc4dc35952e2de4177fd0",
+    "bytes": 2880151,
+    "sections": 278,
+    "file": "epub/pg100.epub",
+    "entries": [
+      [
+        26,
+        "The First Part of King Henry the Sixth"
+      ],
+      [
+        26,
+        "The Second Part of King Henry the Sixth"
+      ],
+      [
+        26,
+        "The Third Part of King Henry the Sixth"
+      ],
+      [
+        26,
+        "The Tragedy of Richard the Third"
+      ],
+      [
+        26,
+        "The Comedy of Errors"
+      ],
+      [
+        26,
+        "Titus Andronicus"
+      ],
+      [
+        26,
+        "The Taming of the Shrew"
+      ],
+      [
+        26,
+        "The Two Gentlemen of Verona"
+      ],
+      [
+        26,
+        "Love's Labour's Lost"
+      ],
+      [
+        26,
+        "Romeo and Juliet"
+      ],
+      [
+        26,
+        "The Tragedy of King Richard the Second"
+      ],
+      [
+        26,
+        "A Midsummer Night's Dream"
+      ],
+      [
+        26,
+        "The Life and Death of King John"
+      ],
+      [
+        26,
+        "The Merchant of Venice"
+      ],
+      [
+        26,
+        "The First Part of King Henry the Fourth"
+      ],
+      [
+        26,
+        "The Second Part of King Henry the Fourth"
+      ],
+      [
+        26,
+        "Much Ado About Nothing"
+      ],
+      [
+        26,
+        "The Life of King Henry the Fifth"
+      ],
+      [
+        26,
+        "Julius Caesar"
+      ],
+      [
+        26,
+        "As You Like It"
+      ],
+      [
+        27,
+        "Twelfth Night; or, What You Will"
+      ],
+      [
+        27,
+        "The Tragedy of Hamlet, Prince of Denmark"
+      ],
+      [
+        27,
+        "The Merry Wives of Windsor"
+      ],
+      [
+        27,
+        "Troilus and Cressida"
+      ],
+      [
+        27,
+        "All's Well That Ends Well"
+      ],
+      [
+        27,
+        "Measure for Measure"
+      ],
+      [
+        27,
+        "Othello, the Moor of Venice"
+      ],
+      [
+        27,
+        "King Lear"
+      ],
+      [
+        27,
+        "Macbeth"
+      ],
+      [
+        27,
+        "Antony and Cleopatra"
+      ],
+      [
+        27,
+        "Coriolanus"
+      ],
+      [
+        27,
+        "Timon of Athens"
+      ],
+      [
+        27,
+        "Pericles, Prince of Tyre"
+      ],
+      [
+        27,
+        "Cymbeline"
+      ],
+      [
+        27,
+        "The Winter's Tale"
+      ],
+      [
+        27,
+        "The Tempest"
+      ],
+      [
+        27,
+        "The Famous History of the Life of King Henry the Eighth"
+      ],
+      [
+        27,
+        "Sonnets"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/10357": {
+    "title": "Life of Johnson, Volume 4 / 1780-1784",
+    "author": "James Boswell",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/10357",
+    "sha256": "977dd8085b9589db8abb126fc39679d97b8e0ff7a92fb8991e3a2e8c4374de32",
+    "bytes": 595469,
+    "sections": 13,
+    "file": "epub/pg10357.epub",
+    "entries": [
+      [
+        44,
+        "The Life of Samuel Johnson, LL.D."
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/10615": {
+    "title": "An Essay Concerning Humane Understanding, Volume 1 / MDCXC, Based on the 2nd Edition, Books 1 and 2",
+    "author": "John Locke",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/10615",
+    "sha256": "2e7c7623a859099f15557320af8c21b359db317c312af5fcef59e53459144448",
+    "bytes": 540739,
+    "sections": 44,
+    "file": "epub/pg10615.epub",
+    "entries": [
+      [
+        35,
+        "An Essay Concerning Human Understanding"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/10616": {
+    "title": "An Essay Concerning Humane Understanding, Volume 2 / MDCXC, Based on the 2nd Edition, Books 3 and 4",
+    "author": "John Locke",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/10616",
+    "sha256": "6ee1e8d022a956304bb082ac3d19b47e881691a787bdd22d077abab5cf074f5a",
+    "bytes": 349779,
+    "sections": 6,
+    "file": "epub/pg10616.epub",
+    "entries": [
+      [
+        35,
+        "An Essay Concerning Human Understanding"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1079": {
+    "title": "The life and opinions of Tristram Shandy, gentleman",
+    "author": "Laurence Sterne",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1079",
+    "sha256": "b06437cc4eca44ac4f66bd6f741c69f1619dd63b47111cf9b292a43cfabc99a8",
+    "bytes": 1844395,
+    "sections": 9,
+    "file": "epub/pg1079.epub",
+    "entries": [
+      [
+        36,
+        "The Life and Opinions of Tristram Shandy, Gentleman"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/11224": {
+    "title": "Utilitarianism",
+    "author": "John Stuart Mill",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/11224",
+    "sha256": "21559ba20fb6d464de340aec6c2ac2a39963e447817a402abdf5a398f029f51f",
+    "bytes": 127609,
+    "sections": 4,
+    "file": "epub/pg11224.epub",
+    "entries": [
+      [
+        43,
+        "Utilitarianism"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1200": {
+    "title": "Gargantua and Pantagruel",
+    "author": "François Rabelais",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1200",
+    "sha256": "920cce3486f49f002c02eca0aa4b3480ef62eba50918ac664573a29660b998d3",
+    "bytes": 923485,
+    "sections": 44,
+    "file": "epub/pg1200.epub",
+    "entries": [
+      [
+        24,
+        "Gargantua and Pantagruel"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1228": {
+    "title": "On the Origin of Species By Means of Natural Selection / Or, the Preservation of Favoured Races in the Struggle for Life",
+    "author": "Charles Darwin",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1228",
+    "sha256": "49bb913c0d267c786846805ce8b90a2e92bc4b2ee7cc0ab9492821bd85c6819b",
+    "bytes": 610265,
+    "sections": 19,
+    "file": "epub/pg1228.epub",
+    "entries": [
+      [
+        49,
+        "The Origin of Species by Means of Natural Selection"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1232": {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1232",
+    "sha256": "0260d6165a1558ee2e94eb37d7f1ff0cf4e30b41e094d6ff1afb094950b1be88",
+    "bytes": 368446,
+    "sections": 38,
+    "file": "epub/pg1232.epub",
+    "entries": [
+      [
+        23,
+        "The Prince"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1404": {
+    "title": "The Federalist Papers",
+    "author": "Alexander Hamilton, John Jay, James Madison",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1404",
+    "sha256": "9f559bd414cd6ed2545a11f7d355d7b001f2dc197c04f91e8e4f754841c047a3",
+    "bytes": 497918,
+    "sections": 11,
+    "file": "epub/pg1404.epub",
+    "entries": [
+      [
+        43,
+        "The Federalist"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/14484": {
+    "title": "The Seven Plays in English Verse",
+    "author": "Sophocles",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/14484",
+    "sha256": "9c3283697b509ba278ed599af404992fea3d1fd78464e33e5e680870c5726287",
+    "bytes": 353131,
+    "sections": 8,
+    "file": "epub/pg14484.epub",
+    "entries": [
+      [
+        5,
+        "Oedipus the King"
+      ],
+      [
+        5,
+        "Oedipus at Colonus"
+      ],
+      [
+        5,
+        "Antigone"
+      ],
+      [
+        5,
+        "Ajax"
+      ],
+      [
+        5,
+        "Electra"
+      ],
+      [
+        5,
+        "The Trachiniae"
+      ],
+      [
+        5,
+        "Philoctetes"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/14725": {
+    "title": "Treatise on light",
+    "author": "Christiaan Huygens",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/14725",
+    "sha256": "4b5617140f4d48593956f0dd8afbb240067cec1675fe9e9e077dd84afdeede7c",
+    "bytes": 1982210,
+    "sections": 4,
+    "file": "epub/pg14725.epub",
+    "entries": [
+      [
+        34,
+        "Treatise on Light"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1497": {
+    "title": "The Republic",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1497",
+    "sha256": "8c8bf2ed9bff65aaf226bf5db3879eb378a26e72489bd28666abc01c02f2a0c2",
+    "bytes": 619155,
+    "sections": 17,
+    "file": "epub/pg1497.epub",
+    "entries": [
+      [
+        7,
+        "The Republic"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/14986": {
+    "title": "Experimental Researches in Electricity, Volume 1",
+    "author": "Michael Faraday",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/14986",
+    "sha256": "81d03a5feef35e382e16e47a88a698c526558df74be52cfa39c4cfc430369a44",
+    "bytes": 722738,
+    "sections": 14,
+    "file": "epub/pg14986.epub",
+    "entries": [
+      [
+        45,
+        "Experimental Researches in Electricity"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/15": {
+    "title": "Moby-Dick; or, The Whale",
+    "author": "Herman Melville",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/15",
+    "sha256": "cea44e4d66f04639b579ef20c15edf9bd873964827277902f74745a50c0f237b",
+    "bytes": 915673,
+    "sections": 139,
+    "file": "epub/pg15.epub",
+    "entries": [
+      [
+        48,
+        "Moby Dick; or, The Whale"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1571": {
+    "title": "Critias",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1571",
+    "sha256": "ad79016c9cc7b1c17cc70f497f8e005c8a22a046c4f3bb00ae9abee309cbd8c1",
+    "bytes": 78106,
+    "sections": 3,
+    "file": "epub/pg1571.epub",
+    "entries": [
+      [
+        7,
+        "Critias"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1572": {
+    "title": "Timaeus",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1572",
+    "sha256": "2b01893f754b060cbee8ce293275e27bc5b310cbbd70b3d8cd32f5948fd58606",
+    "bytes": 216288,
+    "sections": 5,
+    "file": "epub/pg1572.epub",
+    "entries": [
+      [
+        7,
+        "Timaeus"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1579": {
+    "title": "Lysis",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1579",
+    "sha256": "eea19631d5c1156817cd02f0ba90062958829c5ce5ea15765bc601938eb3e5c7",
+    "bytes": 83849,
+    "sections": 3,
+    "file": "epub/pg1579.epub",
+    "entries": [
+      [
+        7,
+        "Lysis"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1580": {
+    "title": "Charmides",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1580",
+    "sha256": "01db35f2eb0f23233ba2734890ccb9ecd31d57d9c9e0dad0ce0b2150e4a188cb",
+    "bytes": 113948,
+    "sections": 3,
+    "file": "epub/pg1580.epub",
+    "entries": [
+      [
+        7,
+        "Charmides"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1584": {
+    "title": "Laches",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1584",
+    "sha256": "fb7e8962c59a725ab1bee55d5b380edd730b216793865f0880d6ff506006ff99",
+    "bytes": 81910,
+    "sections": 3,
+    "file": "epub/pg1584.epub",
+    "entries": [
+      [
+        7,
+        "Laches"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1591": {
+    "title": "Protagoras",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1591",
+    "sha256": "9bf1f512d469c5daf205b3e476da6012276b8db288d8cde0454e291aa8998e1d",
+    "bytes": 121329,
+    "sections": 3,
+    "file": "epub/pg1591.epub",
+    "entries": [
+      [
+        7,
+        "Protagoras"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1598": {
+    "title": "Euthydemus",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1598",
+    "sha256": "70707b200008cefc100b0ed4db2c31449bc1a3e8df5e5a0fc38bdc8f10fa6e31",
+    "bytes": 108967,
+    "sections": 3,
+    "file": "epub/pg1598.epub",
+    "entries": [
+      [
+        7,
+        "Euthydemus"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1600": {
+    "title": "Symposium",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1600",
+    "sha256": "37a6e8d7215547b09a546f2abe3267aaec1e6962f7e9d47c8e258cbde933bbc7",
+    "bytes": 139707,
+    "sections": 3,
+    "file": "epub/pg1600.epub",
+    "entries": [
+      [
+        7,
+        "Symposium"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1616": {
+    "title": "Cratylus",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1616",
+    "sha256": "07001c70ba669617845e97444061703acb8ebdf3927fede54bdb449add0fe10e",
+    "bytes": 166784,
+    "sections": 5,
+    "file": "epub/pg1616.epub",
+    "entries": [
+      [
+        7,
+        "Cratylus"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1635": {
+    "title": "Ion",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1635",
+    "sha256": "2e216a7d395ebbd0b4968e2cce1869f7bbfa8f41305aeefe2b45ca5135350884",
+    "bytes": 70975,
+    "sections": 3,
+    "file": "epub/pg1635.epub",
+    "entries": [
+      [
+        7,
+        "Ion"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1636": {
+    "title": "Phaedrus",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1636",
+    "sha256": "51fbf8207dde3949c56c9d0d23dfddd7482ddf9599efba4d7d70b2e9000a2dd0",
+    "bytes": 139871,
+    "sections": 4,
+    "file": "epub/pg1636.epub",
+    "entries": [
+      [
+        7,
+        "Phaedrus"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1642": {
+    "title": "Euthyphro",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1642",
+    "sha256": "36c56defe5bd5c2e9ef206d95a46f4ab45c413cdced4c2ed6a3918b572501b6c",
+    "bytes": 77998,
+    "sections": 3,
+    "file": "epub/pg1642.epub",
+    "entries": [
+      [
+        7,
+        "Euthyphro"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1643": {
+    "title": "Meno",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1643",
+    "sha256": "32278070c97b342e09e5a73091941e8ba66ef79a92b6ed0b95f551f20648d650",
+    "bytes": 102488,
+    "sections": 3,
+    "file": "epub/pg1643.epub",
+    "entries": [
+      [
+        7,
+        "Meno"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1656": {
+    "title": "Apology",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1656",
+    "sha256": "532b94a89d7d93238641ae143ffe6e56370dba0db8c30a2cdf937ba23c2fe189",
+    "bytes": 92413,
+    "sections": 5,
+    "file": "epub/pg1656.epub",
+    "entries": [
+      [
+        7,
+        "Apology"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1657": {
+    "title": "Crito",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1657",
+    "sha256": "888517a995d42393c38d9efe98f681e4aa7fabaa120c4e9462bcade3ece9d369",
+    "bytes": 71009,
+    "sections": 3,
+    "file": "epub/pg1657.epub",
+    "entries": [
+      [
+        7,
+        "Crito"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1658": {
+    "title": "Phaedo",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1658",
+    "sha256": "2f71689183975bef3b7fcbcb0480ed25f7aff8344010145957fc14218ea107b8",
+    "bytes": 144078,
+    "sections": 4,
+    "file": "epub/pg1658.epub",
+    "entries": [
+      [
+        7,
+        "Phaedo"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1672": {
+    "title": "Gorgias",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1672",
+    "sha256": "f3b37eef5d52f158afe6e1e914722c4950bcbe2badcf1ba5891198250b26c9f5",
+    "bytes": 174925,
+    "sections": 5,
+    "file": "epub/pg1672.epub",
+    "entries": [
+      [
+        7,
+        "Gorgias"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1687": {
+    "title": "Parmenides",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1687",
+    "sha256": "d3b2e565a61d2ae0d7502fb14b63617984319f855df10e5b5341f06a78e61dc3",
+    "bytes": 133729,
+    "sections": 4,
+    "file": "epub/pg1687.epub",
+    "entries": [
+      [
+        7,
+        "Parmenides"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1726": {
+    "title": "Theaetetus",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1726",
+    "sha256": "110165368f87ab5e0120ca5ae688243615f4ef93612138515b766bd9c0606f6e",
+    "bytes": 194851,
+    "sections": 5,
+    "file": "epub/pg1726.epub",
+    "entries": [
+      [
+        7,
+        "Theaetetus"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1727": {
+    "title": "The Odyssey / Rendered into English prose for the use of those who cannot read the original",
+    "author": "Homer",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1727",
+    "sha256": "cf63c3782cf1310afb873a23b99cd1bf9ff9484968e7f09c9a49031ed22efa4e",
+    "bytes": 445994,
+    "sections": 30,
+    "file": "epub/pg1727.epub",
+    "entries": [
+      [
+        4,
+        "The Odyssey"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1735": {
+    "title": "Sophist",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1735",
+    "sha256": "0ce5b053852a090ffb6ad68ce589a5c77136eb0d61cd4bd820099f58c16dcaf0",
+    "bytes": 152779,
+    "sections": 5,
+    "file": "epub/pg1735.epub",
+    "entries": [
+      [
+        7,
+        "Sophist"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1738": {
+    "title": "Statesman",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1738",
+    "sha256": "82ef83aa779a09aec6b174603a5be684f53d88fd9c4c785469a6ba7bada2c120",
+    "bytes": 153586,
+    "sections": 4,
+    "file": "epub/pg1738.epub",
+    "entries": [
+      [
+        7,
+        "Statesman"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1744": {
+    "title": "Philebus",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1744",
+    "sha256": "7268b3838152b81a36057e3753de34c99e7ebef4d9c0a53a6ed4d3ed6127856a",
+    "bytes": 149015,
+    "sections": 4,
+    "file": "epub/pg1744.epub",
+    "entries": [
+      [
+        7,
+        "Philebus"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1745": {
+    "title": "The Poetical Works of John Milton",
+    "author": "John Milton",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1745",
+    "sha256": "15a5754f25c8f50901f232e1d3ad96285fd6cdabf9b14763b0baa6eaf2341f9c",
+    "bytes": 482223,
+    "sections": 21,
+    "file": "epub/pg1745.epub",
+    "entries": [
+      [
+        32,
+        "On the Morning of Christ’s Nativity and The Hymn"
+      ],
+      [
+        32,
+        "A Paraphrase on Psalm 114"
+      ],
+      [
+        32,
+        "Psalm 136"
+      ],
+      [
+        32,
+        "The Passion"
+      ],
+      [
+        32,
+        "On Time"
+      ],
+      [
+        32,
+        "Upon the Circumcision"
+      ],
+      [
+        32,
+        "At a Solemn Musick"
+      ],
+      [
+        32,
+        "An Epitaph on the Marchioness of Winchester"
+      ],
+      [
+        32,
+        "Song on May Morning"
+      ],
+      [
+        32,
+        "On Shakespeare"
+      ],
+      [
+        32,
+        "On the University Carrier"
+      ],
+      [
+        32,
+        "Another on the Same (On the University Carrier)"
+      ],
+      [
+        32,
+        "L'Allegro"
+      ],
+      [
+        32,
+        "Il Penseroso"
+      ],
+      [
+        32,
+        "Arcades"
+      ],
+      [
+        32,
+        "Lycidas"
+      ],
+      [
+        32,
+        "Comus"
+      ],
+      [
+        32,
+        "On the Death of a Fair Infant"
+      ],
+      [
+        32,
+        "At a Vacation Exercise"
+      ],
+      [
+        32,
+        "The Fifth Ode of Horace"
+      ],
+      [
+        32,
+        "Sonnets (I, and VII—XIX)"
+      ],
+      [
+        32,
+        "On the New Forcers of Conscience"
+      ],
+      [
+        32,
+        "On the Lord General Fairfax at the Siege of Colchester"
+      ],
+      [
+        32,
+        "To the Lord General Cromwell"
+      ],
+      [
+        32,
+        "To Sir Henry Vane the Younger"
+      ],
+      [
+        32,
+        "To Mister Cyriack the Skinner upon his Blindness"
+      ],
+      [
+        32,
+        "Psalms (I—VIII & LXXX—LXXXVIII)"
+      ],
+      [
+        32,
+        "Paradise Lost"
+      ],
+      [
+        32,
+        "Samson Agonistes"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/1750": {
+    "title": "Laws",
+    "author": "Plato",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1750",
+    "sha256": "e4ebe8f1979196f7c0adaac646b048d7c0434169b428251df5269af684b0e7d1",
+    "bytes": 557280,
+    "sections": 10,
+    "file": "epub/pg1750.epub",
+    "entries": [
+      [
+        7,
+        "Laws"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/18269": {
+    "title": "Pascal's Pensées",
+    "author": "Blaise Pascal",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/18269",
+    "sha256": "a1f7e34b7aba0b01b766bb44552c98672037190f6eab9723e0622c229f396609",
+    "bytes": 379262,
+    "sections": 8,
+    "file": "epub/pg18269.epub",
+    "entries": [
+      [
+        33,
+        "Pensées"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/2199": {
+    "title": "The Iliad",
+    "author": "Homer",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/2199",
+    "sha256": "31b9961082bd9f8dc95746f1427df596c9174f1c40a7bb1cf24dd3dd2c524895",
+    "bytes": 549229,
+    "sections": 27,
+    "file": "epub/pg2199.epub",
+    "entries": [
+      [
+        4,
+        "The Iliad"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/22120": {
+    "title": "Chaucer's Works, Volume 4 — The Canterbury Tales",
+    "author": "Geoffrey Chaucer",
+    "rights": "Public domain in the USA.",
+    "language": "enm",
+    "identifier": "http://www.gutenberg.org/22120",
+    "sha256": "06f96b7f62b839b0b367a5ebb3faf89d9a71bec5b2fa25f528bf24aa336a3d8b",
+    "bytes": 1141785,
+    "sections": 20,
+    "file": "epub/pg22120.epub",
+    "entries": [
+      [
+        22,
+        "The Canterbury Tales"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/228": {
+    "title": "The Aeneid",
+    "author": "Virgil",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/228",
+    "sha256": "34710055b41ecee0b38142b071fd745510af7ae9023029fa262556c6145cc1e0",
+    "bytes": 343680,
+    "sections": 15,
+    "file": "epub/pg228.epub",
+    "entries": [
+      [
+        13,
+        "Aeneid"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/230": {
+    "title": "The Bucolics and Eclogues",
+    "author": "Virgil",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/230",
+    "sha256": "ddc936af0afe6e58efcf8c49831459a13859caec4c6d4e847adf964ea25be091",
+    "bytes": 95292,
+    "sections": 3,
+    "file": "epub/pg230.epub",
+    "entries": [
+      [
+        13,
+        "Eclogues"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/2300": {
+    "title": "The Descent of Man, and Selection in Relation to Sex",
+    "author": "Charles Darwin",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/2300",
+    "sha256": "96d52228fed0b7b594b5046591c12dc116bbfbc0cb429c7a00840e1379d82edf",
+    "bytes": 789580,
+    "sections": 27,
+    "file": "epub/pg2300.epub",
+    "entries": [
+      [
+        49,
+        "The Descent of Man, and Selection in Relation to Sex"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/232": {
+    "title": "The Georgics",
+    "author": "Virgil",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/232",
+    "sha256": "84eb2986263c5e5a87f13889b68fe1ba5662b0dc54b948c86bd8b4366446e842",
+    "bytes": 119655,
+    "sections": 3,
+    "file": "epub/pg232.epub",
+    "entries": [
+      [
+        13,
+        "Georgics"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/2434": {
+    "title": "New Atlantis",
+    "author": "Francis Bacon",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/2434",
+    "sha256": "b44a969c2bc833f2f7a8dc9aecf36ae619cdc50761b635eec2fd0c6ed38d5c9e",
+    "bytes": 110512,
+    "sections": 3,
+    "file": "epub/pg2434.epub",
+    "entries": [
+      [
+        30,
+        "New Atlantis"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/2456": {
+    "title": "The History of Herodotus — Volume 2",
+    "author": "Herodotus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/2456",
+    "sha256": "42d642a864ddb32d07ab53e3b7d4832af7f3488c759578ecf4219feb35d701d5",
+    "bytes": 410957,
+    "sections": 9,
+    "file": "epub/pg2456.epub",
+    "entries": [
+      [
+        6,
+        "The History"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/257": {
+    "title": "Troilus and Criseyde",
+    "author": "Geoffrey Chaucer",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/257",
+    "sha256": "a5bd33b235b3b8d957aa13b107d17de9b1086f4ad15453498ea861a7f3aad251",
+    "bytes": 229012,
+    "sections": 5,
+    "file": "epub/pg257.epub",
+    "entries": [
+      [
+        22,
+        "Troilus and Criseyde"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/25717": {
+    "title": "The History of the Decline and Fall of the Roman Empire / Table of Contents with links in the HTML file to the two Project Gutenberg editions (12 volumes)",
+    "author": "Edward Gibbon",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/25717",
+    "sha256": "eecce775995e226d671518afdc09e0e9ff4847e6a9ef328572fd0a6b3ef3a6fe",
+    "bytes": 4678454,
+    "sections": 304,
+    "file": "epub/pg25717.epub",
+    "entries": [
+      [
+        40,
+        "The Decline and Fall of the Roman Empire (Part 1)"
+      ],
+      [
+        41,
+        "The Decline and Fall of the Roman Empire (Part 2)"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/2600": {
+    "title": "War and Peace",
+    "author": "graf Leo Tolstoy",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/2600",
+    "sha256": "c856e9e16693084763aa3fd68f1b1b6dbc41123db6c1e5bb48af78302f2f921e",
+    "bytes": 1832425,
+    "sections": 368,
+    "file": "epub/pg2600.epub",
+    "entries": [
+      [
+        51,
+        "War and Peace"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/2680": {
+    "title": "Meditations",
+    "author": "Emperor of Rome Marcus Aurelius",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/2680",
+    "sha256": "62c71326bea242893ce8c3ce54bdf5fad3989a827a1462ec03f7dadf8bf5bc89",
+    "bytes": 454997,
+    "sections": 19,
+    "file": "epub/pg2680.epub",
+    "entries": [
+      [
+        12,
+        "The Meditations"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/2707": {
+    "title": "The History of Herodotus — Volume 1",
+    "author": "Herodotus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/2707",
+    "sha256": "196c49d8ee0904c7cc18494bbaca9a79c96a29440666450e22d0e8ab67ee019a",
+    "bytes": 435870,
+    "sections": 8,
+    "file": "epub/pg2707.epub",
+    "entries": [
+      [
+        6,
+        "The History"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/28054": {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoyevsky",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/28054",
+    "sha256": "22870fe27580ab54c4861651e577eea9547b426702f4257c510f22bd4f0ba0a6",
+    "bytes": 1163374,
+    "sections": 104,
+    "file": "epub/pg28054.epub",
+    "entries": [
+      [
+        52,
+        "The Brothers Karamazov"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/3013": {
+    "title": "The Birds",
+    "author": "Aristophanes",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/3013",
+    "sha256": "189e5266c7a250041d11be322eebfd03f9120bbcfa7b586e6d3a47284c1785a3",
+    "bytes": 119887,
+    "sections": 3,
+    "file": "epub/pg3013.epub",
+    "entries": [
+      [
+        5,
+        "The Birds"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/30775": {
+    "title": "Elements of Chemistry, / In a New Systematic Order, Containing all the Modern Discoveries",
+    "author": "Antoine Laurent Lavoisier",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/30775",
+    "sha256": "e6cecb06adbe4f76d1c804226e10c916fc544f4b0f7985228196ab4a9399d13b",
+    "bytes": 10195657,
+    "sections": 35,
+    "file": "epub/pg30775.epub",
+    "entries": [
+      [
+        45,
+        "Elements of Chemistry"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/3207": {
+    "title": "Leviathan",
+    "author": "Thomas Hobbes",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/3207",
+    "sha256": "a6ccaf6bea85d46d118a5e05b0b741746027b42ec1d8c703286cecde920fa219",
+    "bytes": 861317,
+    "sections": 53,
+    "file": "epub/pg3207.epub",
+    "entries": [
+      [
+        23,
+        "Leviathan"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/3296": {
+    "title": "The Confessions of St. Augustine",
+    "author": "Saint of Hippo Augustine",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/3296",
+    "sha256": "dac11bf1457591984bf5814a35e17375e3e0de2a625e692e7a1664478f427ed5",
+    "bytes": 458088,
+    "sections": 6,
+    "file": "epub/pg3296.epub",
+    "entries": [
+      [
+        18,
+        "The Confessions"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/3300": {
+    "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+    "author": "Adam Smith",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/3300",
+    "sha256": "52c8c5b9cc2b18d1edc87a326b76f0d8aee568932995d407083b394aaa9165ab",
+    "bytes": 947727,
+    "sections": 39,
+    "file": "epub/pg3300.epub",
+    "entries": [
+      [
+        39,
+        "An Inquiry into the Nature and Causes of the Wealth of Nations"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/33504": {
+    "title": "Opticks",
+    "author": "Isaac Newton",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/33504",
+    "sha256": "827566e3f6d02f35d9348cf7a9c4ed2ed3505bfe56955d658d0bb6be2cd0e6ce",
+    "bytes": 1880284,
+    "sections": 6,
+    "file": "epub/pg33504.epub",
+    "entries": [
+      [
+        34,
+        "Optics (Opticks)"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/33810": {
+    "title": "On the magnet, magnetick bodies also, and on the great magnet the earth / a new physiology, demonstrated by many arguments & experiments",
+    "author": "",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/33810",
+    "sha256": "2515bf908df637218a57f0da38ee8ed2d33f69ba0fee33a2897e43d94dd74f62",
+    "bytes": 10314974,
+    "sections": 237,
+    "file": "epub/pg33810.epub",
+    "entries": [
+      [
+        28,
+        "On the Loadstone and Magnetic Bodies"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/34901": {
+    "title": "On Liberty",
+    "author": "John Stuart Mill",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/34901",
+    "sha256": "7560f59b5b00c0785d9d3a11381289d0be8b251858e4ea91a5028facbd69cb3d",
+    "bytes": 400430,
+    "sections": 4,
+    "file": "epub/pg34901.epub",
+    "entries": [
+      [
+        43,
+        "On Liberty"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/35875": {
+    "title": "Reflections on War and Death",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/35875",
+    "sha256": "87620361af84e9df12c1f24731d744197c047de5e07bce17fd9e602387f807e1",
+    "bytes": 104109,
+    "sections": 3,
+    "file": "epub/pg35875.epub",
+    "entries": [
+      [
+        54,
+        "Thoughts for the Times on War and Death"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/35877": {
+    "title": "Group Psychology and The Analysis of The Ego",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/35877",
+    "sha256": "81dd2b64f06d77bc16d91f8ef2ab6ebb8c320cf6c7161dda76663fc4740cc529",
+    "bytes": 165836,
+    "sections": 4,
+    "file": "epub/pg35877.epub",
+    "entries": [
+      [
+        54,
+        "Group Psychology and the Analysis of the Ego"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/3600": {
+    "title": "Essays of Michel de Montaigne — Complete",
+    "author": "Michel de Montaigne",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/3600",
+    "sha256": "1ecae90ae7a1d3e8c0e36688f7a7ce23aa85308736193ee7a42292c544b0f966",
+    "bytes": 1279008,
+    "sections": 22,
+    "file": "epub/pg3600.epub",
+    "entries": [
+      [
+        25,
+        "Essays"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/3800": {
+    "title": "Ethics",
+    "author": "Benedictus de Spinoza",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/3800",
+    "sha256": "430b9302a8109b9e7396b45497aa9d998306c847a75161a2b5be41eff9b212f0",
+    "bytes": 226041,
+    "sections": 6,
+    "file": "epub/pg3800.epub",
+    "entries": [
+      [
+        31,
+        "Ethics"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/38219": {
+    "title": "A General Introduction to Psychoanalysis",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/38219",
+    "sha256": "75d6d01b2f6dbfc2b0fefabde17d569bbdd176f9f5134702c208908160e05776",
+    "bytes": 677007,
+    "sections": 9,
+    "file": "epub/pg38219.epub",
+    "entries": [
+      [
+        54,
+        "A General Introduction to Psycho-Analysis"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/4280": {
+    "title": "The Critique of Pure Reason",
+    "author": "Immanuel Kant",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/4280",
+    "sha256": "635f4059e577c2cd681cb84ec2f837271f3a4bfc370832cc555f617ed8112b94",
+    "bytes": 628595,
+    "sections": 12,
+    "file": "epub/pg4280.epub",
+    "entries": [
+      [
+        42,
+        "Critique of Pure Reason"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/45304": {
+    "title": "The City of God, Volume I",
+    "author": "Saint of Hippo Augustine",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/45304",
+    "sha256": "3a1aa4a2c17a98f0894b3165d16a79e7b01ffb55ffccaa41f918e2803a0d2a7f",
+    "bytes": 812660,
+    "sections": 12,
+    "file": "epub/pg45304.epub",
+    "entries": [
+      [
+        18,
+        "The City of God"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/45305": {
+    "title": "The City of God, Volume II",
+    "author": "Saint of Hippo Augustine",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/45305",
+    "sha256": "881edb5c4d712e5905c271015d1e6d1a9bf81aaf0b0ae09e1792111e9f54da18",
+    "bytes": 814715,
+    "sections": 12,
+    "file": "epub/pg45305.epub",
+    "entries": [
+      [
+        18,
+        "The City of God"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/45988": {
+    "title": "Novum organum",
+    "author": "Francis Bacon",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/45988",
+    "sha256": "eb9b08c1f49a87172e137b04f4b939a09d0f33a756a973928efd1bb5800a766f",
+    "bytes": 379042,
+    "sections": 6,
+    "file": "epub/pg45988.epub",
+    "entries": [
+      [
+        30,
+        "Novum Organum"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/46333": {
+    "title": "The social contract & discourses",
+    "author": "Jean-Jacques Rousseau",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/46333",
+    "sha256": "482595d1354911200a472998c60250c5c6022df673a8853083a45eec5bdce9bb",
+    "bytes": 510397,
+    "sections": 7,
+    "file": "epub/pg46333.epub",
+    "entries": [
+      [
+        38,
+        "A Discourse on the Origin of Inequality"
+      ],
+      [
+        38,
+        "A Discourse on Political Economy"
+      ],
+      [
+        38,
+        "The Social Contract"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/4723": {
+    "title": "A Treatise Concerning the Principles of Human Knowledge",
+    "author": "George Berkeley",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/4723",
+    "sha256": "c78b8accff38f6548bd0b22260b33a7ee0d96917cd361e2056850a47b0a33c59",
+    "bytes": 173397,
+    "sections": 4,
+    "file": "epub/pg4723.epub",
+    "entries": [
+      [
+        35,
+        "The Principles of Human Knowledge"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/48433": {
+    "title": "Kant's Critique of Judgement",
+    "author": "Immanuel Kant",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/48433",
+    "sha256": "0582d4d3b9b760a727e02765263bbe1f99cd862e31e8014eb648066483a79a81",
+    "bytes": 484685,
+    "sections": 25,
+    "file": "epub/pg48433.epub",
+    "entries": [
+      [
+        42,
+        "The Critique of Judgement"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/5500": {
+    "title": "The Advancement of Learning",
+    "author": "Francis Bacon",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/5500",
+    "sha256": "64698d22d9071e8461ad41dda55d28d4aa33068d6096b5139aac838d160039af",
+    "bytes": 570119,
+    "sections": 9,
+    "file": "epub/pg5500.epub",
+    "entries": [
+      [
+        30,
+        "The Advancement of Learning"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/5669": {
+    "title": "Considerations on Representative Government",
+    "author": "John Stuart Mill",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/5669",
+    "sha256": "9d21626d15a7c5073ee7c8ac311910c53c6e847c05e6111962a0fc3887bad984",
+    "bytes": 300792,
+    "sections": 6,
+    "file": "epub/pg5669.epub",
+    "entries": [
+      [
+        43,
+        "Considerations on Representative Government"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/5682": {
+    "title": "Fundamental Principles of the Metaphysic of Morals",
+    "author": "Immanuel Kant",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/5682",
+    "sha256": "ab705e499ea7c875bbf9a6546746b98af456aa9132959663b2157df9a3248e62",
+    "bytes": 150786,
+    "sections": 4,
+    "file": "epub/pg5682.epub",
+    "entries": [
+      [
+        42,
+        "Fundamental Principles of the Metaphysic of Morals"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/5683": {
+    "title": "The Critique of Practical Reason",
+    "author": "Immanuel Kant",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/5683",
+    "sha256": "04dc801aba129badb43094dd675ee69f6fa6320bf81b28eca03be3f3df6747de",
+    "bytes": 207720,
+    "sections": 5,
+    "file": "epub/pg5683.epub",
+    "entries": [
+      [
+        42,
+        "Critique of Practical Reason"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/5684": {
+    "title": "The Metaphysical Elements of Ethics",
+    "author": "Immanuel Kant",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/5684",
+    "sha256": "b1a128553aca1cfebfef512de15bfd4a81c6b52a12eb124ce0150d76b01a4240",
+    "bytes": 114723,
+    "sections": 3,
+    "file": "epub/pg5684.epub",
+    "entries": [
+      [
+        42,
+        "Preface and Introduction to the Metaphysical Elements of Ethics with a note on Conscience"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/57628": {
+    "title": "The Principles of Psychology, Volume 1 (of 2)",
+    "author": "William James",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/57628",
+    "sha256": "99559fe54b9d39f7a5d99748c9385eb19d84e46bcab1da8fc97c6179ede25152",
+    "bytes": 1551775,
+    "sections": 16,
+    "file": "epub/pg57628.epub",
+    "entries": [
+      [
+        53,
+        "The Principles of Psychology"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/57634": {
+    "title": "The Principles of Psychology, Volume 2 (of 2)",
+    "author": "William James",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/57634",
+    "sha256": "79a8e4333997c7f804384dd383ee1ae2f4a4acf0a7a00a6d190b78ce39ae2eff",
+    "bytes": 2644666,
+    "sections": 15,
+    "file": "epub/pg57634.epub",
+    "entries": [
+      [
+        53,
+        "The Principles of Psychology"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/58857": {
+    "title": "The Works of William Harvey M.D. / Translated from the Latin with a life of the author",
+    "author": "William Harvey",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/58857",
+    "sha256": "ae3de64693c406134054933152c17f513a3250dd1759543a32413e1f872d0027",
+    "bytes": 1174089,
+    "sections": 17,
+    "file": "epub/pg58857.epub",
+    "entries": [
+      [
+        28,
+        "On the Motion of the Heart and Blood in Animals"
+      ],
+      [
+        28,
+        "On the Circulation of Blood"
+      ],
+      [
+        28,
+        "On the Generation of Animals"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/59": {
+    "title": "Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences",
+    "author": "René Descartes",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/59",
+    "sha256": "f694cb1869ffcc91291c7ec0877742481135285281d42589c4454f97c6c378b7",
+    "bytes": 166142,
+    "sections": 10,
+    "file": "epub/pg59.epub",
+    "entries": [
+      [
+        31,
+        "Discourse on the Method"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/608": {
+    "title": "Areopagitica / A Speech for the Liberty of Unlicensed Printing to the Parliament of England",
+    "author": "John Milton",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/608",
+    "sha256": "ff78cabb66423200daf5f4e499182ee26af8fa992f48eb1793fd851623d8d3e8",
+    "bytes": 113421,
+    "sections": 3,
+    "file": "epub/pg608.epub",
+    "entries": [
+      [
+        32,
+        "Areopagitica"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/61": {
+    "title": "The Communist Manifesto",
+    "author": "Karl Marx, Friedrich Engels",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/61",
+    "sha256": "eb9d882661805128f3f476818a9eee328b77778b0d5ef7415fe08fcd76ecd763",
+    "bytes": 116175,
+    "sections": 8,
+    "file": "epub/pg61.epub",
+    "entries": [
+      [
+        50,
+        "Manifesto of the Communist Party"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/65473": {
+    "title": "Gulliver's Travels",
+    "author": "Jonathan Swift",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/65473",
+    "sha256": "14cee38f52127475a4cd03211ce30557d90121a9b01fe5a90210a2aad0af329a",
+    "bytes": 1740969,
+    "sections": 46,
+    "file": "epub/pg65473.epub",
+    "entries": [
+      [
+        36,
+        "Gulliver's Travels"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/6593": {
+    "title": "History of Tom Jones, a Foundling",
+    "author": "Henry Fielding",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/6593",
+    "sha256": "0120c4f7df53679e98a43327e58fae58f4e0a9d309cd012ff29b5d8dbb8917f0",
+    "bytes": 1062094,
+    "sections": 20,
+    "file": "epub/pg6593.epub",
+    "entries": [
+      [
+        37,
+        "The History of Tom Jones, a Foundling"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/66048": {
+    "title": "The Interpretation of Dreams",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/66048",
+    "sha256": "90583955a8c77b8646552ed2d88b7defa6b2731cfed4e5e7ed36e6046fa3309c",
+    "bytes": 897324,
+    "sections": 21,
+    "file": "epub/pg66048.epub",
+    "entries": [
+      [
+        54,
+        "The Interpretation of Dreams"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/674": {
+    "title": "Plutarch: Lives of the noble Grecians and Romans",
+    "author": "Plutarch",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/674",
+    "sha256": "70128889d940805a7aba50644edbf7a0ba248ad1fa8009b70cc9ad6fc738466b",
+    "bytes": 1767973,
+    "sections": 72,
+    "file": "epub/pg674.epub",
+    "entries": [
+      [
+        14,
+        "The Lives of the Noble Grecians and Romans"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/70091": {
+    "title": "Six metaphysical meditations / ",
+    "author": "René Descartes",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/70091",
+    "sha256": "d388c8184e5386ea907f09547b9f33ff2058e22b7e190714d50c3f49b134298d",
+    "bytes": 375628,
+    "sections": 33,
+    "file": "epub/pg70091.epub",
+    "entries": [
+      [
+        31,
+        "Meditations on First Philosophy"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/7142": {
+    "title": "The History of the Peloponnesian War",
+    "author": "Thucydides",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/7142",
+    "sha256": "5b1bc795dfd9cb07db9bca671037391f7ce6a3fdbd01e73536b6bfd0bd8479b8",
+    "bytes": 540101,
+    "sections": 29,
+    "file": "epub/pg7142.epub",
+    "entries": [
+      [
+        6,
+        "History of the Peloponnesian War"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/7370": {
+    "title": "Second Treatise of Government",
+    "author": "John Locke",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/7370",
+    "sha256": "b9d295bd551d8613ce61aea988289d9a64a22a7e318ae6c209557e1844857ca7",
+    "bytes": 395049,
+    "sections": 23,
+    "file": "epub/pg7370.epub",
+    "entries": [
+      [
+        35,
+        "Concerning Civil Government, Second Essay"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/73959": {
+    "title": "The provincial letters of Blaise Pascal",
+    "author": "Blaise Pascal",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/73959",
+    "sha256": "0f58c1b3114db7639af8255f911df3b024dfd0e10f3452e2ce86b4779ca2232d",
+    "bytes": 833015,
+    "sections": 27,
+    "file": "epub/pg73959.epub",
+    "entries": [
+      [
+        33,
+        "The Provincial Letters"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/75132": {
+    "title": "Selected papers on hysteria and other psychoneuroses",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/75132",
+    "sha256": "0bc75ba9b5e6cafdcf907eb349e6ebe8daa1c391eeb2fa87558b3967d6cea75a",
+    "bytes": 430104,
+    "sections": 15,
+    "file": "epub/pg75132.epub",
+    "entries": [
+      [
+        54,
+        "Selected Papers on Hysteria"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/76031": {
+    "title": "Beyond the pleasure principle",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/76031",
+    "sha256": "8aae152af4b8d573a63c74972bca3af68980edbdb364a719653e608a37b8f04d",
+    "bytes": 391138,
+    "sections": 14,
+    "file": "epub/pg76031.epub",
+    "entries": [
+      [
+        54,
+        "Beyond the Pleasure Principle"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/76404": {
+    "title": "Newton's Principia",
+    "author": "Isaac Newton",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/76404",
+    "sha256": "0c1bc698d25e59c96208ebdd7fce17566d57703151df8aec5427410769579c6a",
+    "bytes": 7642870,
+    "sections": 34,
+    "file": "epub/pg76404.epub",
+    "entries": [
+      [
+        34,
+        "Mathematical Principles of Natural Philosophy"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/7700": {
+    "title": "Lysistrata",
+    "author": "Aristophanes",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/7700",
+    "sha256": "7af685bbc26eb0e1c83d513c15397d1633556d390518a8d35f4b6691bbed62f9",
+    "bytes": 1925991,
+    "sections": 4,
+    "file": "epub/pg7700.epub",
+    "entries": [
+      [
+        5,
+        "Lysistrata"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/78221": {
+    "title": "Civilization and its discontents",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/78221",
+    "sha256": "02f1686d65d59d36d43bb1054eb4aa6a95af298583be009ba450c79d8e48e0a5",
+    "bytes": 353761,
+    "sections": 14,
+    "file": "epub/pg78221.epub",
+    "entries": [
+      [
+        54,
+        "Civilization and Its Discontents"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/785": {
+    "title": "On the Nature of Things",
+    "author": "Titus Lucretius Carus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/785",
+    "sha256": "f7b264d4046b2a946acbd83b3f5063aafb8f45ad9af99508a24a1d38e39ad2ac",
+    "bytes": 255876,
+    "sections": 6,
+    "file": "epub/pg785.epub",
+    "entries": [
+      [
+        12,
+        "On the Nature of Things"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/79682": {
+    "title": "The ego and the id",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/79682",
+    "sha256": "97c1f699b2bbc9be4b88fe107f690d765d0d389c857637eca7cf5e9b7f4a546a",
+    "bytes": 176641,
+    "sections": 4,
+    "file": "epub/pg79682.epub",
+    "entries": [
+      [
+        54,
+        "The Ego and the Id"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/79835": {
+    "title": "Inhibition, symptom and anxiety",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/79835",
+    "sha256": "70ab4d7764860286e19ed5daf887f71f9428745a0da1ddc429a39801b1a87580",
+    "bytes": 116164,
+    "sections": 5,
+    "file": "epub/pg79835.epub",
+    "entries": [
+      [
+        54,
+        "Inhibitions, Symptoms, and Anxiety"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/8438": {
+    "title": "The Nicomachean ethics of Aristotle",
+    "author": "Aristotle",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/8438",
+    "sha256": "f079b6c2df9160093fa05c31471ee9ca81da7fa345dd1e16a286540d4b914267",
+    "bytes": 463593,
+    "sections": 15,
+    "file": "epub/pg8438.epub",
+    "entries": [
+      [
+        9,
+        "Nicomachean Ethics"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/8604": {
+    "title": "The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+    "author": "Aeschylus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/8604",
+    "sha256": "a5d54a8d61a08bd5c1a8a8556fb4f38e40a9854ef174994bd671a8869395fc26",
+    "bytes": 188747,
+    "sections": 8,
+    "file": "epub/pg8604.epub",
+    "entries": [
+      [
+        5,
+        "Agamemnon"
+      ],
+      [
+        5,
+        "Choephoroe"
+      ],
+      [
+        5,
+        "The Eumenides"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/8800": {
+    "title": "The divine comedy",
+    "author": "Dante Alighieri",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/8800",
+    "sha256": "112a2dc840c89c8f25b3596a6b5d18fd73c7e84d56ba398a23610274ff406e53",
+    "bytes": 492526,
+    "sections": 104,
+    "file": "epub/pg8800.epub",
+    "entries": [
+      [
+        21,
+        "The Divine Comedy"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/8918": {
+    "title": "Life of Johnson, Volume 1 / 1709-1765",
+    "author": "James Boswell",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/8918",
+    "sha256": "3b790556ce2ff9b122bbdd3d98eecc0235d3a071bf0b4f6fee08815447c2798a",
+    "bytes": 707332,
+    "sections": 11,
+    "file": "epub/pg8918.epub",
+    "entries": [
+      [
+        44,
+        "The Life of Samuel Johnson, LL.D."
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/9072": {
+    "title": "Life of Johnson, Volume 2 / 1765-1776",
+    "author": "James Boswell",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/9072",
+    "sha256": "7afd47140e94ceff2d708879799e66557848dbb4aba52aaf385629145c125938",
+    "bytes": 628432,
+    "sections": 10,
+    "file": "epub/pg9072.epub",
+    "entries": [
+      [
+        44,
+        "The Life of Samuel Johnson, LL.D."
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/9180": {
+    "title": "Life of Johnson, Volume 3 / 1776-1780",
+    "author": "James Boswell",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/9180",
+    "sha256": "11b7e4519cb408653ea25847d75dfcbe56a48113a416657cb09c0fcb787a22d0",
+    "bytes": 600428,
+    "sections": 10,
+    "file": "epub/pg9180.epub",
+    "entries": [
+      [
+        44,
+        "The Life of Samuel Johnson, LL.D."
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/9662": {
+    "title": "An Enquiry Concerning Human Understanding",
+    "author": "David Hume",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/9662",
+    "sha256": "a7e8dc7fffaee23fd1829fe8f8881a8817de9eb4052ffc6253cc72e19e1658e7",
+    "bytes": 238927,
+    "sections": 5,
+    "file": "epub/pg9662.epub",
+    "entries": [
+      [
+        35,
+        "An Enquiry Concerning Human Understanding"
+      ]
+    ]
+  },
+  "https://www.gutenberg.org/ebooks/996": {
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes Saavedra",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/996",
+    "sha256": "2f993477a379096b154b10512a6d752636496660c2d7f17668eafb277951c721",
+    "bytes": 1195700,
+    "sections": 138,
+    "file": "epub/pg996.epub",
+    "entries": [
+      [
+        29,
+        "The History of Don Quixote de la Mancha"
+      ]
+    ]
+  }
+}

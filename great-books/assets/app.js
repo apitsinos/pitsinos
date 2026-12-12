@@ -1,0 +1,158 @@
+'use strict';
+const page=document.body.dataset.page,root=page==='catalog'?'':'../',main=document.getElementById('main'),$=id=>document.getElementById(id),params=new URLSearchParams(location.search);
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,'').replace(/[^a-z0-9]+/g,' ').trim(),pad=i=>String(i).padStart(2,'0');
+function save(k,v){try{localStorage.setItem('pl1'+k,JSON.stringify(v))}catch{}}
+function get(k,f){try{return JSON.parse(localStorage.getItem('pl1'+k))??f}catch{return f}}
+const saved=new Set(get('saved',[])),done=new Set(get('plan',[])),find=id=>D.find(x=>x.id==id),keys=Object.keys(B),books=v=>[...new Set(D.filter(x=>!v||x.v==v).flatMap(x=>x.files))];
+const url=(k,id,at)=>root+'read/index.html?book='+k+(id?'&work='+id:'')+(at?'&at='+encodeURIComponent(at):'');
+const openBtn=(k,id,at)=>'<a class="btn solid" href="'+url(k,id,at)+'">Read online</a>',epub=k=>'<a class="btn" href="'+root+B[k].file+'" download>EPUB ↓</a>';
+const search=hint=>'<label class="search"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="9" r="7"/><path d="m14 14 6 6"/></svg><input type="search" aria-label="'+hint+'" placeholder="'+hint+'" id="q"></label>';
+const intro=(h,p)=>'<div class="wrap"><div class="intro"><span class="eyebrow">Great Books of the Western World</span><h1>'+h+'</h1><p>'+p+'</p></div>';
+const volumeSelect='<select id="volume" aria-label="Volume"><option value="">All volumes</option>'+V.slice(1).map((v,i)=>'<option value="'+(i+1)+'">'+pad(i+1)+' · '+esc(v)+'</option>').join('')+'</select>';
+const icon=v=>'<div aria-hidden="true" class="book" style="--cover:'+['#31475b','#25544b','#833e37','#776039','#294456','#675064'][v%6]+'">'+pad(v)+'</div>';
+const no='<div class="empty">No matching entries. Try another title or volume.</div>';
+const meta=r=>[r.a,r.b,r.g,r.t,V[r.v],...r.sub].join(' ');
+function row(r){
+ const [k,...others]=r.files;
+ return '<article class="row">'+icon(r.v)+'<div class="content"><span class="tag">Vol. '+pad(r.v)+' · '+esc(r.a)+'</span><h3>'+esc(r.b)+'</h3>'+(r.note?'<p class="muted">'+esc(r.note)+'</p>':'')+
+ (r.t||r.sub.length||k?'<details><summary>Edition &amp; contents</summary>'+(r.t?'<p>1952 edition · '+esc(r.t)+'</p>':'')+r.files.map(i=>'<p>'+esc(B[i].title)+' · '+(i==='agamemnon'?'Standard Ebooks':'Gutenberg '+i.slice(2))+' · '+(B[i].bytes/1e6).toFixed(2)+' MB</p>').join('')+(r.sub.length?'<ul>'+r.sub.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+'</details>':'')+'</div><div class="actions">'+(k?(others.length?'<div>'+r.files.map((f,i)=>'<div class="actions"><small>'+(r.id===284?'Ed. ':'Part ')+(i+1)+'</small>'+openBtn(f,r.id)+epub(f)+'</div>').join('')+'</div>':openBtn(k,r.id)+epub(k)):'<span class="pending">Edition pending</span>')+'<button data-save="'+r.id+'" aria-label="Save '+esc(r.b)+'" aria-pressed="'+saved.has(r.id)+'">'+(saved.has(r.id)?'★':'☆')+'</button></div></article>'
+}
+document.addEventListener('click',e=>{let id=+e.target.dataset.save;if(!id)return;if(saved.has(id))saved.delete(id);else saved.add(id);save('saved',[...saved]);e.target.textContent=saved.has(id)?'★':'☆';e.target.setAttribute('aria-pressed',saved.has(id));if($('saved')?.classList.contains('active'))render()});
+let group=params.get('status')||'available',running=false;
+function catalog(){
+ main.innerHTML='<div class="hero"><div class="wrap"><span class="eyebrow">The 1952 collection &nbsp; / &nbsp; 54 volumes</span><h1>Great Books<br><em>of the Western World</em></h1><div class="stats">319 entries <span>·</span> 112 EPUBs <span>·</span> 102 Great Ideas</div></div><small>Gustave Doré · The Divine Comedy</small></div><div class="wrap"><div class="filters">'+search('Search titles, authors or topics')+volumeSelect+'<button id="full">Search book text</button></div><div class="line"><div class="actions">'+[['available','Available'],['all','All entries'],['pending','Pending'],['saved','Saved']].map(([a,t])=>'<button class="chip" id="'+a+'">'+t+'</button>').join('')+'</div><p class="muted" id="count" aria-live="polite"></p></div><div id="pack"></div><div id="results"></div></div>';
+ $('volume').value=params.get('vol')||'';$('q').value=params.get('q')||'';
+ for(let id of ['available','all','pending','saved'])$(id).onclick=()=>{group=id;render()};
+ $('volume').onchange=()=>{if($('volume').value)group='all';render()};$('q').oninput=render;
+ $('full').onclick=()=>{if(running){render();return}let q=$('q').value.trim();if(q.length<3){$('pack').innerHTML='<div class="notice">Enter at least three characters in the search box. Full-text search loads the selected books on this device. Choose a volume to limit data use.</div>';$('q').focus();return}scan(q)};render()
+}
+let seq=0;
+function render(){
+ seq++;running=false;$('full').textContent='Search book text';
+ let v=$('volume').value,terms=norm($('q').value).split(' '),a=D.filter(r=>(!v||v==r.v)&&terms.every(t=>norm(meta(r)).includes(t))&&(group=='all'||group=='available'&&r.files.length||group=='pending'&&!r.files.length||group=='saved'&&saved.has(r.id)));
+ for(let id of ['available','all','pending','saved']){$(id).classList.toggle('active',group==id);$(id).setAttribute('aria-pressed',group==id)}
+ $('count').textContent=a.length+' '+(a.length===1?'entry':'entries');
+ $('results').innerHTML=a.map(row).join('')||no;
+ $('pack').innerHTML=v?'<div class="line"><h2>'+esc(V[+v])+'</h2>'+zipButton(v)+'</div>':'';
+ if(!$('q').value&&!v&&group=='available'&&get('last',null)){let l=get('last');if(keys.includes(l.k))$('pack').innerHTML='<div class="notice"><a href="'+url(l.k,l.id)+'">Continue reading · '+esc(find(l.id)?.b||B[l.k].title)+'</a></div>'}
+ if(group=='pending')$('pack').innerHTML+='<p class="muted">These entries still need a local edition. <a href="pdf/outstanding.pdf">Download checklist</a></p>'
+}
+function zipButton(v){let a=books(v);if(!a.length)return '';return '<button data-zip="'+v+'">Download '+(v?'volume files':'all EPUBs')+' · '+Math.ceil(a.reduce((n,k)=>n+B[k].bytes,0)/1e6)+' MB ↓</button>'}
+document.addEventListener('click',async e=>{
+ let b=e.target;if(!b.hasAttribute('data-zip'))return;
+ let v=+b.dataset.zip,ks=books(v),old=b.textContent;
+ if(location.protocol==='file:'){alert('The extracted epub folder contains all files. ZIP creation is available on the hosted site.');return}
+ b.disabled=true;
+ try{let zip=new JSZip();for(let [i,k] of ks.entries()){b.textContent='Packing '+(i+1)+' / '+ks.length;let res=await fetch(root+B[k].file);if(!res.ok)throw Error();let data=await res.arrayBuffer();if(data.byteLength!==B[k].bytes)throw Error();zip.file(B[k].file.split('/')[1],data)}
+ let href=URL.createObjectURL(await zip.generateAsync({type:'blob',compression:'STORE'}));let a=document.createElement('a');a.href=href;a.download='Pitsinos-'+(v?'Vol-'+v:'Library')+'.zip';a.click();setTimeout(()=>URL.revokeObjectURL(href),60000)
+ }catch{alert('Could not package all files. Try a smaller volume or download each EPUB separately.')}finally{b.disabled=false;b.textContent=old}
+});
+function ideas(){
+ let a=D[1].sub.concat(D[2].sub);
+ main.innerHTML=intro('The 102 Great Ideas','Explore the topics of the two-volume Syntopicon. Each topic has a suggested starting point in this library. These pairings are independent recommendations. The original essays and page references are pending.')+'<div class="filters">'+search('Find an idea')+'<select id="part" aria-label="Part"><option value="">Both volumes</option><option value="2">II · Angel to Love</option><option value="3">III · Man to World</option></select></div><div class="grid" id="results"></div></div>';
+ function show(){$('results').innerHTML=a.map((x,i)=>{let r=find(IDEAS[i]),v=i<50?2:3;return ($('part').value&&$('part').value!=v)||!norm(x).includes(norm($('q').value))?'':'<article class="tile"><span class="tag">Vol. '+v+' / Idea '+pad(i+1)+'</span><h3>'+esc(x)+'</h3><a href="'+url(r.files[0],r.id)+'">'+esc(r.b)+' →</a><small>'+esc(r.a)+'</small></article>'}).join('')||no}
+ $('part').onchange=$('q').oninput=show;show()
+}
+function plan(){
+ main.innerHTML=intro('Ten years of reading','The sequence follows the 1952 plan in volume 1. Open each volume to find its assignments. Consult the printed plan for exact passages and a separate Bible for the supplementary readings. Progress is saved in this browser.')+'<div class="line"><select id="year" aria-label="Year">'+PLAN.map((_,i)=>'<option value="'+i+'">Year '+(i+1)+'</option>').join('')+'</select><span id="progress"></span></div><div class="plan" id="results"></div></div>';
+ function show(){let y=+$('year').value;$('results').innerHTML=PLAN[y].map(([t,v],j)=>'<div class="row"><label><input type="checkbox" value="'+(18*y+j)+'" '+(done.has(18*y+j)?'checked':'')+'><span>'+pad(j+1)+' · '+esc(t.charAt(0)+t.slice(1).toLowerCase().replace(/\b[ivxl]+\b/g,x=>x.toUpperCase()))+'</span></label>'+(v?'<a href="../index.html?vol='+v+'&status=all">Vol. '+pad(v)+' →</a>':'<small>Supplement</small>')+'</div>').join('');$('progress').textContent=done.size+' of 180 complete'}
+ $('year').onchange=show;$('results').onchange=e=>{if(e.target.checked)done.add(+e.target.value);else done.delete(+e.target.value);save('plan',[...done]);$('progress').textContent=done.size+' of 180 complete'};show()
+}
+function files(){
+ const read=page=='read';
+ main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser. Your place is saved on this device.':'112 original EPUBs from Project Gutenberg and Standard Ebooks. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
+ let l=get('last');if(read&&l&&keys.includes(l.k))$('last').innerHTML='<a class="btn solid" href="'+url(l.k,l.id)+'">Resume reading →</a>';
+ function show(){let v=$('volume').value,a=books(v).filter(k=>norm(B[k].title+' '+B[k].by+' '+k+' '+D.filter(r=>r.files.includes(k)).map(r=>r.b).join(' ')).includes(norm($('q').value)));
+ $('tools').innerHTML='<small>'+a.length+' files</small>'+(!read?zipButton(v):'');$('results').innerHTML=a.map(k=>'<article class="row"><div class="content"><small>'+esc(B[k].by)+' · '+(B[k].bytes/1e6).toFixed(2)+' MB</small><h3>'+esc(B[k].title)+'</h3></div><div class="actions">'+openBtn(k)+epub(k)+'</div></article>').join('')||no}
+ $('q').oninput=$('volume').onchange=show;show()
+}
+async function loadBook(k,plain=false){
+ if(!keys.includes(k))throw Error('Unknown edition');
+ if(location.protocol==='file:'){
+ await new Promise((ok,bad)=>{let s=document.createElement('script');s.src=root+'read/books/'+k+'.js';s.onload=ok;s.onerror=bad;document.head.append(s)});
+ let buf=Uint8Array.from(atob(window.bookData),c=>c.charCodeAt(0));window.bookData='';
+ let list=JSON.parse(await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text());return {n:list.length,toc:window.chapters,section:async i=>list[i]}
+ }
+ let res=await fetch(root+B[k].file);if(!res.ok)throw Error('Book unavailable');
+ let z=await JSZip.loadAsync(await res.arrayBuffer()),xml=s=>new DOMParser().parseFromString(s,'application/xml'),all=(n,s)=>Array.from(n.getElementsByTagNameNS('*',s)),file=p=>z.file(p).async('string');
+ let op=all(xml(await file('META-INF/container.xml')),'rootfile')[0].getAttribute('full-path'),o=xml(await file(op));
+ const path=(base,x)=>decodeURIComponent(new URL(x,'https://library.invalid/'+base).pathname.slice(1));
+ let man=Object.fromEntries(all(o,'item').map(e=>[e.id,path(op,e.getAttribute('href'))])),sp=all(o,'itemref').map(e=>man[e.getAttribute('idref')]),nc=Object.values(man).find(n=>n.endsWith('.ncx'));
+ function dest(n,x){let i=sp.indexOf(path(n,x));return i<0?null:i+'#'+decodeURIComponent(x.split('#')[1]||'')}
+ let toc=[];
+ if(nc)for(let e of all(xml(await file(nc)),'navPoint')){let loc=dest(nc,all(e,'content')[0].getAttribute('src'));if(loc)toc.push([all(e,'text')[0].textContent.trim().slice(0,160),loc])}
+ if(!nc&&k==='agamemnon')toc=[['Preface','2#'],['Dramatis personae','3#'],['Agamemnon','6#'],['Endnotes','7#']];
+ let pics={};
+ async function section(i){
+ let n=sp[i],str=await file(n);
+ if(plain)return str.replace(/<head[\s\S]*?<\/head>/i,'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
+ let doc=xml(str),body=all(doc,'body')[0];if(!body)throw Error('Section unreadable');
+ const allowed=new Set('a p section article div aside main header footer h1 h2 h3 h4 h5 h6 strong em i b blockquote br hr ul li ol dl dt dd sup sub small u code pre table caption thead tbody tfoot tr td th span figure figcaption abbr cite q address s samp ins del ruby rt var'.split(' '));
+ let wait=[];
+ function copy(el){
+ if(el.nodeType===3)return document.createTextNode(el.nodeValue);
+ if(el.nodeType!==1||['script','style','iframe','object','audio','video','link'].includes(el.localName))return document.createTextNode('');
+ if(['img','image'].includes(el.localName)){
+ let img=new Image(),p=path(n,el.getAttribute('src')||el.getAttribute('xlink:href')||el.getAttribute('href')||'');
+ img.alt=el.getAttribute('alt')||'';img.loading='lazy';
+ if(z.file(p)&&/\.(jpg|jpeg|png|gif|webp)$/i.test(p)){
+ if(!pics[p])pics[p]=z.file(p).async('uint8array').then(b=>URL.createObjectURL(new Blob([b],{type:'image/'+p.split('.').pop().replace('jpg','jpeg')})));
+ wait.push(pics[p].then(u=>img.src=u))}return img}
+ let node=document.createElement(allowed.has(el.localName)?el.localName:'div');
+ for(let a of ['id','colspan','rowspan','class','title'])if(el.hasAttribute(a))node.setAttribute(a,el.getAttribute(a));
+ if(el.localName=='a'&&el.hasAttribute('href')){let h=el.getAttribute('href');if(!/^[a-z]+:/i.test(h)){let target=dest(n,h);if(target)node.setAttribute('href','#'+target)}}
+ for(let c of el.childNodes)node.appendChild(copy(c));return node}
+ let view=copy(body);await Promise.all(wait);return view.innerHTML
+ }
+ return {n:sp.length,toc,section}
+}
+async function scan(q){
+ let ticket=++seq;running=true;$('full').textContent='Stop search';$('results').innerHTML='';$('pack').innerHTML='';let list=books($('volume').value),hits=0,fail=0;
+ for(let [i,k] of list.entries()){
+ if(ticket!==seq)return;
+ $('count').textContent='Searching '+(i+1)+' of '+list.length;
+ try{let bk=await loadBook(k,true);
+ for(let j=0;j<bk.n;j++){if(ticket!==seq)return;
+ let s=(await bk.section(j)).replace(/<[^>]*>/g,' ').replace(/\s+/g,' '),ix=s.toLowerCase().indexOf(q.toLowerCase());if(ticket!==seq)return;
+ if(ix>=0){hits++;$('results').insertAdjacentHTML('beforeend','<article class="row"><div class="content"><h3>'+esc(B[k].title)+'</h3><p>…'+esc(s.slice(Math.max(0,ix-72),ix))+'<mark>'+esc(s.slice(ix,ix+q.length))+'</mark>'+esc(s.slice(ix+q.length,ix+q.length+115))+'…</p></div><a class="btn" href="'+url(k,null,j+'#')+'&term='+encodeURIComponent(q)+'">Read match</a></article>');break}}
+ }catch{fail++}
+ }
+ if(ticket!==seq)return;$('count').textContent=hits+' matching books'+(fail?' · '+fail+' unavailable':'');$('full').textContent='Search book text';running=false;if(!hits)$('results').innerHTML=no
+}
+async function reader(k){
+ let r=find(params.get('work')),b=B[k],id=r?.id||'',pos='position'+k+'-'+id,sz=get('size',21);
+ main.innerHTML=intro(esc(r?.b||b.title),esc(b.by)+' · '+esc(b.title))+'<div class="line"><a href="'+root+'index.html'+(r?'?vol='+r.v+'&status=all':'')+'">← Back to catalog</a>'+epub(k)+'</div><div class="actions toc"><select id="contents" aria-label="Contents"></select><button id="prev">← Prev</button><button id="next">Next →</button><button id="sm" aria-label="Smaller type">A−</button><button id="lg" aria-label="Larger type">A+</button></div><div class="line"><small id="status">Opening book…</small><button class="ghost" id="start">Start over</button></div><article id="article" class="reader"></article><div class="line"><button id="back">Previous section</button><button id="forward">Next section</button></div></div>';
+ let bk=await loadBook(k),idx=0,view=$('article'),toc=$('contents'),ready=false,loadId=0;
+ toc.innerHTML='<option value="">Contents</option>'+bk.toc.map(([t,p])=>'<option value="'+esc(p)+'">'+esc(t)+'</option>').join('');
+ function resize(n){sz=Math.max(15,Math.min(36,sz+n));view.style.fontSize=sz+'px';save('size',sz)}
+ resize(0);$('sm').onclick=()=>resize(-2);$('lg').onclick=()=>resize(2);
+ const first=(r?.files[0]===k?r?.loc:null)||bk.toc[0]?.[1]||'0#';
+ async function go(loc,restore=0,initial=false){
+ let [num,anchor]=loc.split('#'),i=+num;if(!Number.isInteger(i)||i<0||i>=bk.n)return;
+ ready=false;let token=++loadId;let content=await bk.section(i);if(token!==loadId)return;idx=i;view.innerHTML=content;
+ $('status').textContent='Section '+(idx+1)+' of '+bk.n;
+ for(let el of ['prev','back'])$(el).disabled=idx===0;
+ for(let el of ['next','forward'])$(el).disabled=idx===bk.n-1;
+ toc.value=bk.toc.find(t=>t[1]===loc)?.[1]||bk.toc.find(t=>+t[1].split('#')[0]===i)?.[1]||'';
+ let el=anchor?Array.from(view.querySelectorAll('[id]')).find(x=>x.id===anchor):null;
+ if(initial&&params.get('term')){
+ let walker=document.createTreeWalker(view,NodeFilter.SHOW_TEXT),n,q=params.get('term').toLowerCase();
+ while(n=walker.nextNode()){let ix=n.nodeValue.toLowerCase().indexOf(q);if(ix<0)continue;let range=document.createRange();range.setStart(n,ix);range.setEnd(n,ix+q.length);el=document.createElement('mark');range.surroundContents(el);break}
+ }
+ if(restore>0)scrollTo(0,view.offsetTop+restore-125);else if(el)el.scrollIntoView();else if(!initial)scrollTo(0,view.offsetTop-120);
+ save('last',{k,id});save(pos,[loc,restore]);ready=true
+ }
+ const error=()=>{$('status').textContent='This section could not open. Download the EPUB to read it.'};
+ $('back').onclick=$('prev').onclick=()=>go(idx-1+'#').catch(error);$('forward').onclick=$('next').onclick=()=>go(idx+1+'#').catch(error);
+ $('start').onclick=()=>go(first).catch(error);toc.onchange=()=>toc.value&&go(toc.value).catch(error);
+ view.onclick=e=>{let a=e.target.closest('a');if(!a)return;e.preventDefault();let h=a.getAttribute('href');if(h)go(h.slice(1)).catch(error)};
+ let last=get(pos,[first,0]);if(params.get('at'))last=[params.get('at'),0];
+ await go(last[0],last[1],true);
+ addEventListener('pagehide',()=>{if(ready)save(pos,[idx+'#',Math.max(0,scrollY-view.offsetTop+125)])})
+}
+if(page==='catalog')catalog();
+if(page==='plan')plan();
+if(page==='ideas')ideas();
+if(page==='epub'||page==='read'&&!keys.includes(params.get('book')))files();
+if(page==='read'&&keys.includes(params.get('book')))reader(params.get('book')).catch(()=>{$('status').textContent='The browser reader could not load this book. Use the EPUB download above.'});
+if(page==='pdf')main.innerHTML=intro('PDF shelf','No scanned book editions are available yet. The two printable guides below document the library and its gaps.')+'<div class="grid"><section class="tile"><span class="tag">319 entries</span><h2>Catalog</h2><a href="catalog.pdf">Download catalog ↓</a></section><section class="tile"><span class="tag">137 entries</span><h2>Outstanding works</h2><a href="outstanding.pdf">Download checklist ↓</a></section></div></div>';

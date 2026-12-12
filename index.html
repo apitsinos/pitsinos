@@ -2,7 +2,7 @@
 layout: default
 title: Home
 ---
-<nav class="site-navigation" aria-label="Main navigation"><ul><li><a href="{{ "/" | relative_url }}" aria-current="page">Home</a></li><li><a href="{{ "/about.html" | relative_url }}">About</a></li><li><a href="https://github.com/apitsinos">GitHub</a></li></ul></nav>
+<nav class="site-navigation" aria-label="Main navigation"><ul><li><a href="{{ "/" | relative_url }}" aria-current="page">Home</a></li><li><a href="/great-books/">Library</a></li><li><a href="{{ "/about.html" | relative_url }}">About</a></li><li><a href="https://github.com/apitsinos">GitHub</a></li></ul></nav>
 <header class="site-masthead">
   <h1>Alex Pitsinos</h1>
   <h2>A personal website.</h2>
@@ -19,6 +19,8 @@ title: Home
       <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> — {{ post.date | date: "%B %-d, %Y" }}</li>
     {% endfor %}
   </ul>
+  <h2>Library</h2>
+  <p>Explore the 54 volumes of <a href="/great-books/"><em>Great Books of the Western World</em></a>, follow the ten-year reading plan, or download a book to read offline.</p>
   <h2>Elsewhere</h2>
   <p>You can find me on <a href="https://github.com/apitsinos">GitHub</a>.</p>
 </main>
