@@ -11,3 +11,5 @@
 .chapter .line{margin:8px 0 0;align-items:center}
 .chapter .line a{position:relative;margin:0;font-size:14px}
 .chapter .line small{font:13px system-ui}
+
+.edition-options{display:grid;gap:8px}.edition-option small{flex-basis:100%}.edition-option:not(:first-child)>.solid{background:#fffef9;color:var(--green);border-color:#ccd1c6}

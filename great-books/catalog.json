@@ -2,6 +2,9 @@
   "https://standardebooks.org/ebooks/aeschylus/agamemnon/gilbert-murray": {
     "title": "Agamemnon",
     "author": "Aeschylus",
+    "translator": [
+      "Gilbert Murray"
+    ],
     "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
     "language": "en-GB",
     "identifier": "https://standardebooks.org/ebooks/aeschylus/agamemnon/gilbert-murray",
@@ -2853,6 +2856,1865 @@
       [
         1,
         "The Great Conversation • The Substance of a Liberal Education"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/friedrich-nietzsche/beyond-good-and-evil/helen-zimmern": {
+    "title": "Beyond Good and Evil",
+    "author": "Friedrich Nietzsche",
+    "translator": [
+      "Helen Zimmern",
+      "Leonard A. Magnus"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/friedrich-nietzsche/beyond-good-and-evil/helen-zimmern",
+    "sha256": "aa79a24aed5de2aeb56965f244b57733cf38b579100e0148a398dc2a04e873ef",
+    "bytes": 706052,
+    "sections": 17,
+    "file": "bonus/epub/friedrich-nietzsche_beyond-good-and-evil_helen-zimmern.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long": {
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "translator": [
+      "George Long"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long",
+    "sha256": "303e6b1ab03ec7e5fc0fd35c63f780458ccc7400da4fc27d159ad222f1f13d83",
+    "bytes": 733259,
+    "sections": 17,
+    "file": "epub/marcus-aurelius_meditations_george-long.epub",
+    "entries": [
+      [
+        12,
+        "The Meditations"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott": {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "translator": [
+      "W. K. Marriott"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott",
+    "sha256": "ffa761bd7e7ef185c760250656c681a3e5e418102289a103b9645eb9eb020506",
+    "bytes": 459557,
+    "sections": 35,
+    "file": "epub/niccolo-machiavelli_the-prince_w-k-marriott.epub",
+    "entries": [
+      [
+        23,
+        "The Prince"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/voltaire/candide/the-modern-library": {
+    "title": "Candide",
+    "author": "Voltaire",
+    "translator": [
+      "The Modern Library"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/voltaire/candide/the-modern-library",
+    "sha256": "54e98e723d78768307f8f12cfaed976defcd380f0de070f8c3d4a6fe188a3d95",
+    "bytes": 571770,
+    "sections": 37,
+    "file": "bonus/epub/voltaire_candide_the-modern-library.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-huckleberry-finn": {
+    "title": "The Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-huckleberry-finn",
+    "sha256": "aa341cf9713889b77fe48c8fd271781213ea00723ff12ae00fb1fd1af6a67e5d",
+    "bytes": 807180,
+    "sections": 50,
+    "file": "bonus/epub/mark-twain_the-adventures-of-huckleberry-finn.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby": {
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes Saavedra",
+    "translator": [
+      "John Ormsby"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby",
+    "sha256": "6a01bf83109ad541d741f4c290ab7206c4be95863719c853a3b7d8acb186a1c2",
+    "bytes": 1564585,
+    "sections": 142,
+    "file": "epub/miguel-de-cervantes-saavedra_don-quixote_john-ormsby.epub",
+    "entries": [
+      [
+        29,
+        "The History of Don Quixote de la Mancha"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/john-stuart-mill/on-liberty": {
+    "title": "On Liberty",
+    "author": "John Stuart Mill",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/john-stuart-mill/on-liberty",
+    "sha256": "b9c193dcceae93b0413b8e2f65baf910ae7aa9f75923a14e699187828ec4bbad",
+    "bytes": 580179,
+    "sections": 14,
+    "file": "epub/john-stuart-mill_on-liberty.epub",
+    "entries": [
+      [
+        43,
+        "On Liberty"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/t-s-eliot/poetry": {
+    "title": "Poetry",
+    "author": "T. S. Eliot",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/t-s-eliot/poetry",
+    "sha256": "8f5b108bf65567f6eb13acd42deadc08de86653dc941136df9cb188f878970a4",
+    "bytes": 510534,
+    "sections": 6,
+    "file": "bonus/epub/t-s-eliot_poetry.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/karl-marx_friedrich-engels/the-communist-manifesto/samuel-moore": {
+    "title": "The Communist Manifesto",
+    "author": "Karl Marx, Friedrich Engels",
+    "translator": [
+      "Samuel Moore"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/karl-marx_friedrich-engels/the-communist-manifesto/samuel-moore",
+    "sha256": "c58f70fc7cc6ba976304ba9d32547589c9baf7e2b14f2a9e86c27971aeb3c246",
+    "bytes": 654817,
+    "sections": 12,
+    "file": "epub/karl-marx-friedrich-engels_the-communist-manifesto_samuel-moore.epub",
+    "entries": [
+      [
+        50,
+        "Manifesto of the Communist Party"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/jane-austen/emma": {
+    "title": "Emma",
+    "author": "Jane Austen",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/jane-austen/emma",
+    "sha256": "914082358cbaf200ef599b443c724353a0781cb0f47252e94c1cd4b290454b0c",
+    "bytes": 798847,
+    "sections": 61,
+    "file": "bonus/epub/jane-austen_emma.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/herman-melville/moby-dick": {
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/herman-melville/moby-dick",
+    "sha256": "0a69edba95bf17f5ca2041b821d0d9e58d8635ccf92f822a088bb1ee96aaddc3",
+    "bytes": 1165541,
+    "sections": 145,
+    "file": "epub/herman-melville_moby-dick.epub",
+    "entries": [
+      [
+        48,
+        "Moby Dick; or, The Whale"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/aristotle/nicomachean-ethics/f-h-peters": {
+    "title": "Nicomachean Ethics",
+    "author": "Aristotle",
+    "translator": [
+      "F. H. Peters"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/aristotle/nicomachean-ethics/f-h-peters",
+    "sha256": "1b939acd4f881504ebb767cfe2f90091747bed96a5df23f35c5ccedb8e540b62",
+    "bytes": 873275,
+    "sections": 18,
+    "file": "epub/aristotle_nicomachean-ethics_f-h-peters.epub",
+    "entries": [
+      [
+        9,
+        "Nicomachean Ethics"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species": {
+    "title": "The Origin of Species",
+    "author": "Charles Darwin",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species",
+    "sha256": "2ba4200c6c71a582514e043a7af5820583a63fbd970d4b9bd57c1b070c53df1a",
+    "bytes": 974556,
+    "sections": 26,
+    "file": "epub/charles-darwin_the-origin-of-species.epub",
+    "entries": [
+      [
+        49,
+        "The Origin of Species by Means of Natural Selection"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/fyodor-dostoevsky/the-brothers-karamazov/constance-garnett": {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "translator": [
+      "Constance Garnett"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/fyodor-dostoevsky/the-brothers-karamazov/constance-garnett",
+    "sha256": "c9896ad54f2c54ecbdd712c07ddb285f1e499f7cca80bd0057b828ead9bab5b4",
+    "bytes": 1380286,
+    "sections": 120,
+    "file": "epub/fyodor-dostoevsky_the-brothers-karamazov_constance-garnett.epub",
+    "entries": [
+      [
+        52,
+        "The Brothers Karamazov"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/luigi-pirandello/six-characters-in-search-of-an-author/edward-storer": {
+    "title": "Six Characters in Search of an Author",
+    "author": "Luigi Pirandello",
+    "translator": [
+      "Edward Storer"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/luigi-pirandello/six-characters-in-search-of-an-author/edward-storer",
+    "sha256": "8b2749221252274305a86e6cc7dd25f68f5b2f02a8e6b10bec9631f8260fae9c",
+    "bytes": 1144020,
+    "sections": 9,
+    "file": "bonus/epub/luigi-pirandello_six-characters-in-search-of-an-author_edward-storer.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/bertrand-russell/the-problems-of-philosophy": {
+    "title": "The Problems of Philosophy",
+    "author": "Bertrand Russell",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/bertrand-russell/the-problems-of-philosophy",
+    "sha256": "d8136fb8a9e9e0969b76ae83e301792a79dc547673ff56e888e3fa00247036d2",
+    "bytes": 583461,
+    "sections": 23,
+    "file": "bonus/epub/bertrand-russell_the-problems-of-philosophy.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/the-merry-wives-of-windsor": {
+    "title": "The Merry Wives of Windsor",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/the-merry-wives-of-windsor",
+    "sha256": "926a01c524f0d76476b81bc7066687ad018c858579a218c61bb08b6dacfb7a77",
+    "bytes": 568722,
+    "sections": 11,
+    "file": "epub/william-shakespeare_the-merry-wives-of-windsor.epub",
+    "entries": [
+      [
+        27,
+        "The Merry Wives of Windsor"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/henry-v": {
+    "title": "Henry V",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/henry-v",
+    "sha256": "40e600abb9dc051cb23a312ef9935f7b9eae05f0325d6105fe0aa145a1cc467c",
+    "bytes": 703081,
+    "sections": 13,
+    "file": "epub/william-shakespeare_henry-v.epub",
+    "entries": [
+      [
+        26,
+        "The Life of King Henry the Fifth"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/john-milton/paradise-lost": {
+    "title": "Paradise Lost",
+    "author": "John Milton",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/john-milton/paradise-lost",
+    "sha256": "34067bd44dd8a7c9ed6c702cb06c645ddabc9076c24b784577a0f9d88c3f6cee",
+    "bytes": 793305,
+    "sections": 16,
+    "file": "epub/john-milton_paradise-lost.epub",
+    "entries": [
+      [
+        32,
+        "Paradise Lost"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels": {
+    "title": "Gulliver’s Travels",
+    "author": "Jonathan Swift",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels",
+    "sha256": "0c26153c8b6ef4979e93ce3f6dd5df7c9df55a812c85953357346d88e34895c3",
+    "bytes": 1034196,
+    "sections": 52,
+    "file": "epub/jonathan-swift_gullivers-travels.epub",
+    "entries": [
+      [
+        36,
+        "Gulliver's Travels"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/george-eliot/middlemarch": {
+    "title": "Middlemarch",
+    "author": "George Eliot",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/george-eliot/middlemarch",
+    "sha256": "0262e7e305a87d05f4187522b0067b66d28c3376ee1965d98f35bdd3ea7b9797",
+    "bytes": 1328597,
+    "sections": 102,
+    "file": "bonus/epub/george-eliot_middlemarch.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant": {
+    "title": "The Iliad",
+    "author": "Homer",
+    "translator": [
+      "William Cullen Bryant"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant",
+    "sha256": "5e39db86d41cdc81e6bc7677e53e0a79203dfbe989f7ea06b3d797e99649133b",
+    "bytes": 803943,
+    "sections": 30,
+    "file": "epub/homer_the-iliad_william-cullen-bryant.epub",
+    "entries": [
+      [
+        4,
+        "The Iliad"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/homer/the-odyssey/william-cullen-bryant": {
+    "title": "The Odyssey",
+    "author": "Homer",
+    "translator": [
+      "William Cullen Bryant"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/homer/the-odyssey/william-cullen-bryant",
+    "sha256": "40c1646e7826f7ccc707db9c7d0f7220ec7a4ef180ea224747431bb5b6c09ef8",
+    "bytes": 976054,
+    "sections": 30,
+    "file": "epub/homer_the-odyssey_william-cullen-bryant.epub",
+    "entries": [
+      [
+        4,
+        "The Odyssey"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/much-ado-about-nothing": {
+    "title": "Much Ado About Nothing",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/much-ado-about-nothing",
+    "sha256": "1f6a06414c34cee3c5935d223645849f41074835fea26d0ca22419fda80c122f",
+    "bytes": 618091,
+    "sections": 11,
+    "file": "epub/william-shakespeare_much-ado-about-nothing.epub",
+    "entries": [
+      [
+        26,
+        "Much Ado About Nothing"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/laurence-sterne/the-life-and-opinions-of-tristram-shandy-gentleman": {
+    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
+    "author": "Laurence Sterne",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/laurence-sterne/the-life-and-opinions-of-tristram-shandy-gentleman",
+    "sha256": "eb751d0d1ca21e4e8779cb9afa85fbdfd6c9e793f8b5fe84c8ad4f2e1b63d7f8",
+    "bytes": 1857376,
+    "sections": 338,
+    "file": "epub/laurence-sterne_the-life-and-opinions-of-tristram-shandy-gentleman.epub",
+    "entries": [
+      [
+        36,
+        "The Life and Opinions of Tristram Shandy, Gentleman"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/epictetus/discourses/george-long": {
+    "title": "Discourses",
+    "author": "Epictetus",
+    "translator": [
+      "George Long"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/epictetus/discourses/george-long",
+    "sha256": "54c0710675f50fc6cc5c84140238f52876cea2d544b06541a62ff7a516bb1b57",
+    "bytes": 801703,
+    "sections": 13,
+    "file": "epub/epictetus_discourses_george-long.epub",
+    "entries": [
+      [
+        12,
+        "The Discourses"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/poetry": {
+    "title": "Poetry",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/poetry",
+    "sha256": "f011cf33afeecfd630c4d8ed6cbe243ba3db70c0ca04b7813ed3bea230a3416a",
+    "bytes": 557651,
+    "sections": 7,
+    "file": "epub/william-shakespeare_poetry.epub",
+    "entries": [
+      [
+        27,
+        "Sonnets"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/a-midsummer-nights-dream": {
+    "title": "A Midsummer Night’s Dream",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/a-midsummer-nights-dream",
+    "sha256": "8a9bc019419e736bc90d3c767d5eb94eb72976ec9304d84428af2c1c19d390a7",
+    "bytes": 564690,
+    "sections": 11,
+    "file": "epub/william-shakespeare_a-midsummer-nights-dream.epub",
+    "entries": [
+      [
+        26,
+        "A Midsummer Night's Dream"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/the-comedy-of-errors": {
+    "title": "The Comedy of Errors",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/the-comedy-of-errors",
+    "sha256": "518f652533c496a45b37c37ef8217b7ce3963c15e19894ee26d6005512d1652c",
+    "bytes": 512486,
+    "sections": 11,
+    "file": "epub/william-shakespeare_the-comedy-of-errors.epub",
+    "entries": [
+      [
+        26,
+        "The Comedy of Errors"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/leo-tolstoy/war-and-peace/louise-maude_aylmer-maude": {
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "translator": [
+      "Louise Maude",
+      "Aylmer Maude"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/leo-tolstoy/war-and-peace/louise-maude_aylmer-maude",
+    "sha256": "e2d24f8b2217e9b2bf5e811a36573f5075f989dcc8c55483164dcd95fdd55eb5",
+    "bytes": 2424945,
+    "sections": 393,
+    "file": "epub/leo-tolstoy_war-and-peace_louise-maude-aylmer-maude.epub",
+    "entries": [
+      [
+        51,
+        "War and Peace"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/romeo-and-juliet": {
+    "title": "Romeo and Juliet",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/romeo-and-juliet",
+    "sha256": "ff594dbb7b28fe05b2b4de45e9766afadbc6882643cc7496f99b46505a18994e",
+    "bytes": 463992,
+    "sections": 12,
+    "file": "epub/william-shakespeare_romeo-and-juliet.epub",
+    "entries": [
+      [
+        26,
+        "Romeo and Juliet"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/the-tempest": {
+    "title": "The Tempest",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/the-tempest",
+    "sha256": "2e1527952e271174d54d6a08a003373e2e658cc9f8d74fed24b0ada651771eba",
+    "bytes": 518475,
+    "sections": 12,
+    "file": "epub/william-shakespeare_the-tempest.epub",
+    "entries": [
+      [
+        27,
+        "The Tempest"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/julius-caesar": {
+    "title": "Julius Caesar",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/julius-caesar",
+    "sha256": "90f3f051748a2fa7bcb26550951d94f4b39b3b3d1a1463516c8455d089770d0a",
+    "bytes": 427845,
+    "sections": 11,
+    "file": "epub/william-shakespeare_julius-caesar.epub",
+    "entries": [
+      [
+        26,
+        "Julius Caesar"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/king-lear": {
+    "title": "King Lear",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/king-lear",
+    "sha256": "61836ccd89b68f32d60ce9651b296aaab977bea4a475c0f0c7d6065ec270cf77",
+    "bytes": 564062,
+    "sections": 11,
+    "file": "epub/william-shakespeare_king-lear.epub",
+    "entries": [
+      [
+        27,
+        "King Lear"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/henry-fielding/the-history-of-tom-jones-a-foundling": {
+    "title": "The History of Tom Jones, a Foundling",
+    "author": "Henry Fielding",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/henry-fielding/the-history-of-tom-jones-a-foundling",
+    "sha256": "9a6311e1b6b194e9bf2a6ef6289b9b88e06bd77128e73a458fe23d3657fe9d64",
+    "bytes": 1494141,
+    "sections": 233,
+    "file": "epub/henry-fielding_the-history-of-tom-jones-a-foundling.epub",
+    "entries": [
+      [
+        37,
+        "The History of Tom Jones, a Foundling"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby": {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby",
+    "sha256": "76b4c7cb4ca9457705f9ffaabd6b903d00bcc2d3eb90c0ecfb067b21d7e6a452",
+    "bytes": 442427,
+    "sections": 16,
+    "file": "bonus/epub/f-scott-fitzgerald_the-great-gatsby.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/henry-vi-part-i": {
+    "title": "Henry VI, Part I",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/henry-vi-part-i",
+    "sha256": "fab4bdf1e0843bf6c67dd0684f7e68048509cedeab1e12b06d51e87f9e6b7ad1",
+    "bytes": 509610,
+    "sections": 11,
+    "file": "epub/william-shakespeare_henry-vi-part-i.epub",
+    "entries": [
+      [
+        26,
+        "The First Part of King Henry the Sixth"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/henry-vi-part-ii": {
+    "title": "Henry VI, Part II",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/henry-vi-part-ii",
+    "sha256": "ba32d3e5f3312bf6e7882542d563cd70a9fbc6cdbca2037a6bf629f166ed9c06",
+    "bytes": 505594,
+    "sections": 11,
+    "file": "epub/william-shakespeare_henry-vi-part-ii.epub",
+    "entries": [
+      [
+        26,
+        "The Second Part of King Henry the Sixth"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/othello": {
+    "title": "Othello",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/othello",
+    "sha256": "705e3bc392a9c35ec9b62681eeae4a0f2a06a625a0d4fa00f1c44cb2d2422e3f",
+    "bytes": 498227,
+    "sections": 11,
+    "file": "epub/william-shakespeare_othello.epub",
+    "entries": [
+      [
+        27,
+        "Othello, the Moor of Venice"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/henry-vi-part-iii": {
+    "title": "Henry VI, Part III",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/henry-vi-part-iii",
+    "sha256": "f0a7d6be594bb29f82a88a74843c3773dfe63e65bc6996b2a5027c9d7e2dd6c1",
+    "bytes": 478059,
+    "sections": 11,
+    "file": "epub/william-shakespeare_henry-vi-part-iii.epub",
+    "entries": [
+      [
+        26,
+        "The Third Part of King Henry the Sixth"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/virgil/the-aeneid/john-dryden": {
+    "title": "The Aeneid",
+    "author": "Virgil",
+    "translator": [
+      "John Dryden"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/virgil/the-aeneid/john-dryden",
+    "sha256": "4541b97f1dc61b1a6b6bad4e4be945a44af72110803809925c160b4b3014ca6e",
+    "bytes": 676583,
+    "sections": 16,
+    "file": "epub/virgil_the-aeneid_john-dryden.epub",
+    "entries": [
+      [
+        13,
+        "Aeneid"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/hamlet": {
+    "title": "Hamlet",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/hamlet",
+    "sha256": "e940b6d2d6aed84300e5589b6a9afe0ed14643e4d35f712795852c77ffb89cbe",
+    "bytes": 650945,
+    "sections": 12,
+    "file": "epub/william-shakespeare_hamlet.epub",
+    "entries": [
+      [
+        27,
+        "The Tragedy of Hamlet, Prince of Denmark"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/james-joyce/a-portrait-of-the-artist-as-a-young-man": {
+    "title": "A Portrait of the Artist as a Young Man",
+    "author": "James Joyce",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/james-joyce/a-portrait-of-the-artist-as-a-young-man",
+    "sha256": "9855d40a57e0cef489ee46212b53fefb519e4a06ba579b0f7863b2cb4b99f436",
+    "bytes": 588924,
+    "sections": 11,
+    "file": "bonus/epub/james-joyce_a-portrait-of-the-artist-as-a-young-man.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/henrik-ibsen/a-dolls-house/r-farquharson-sharp": {
+    "title": "A Doll’s House",
+    "author": "Henrik Ibsen",
+    "translator": [
+      "R. Farquharson Sharp"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/henrik-ibsen/a-dolls-house/r-farquharson-sharp",
+    "sha256": "e97e45bd4b67740ac175e55be752c442aebf6f41bcbf402b88108ffdda0947f1",
+    "bytes": 521033,
+    "sections": 9,
+    "file": "bonus/epub/henrik-ibsen_a-dolls-house_r-farquharson-sharp.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/alexander-hamilton_john-jay_james-madison/the-federalist-papers": {
+    "title": "The Federalist Papers",
+    "author": "Alexander Hamilton, John Jay, James Madison",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/alexander-hamilton_john-jay_james-madison/the-federalist-papers",
+    "sha256": "3fd5df1d161e55bcd57c5b509977d179aa35c88766a9eb3ad763fb0e9a4f87b3",
+    "bytes": 1112354,
+    "sections": 93,
+    "file": "epub/alexander-hamilton-john-jay-james-madison_the-federalist-papers.epub",
+    "entries": [
+      [
+        43,
+        "The Federalist"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/henrik-ibsen/hedda-gabler/edmund-gosse_william-archer": {
+    "title": "Hedda Gabler",
+    "author": "Henrik Ibsen",
+    "translator": [
+      "Edmund Gosse",
+      "William Archer"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/henrik-ibsen/hedda-gabler/edmund-gosse_william-archer",
+    "sha256": "e5382dedcb465ca34ff54de948d5ec76a2c6e7ac05699470bb3cd862147f2d12",
+    "bytes": 545353,
+    "sections": 12,
+    "file": "bonus/epub/henrik-ibsen_hedda-gabler_edmund-gosse-william-archer.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/macbeth": {
+    "title": "Macbeth",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/macbeth",
+    "sha256": "82a266e33cae11a4cfa0d9845d12503c15cd5237aa7ecb1e59f043af6c56dcbd",
+    "bytes": 472830,
+    "sections": 11,
+    "file": "epub/william-shakespeare_macbeth.epub",
+    "entries": [
+      [
+        27,
+        "Macbeth"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow": {
+    "title": "The Divine Comedy",
+    "author": "Dante Alighieri",
+    "translator": [
+      "Henry Wadsworth Longfellow"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow",
+    "sha256": "4eb625657200c030e1a2f216338d4390ab3f85c59c26460d10fd72454f90fe57",
+    "bytes": 1565743,
+    "sections": 14,
+    "file": "epub/dante-alighieri_the-divine-comedy_henry-wadsworth-longfellow.epub",
+    "entries": [
+      [
+        21,
+        "The Divine Comedy"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/as-you-like-it": {
+    "title": "As You Like It",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/as-you-like-it",
+    "sha256": "ac254372e7ab9191f367eb99300b0aeaea9fe0bf7e02e9453329394b3e524bee",
+    "bytes": 700683,
+    "sections": 12,
+    "file": "epub/william-shakespeare_as-you-like-it.epub",
+    "entries": [
+      [
+        26,
+        "As You Like It"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/twelfth-night": {
+    "title": "Twelfth Night",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/twelfth-night",
+    "sha256": "d801530b5d56426df00e6454be90faf2868ec6e5a4d0ced56d0440bbfd3f89fd",
+    "bytes": 369303,
+    "sections": 12,
+    "file": "epub/william-shakespeare_twelfth-night.epub",
+    "entries": [
+      [
+        27,
+        "Twelfth Night; or, What You Will"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class": {
+    "title": "The Theory of the Leisure Class",
+    "author": "Thorstein Veblen",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class",
+    "sha256": "c9fd801ab7c6db84398cbac7bd226a958ee1d47130eb81403fc50ea78a07f398",
+    "bytes": 712229,
+    "sections": 20,
+    "file": "bonus/epub/thorstein-veblen_the-theory-of-the-leisure-class.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/king-john": {
+    "title": "King John",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/king-john",
+    "sha256": "2a8f1a5d9cd2652c8380ee2911d4dd98aa65a97135faf72c492b19e9964ef733",
+    "bytes": 419693,
+    "sections": 11,
+    "file": "epub/william-shakespeare_king-john.epub",
+    "entries": [
+      [
+        26,
+        "The Life and Death of King John"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/richard-ii": {
+    "title": "Richard II",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/richard-ii",
+    "sha256": "d90f7f0cb0c87bf0f22ce255f474942d33346d828078d25bd949f3e7259372a5",
+    "bytes": 422794,
+    "sections": 11,
+    "file": "epub/william-shakespeare_richard-ii.epub",
+    "entries": [
+      [
+        26,
+        "The Tragedy of King Richard the Second"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/henry-iv-part-i": {
+    "title": "Henry IV, Part I",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/henry-iv-part-i",
+    "sha256": "2d3e20e0ff3f9bd4cc73438b129d6a998e7889ee14f71f1366a9d42626fcb12c",
+    "bytes": 446643,
+    "sections": 11,
+    "file": "epub/william-shakespeare_henry-iv-part-i.epub",
+    "entries": [
+      [
+        26,
+        "The First Part of King Henry the Fourth"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/henry-iv-part-ii": {
+    "title": "Henry IV, Part II",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/henry-iv-part-ii",
+    "sha256": "204e15d2485cd49c96c56b85b46394612c46b094530f373dd1f049849573dac1",
+    "bytes": 503331,
+    "sections": 13,
+    "file": "epub/william-shakespeare_henry-iv-part-ii.epub",
+    "entries": [
+      [
+        26,
+        "The Second Part of King Henry the Fourth"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/richard-iii": {
+    "title": "Richard III",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/richard-iii",
+    "sha256": "066aa6ea0ff8bf286ea1ac606ab0a9f7316d75270f66ee928281807f79bad876",
+    "bytes": 428174,
+    "sections": 11,
+    "file": "epub/william-shakespeare_richard-iii.epub",
+    "entries": [
+      [
+        26,
+        "The Tragedy of Richard the Third"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/moliere/tartuffe/curtis-hidden-page": {
+    "title": "Tartuffe",
+    "author": "Molière",
+    "translator": [
+      "Curtis Hidden Page"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/moliere/tartuffe/curtis-hidden-page",
+    "sha256": "e8a3072700a289bbf56ff6f32631991ed793bc3396c21783f67ec89bfedbc7e9",
+    "bytes": 521177,
+    "sections": 13,
+    "file": "bonus/epub/moliere_tartuffe_curtis-hidden-page.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/charles-dickens/little-dorrit": {
+    "title": "Little Dorrit",
+    "author": "Charles Dickens",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/charles-dickens/little-dorrit",
+    "sha256": "a460c56da35276a3f464c15dedfcbebed55cc1ea0efdaf80e9adb15721e7573f",
+    "bytes": 1151734,
+    "sections": 78,
+    "file": "bonus/epub/charles-dickens_little-dorrit.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/henry-viii": {
+    "title": "Henry VIII",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/henry-viii",
+    "sha256": "dc4e330ebd0d3fa8bb22b34fd5f0aae604d437b162dce313e91f6f98a005123c",
+    "bytes": 475687,
+    "sections": 13,
+    "file": "epub/william-shakespeare_henry-viii.epub",
+    "entries": [
+      [
+        27,
+        "The Famous History of the Life of King Henry the Eighth"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations": {
+    "title": "The Wealth of Nations",
+    "author": "Adam Smith",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations",
+    "sha256": "e981eed3ae675c25a087812246ba38b8465af27aaa45ada70344f5355f8a4737",
+    "bytes": 1354765,
+    "sections": 51,
+    "file": "epub/adam-smith_the-wealth-of-nations.epub",
+    "entries": [
+      [
+        39,
+        "An Inquiry into the Nature and Causes of the Wealth of Nations"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/alls-well-that-ends-well": {
+    "title": "All’s Well That Ends Well",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/alls-well-that-ends-well",
+    "sha256": "2f34d885a206ca5332c7620c5f2a0f5837c654d9f5f661bf346cb46cd88f8200",
+    "bytes": 623791,
+    "sections": 13,
+    "file": "epub/william-shakespeare_alls-well-that-ends-well.epub",
+    "entries": [
+      [
+        27,
+        "All's Well That Ends Well"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/the-two-gentlemen-of-verona": {
+    "title": "The Two Gentlemen of Verona",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/the-two-gentlemen-of-verona",
+    "sha256": "0c0c3930ec26e082f1c0cacab63f52bd080f81d50c831f866140ae2423360896",
+    "bytes": 629610,
+    "sections": 11,
+    "file": "epub/william-shakespeare_the-two-gentlemen-of-verona.epub",
+    "entries": [
+      [
+        26,
+        "The Two Gentlemen of Verona"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/the-taming-of-the-shrew": {
+    "title": "The Taming of the Shrew",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/the-taming-of-the-shrew",
+    "sha256": "c13546ef95442e7f2fade2d128fa44162daae6cbe684dd89fa601c0cd617de6e",
+    "bytes": 715849,
+    "sections": 12,
+    "file": "epub/william-shakespeare_the-taming-of-the-shrew.epub",
+    "entries": [
+      [
+        26,
+        "The Taming of the Shrew"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/antony-and-cleopatra": {
+    "title": "Antony and Cleopatra",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/antony-and-cleopatra",
+    "sha256": "df2f91163833ba3913568c5307f5e8718f6ad922a1950ecde8da501ee5fba08d",
+    "bytes": 652904,
+    "sections": 11,
+    "file": "epub/william-shakespeare_antony-and-cleopatra.epub",
+    "entries": [
+      [
+        27,
+        "Antony and Cleopatra"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/the-merchant-of-venice": {
+    "title": "The Merchant of Venice",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/the-merchant-of-venice",
+    "sha256": "1650e345c78dc645cf8b0a0d37bdf9ef81e1578a0d2cdfe394642fbd16b7a5fc",
+    "bytes": 448781,
+    "sections": 11,
+    "file": "epub/william-shakespeare_the-merchant-of-venice.epub",
+    "entries": [
+      [
+        26,
+        "The Merchant of Venice"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/timon-of-athens": {
+    "title": "Timon of Athens",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/timon-of-athens",
+    "sha256": "48dd553ad22695d153c8130289c86b09b40dc1725a5411c49a7c6f37abcb0745",
+    "bytes": 496903,
+    "sections": 11,
+    "file": "epub/william-shakespeare_timon-of-athens.epub",
+    "entries": [
+      [
+        27,
+        "Timon of Athens"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/pericles": {
+    "title": "Pericles",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/pericles",
+    "sha256": "3ffdd963e719eaf549a1e90eebf7cd132a4959e887c676c5856a7c1a8c44320d",
+    "bytes": 388015,
+    "sections": 11,
+    "file": "epub/william-shakespeare_pericles.epub",
+    "entries": [
+      [
+        27,
+        "Pericles, Prince of Tyre"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/coriolanus": {
+    "title": "Coriolanus",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/coriolanus",
+    "sha256": "e80c172c31993f111332dfce42ac4decc59ba2db734bca40ac6517a39eb185b2",
+    "bytes": 381403,
+    "sections": 12,
+    "file": "epub/william-shakespeare_coriolanus.epub",
+    "entries": [
+      [
+        27,
+        "Coriolanus"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/r-h-tawney/the-acquisitive-society": {
+    "title": "The Acquisitive Society",
+    "author": "R. H. Tawney",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/r-h-tawney/the-acquisitive-society",
+    "sha256": "9eb05e1c331359c3a936de548343de48fb32a7dee7874b98183bf9968197a1a6",
+    "bytes": 896835,
+    "sections": 16,
+    "file": "bonus/epub/r-h-tawney_the-acquisitive-society.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett": {
+    "title": "Dialogues",
+    "author": "Plato",
+    "translator": [
+      "Benjamin Jowett"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett",
+    "sha256": "3327f826beff77d9555223c6bf3dca1172bc353431ce941d0159ed37dcf8733e",
+    "bytes": 2974896,
+    "sections": 36,
+    "file": "epub/plato_dialogues_benjamin-jowett.epub",
+    "entries": [
+      [
+        7,
+        "Charmides"
+      ],
+      [
+        7,
+        "Lysis"
+      ],
+      [
+        7,
+        "Laches"
+      ],
+      [
+        7,
+        "Protagoras"
+      ],
+      [
+        7,
+        "Euthydemus"
+      ],
+      [
+        7,
+        "Cratylus"
+      ],
+      [
+        7,
+        "Phaedrus"
+      ],
+      [
+        7,
+        "Ion"
+      ],
+      [
+        7,
+        "Symposium"
+      ],
+      [
+        7,
+        "Meno"
+      ],
+      [
+        7,
+        "Euthyphro"
+      ],
+      [
+        7,
+        "Apology"
+      ],
+      [
+        7,
+        "Crito"
+      ],
+      [
+        7,
+        "Phaedo"
+      ],
+      [
+        7,
+        "Gorgias"
+      ],
+      [
+        7,
+        "The Republic"
+      ],
+      [
+        7,
+        "Timaeus"
+      ],
+      [
+        7,
+        "Critias"
+      ],
+      [
+        7,
+        "Parmenides"
+      ],
+      [
+        7,
+        "Theaetetus"
+      ],
+      [
+        7,
+        "Sophist"
+      ],
+      [
+        7,
+        "Statesman"
+      ],
+      [
+        7,
+        "Philebus"
+      ],
+      [
+        7,
+        "Laws"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/titus-andronicus": {
+    "title": "Titus Andronicus",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/titus-andronicus",
+    "sha256": "bc09b350625de5a87c09befaae3a3f180708808d8a85a2acbeb458db218d8aea",
+    "bytes": 399738,
+    "sections": 11,
+    "file": "epub/william-shakespeare_titus-andronicus.epub",
+    "entries": [
+      [
+        26,
+        "Titus Andronicus"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/edward-gibbon/the-history-of-the-decline-and-fall-of-the-roman-empire": {
+    "title": "The History of the Decline and Fall of the Roman Empire",
+    "author": "Edward Gibbon",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-US",
+    "identifier": "https://standardebooks.org/ebooks/edward-gibbon/the-history-of-the-decline-and-fall-of-the-roman-empire",
+    "sha256": "093185b9aaf5972d97bd97dd2248aeaabcc03a1e6ff8ab1e651c7483c1dbc994",
+    "bytes": 6086077,
+    "sections": 102,
+    "file": "epub/edward-gibbon_the-history-of-the-decline-and-fall-of-the-roman-empire.epub",
+    "entries": [
+      [
+        40,
+        "The Decline and Fall of the Roman Empire (Part 1)"
+      ],
+      [
+        41,
+        "The Decline and Fall of the Roman Empire (Part 2)"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/troilus-and-cressida": {
+    "title": "Troilus and Cressida",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/troilus-and-cressida",
+    "sha256": "ed6132e142c32ba337df82581886fd21b69f577284c465ac7109ce6c5451b6d2",
+    "bytes": 556226,
+    "sections": 12,
+    "file": "epub/william-shakespeare_troilus-and-cressida.epub",
+    "entries": [
+      [
+        27,
+        "Troilus and Cressida"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/measure-for-measure": {
+    "title": "Measure for Measure",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/measure-for-measure",
+    "sha256": "c531debaea55b598a69c547ab2b3511b6c10527eb914ecb102823339dceea70b",
+    "bytes": 793096,
+    "sections": 11,
+    "file": "epub/william-shakespeare_measure-for-measure.epub",
+    "entries": [
+      [
+        27,
+        "Measure for Measure"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/cymbeline": {
+    "title": "Cymbeline",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/cymbeline",
+    "sha256": "f35704a6aa25997c96298b8d8da1417018ed0f21c2d9dce0facda6578d08924d",
+    "bytes": 538085,
+    "sections": 11,
+    "file": "epub/william-shakespeare_cymbeline.epub",
+    "entries": [
+      [
+        27,
+        "Cymbeline"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/loves-labours-lost": {
+    "title": "Love’s Labour’s Lost",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/loves-labours-lost",
+    "sha256": "a2d0febff77128142823d0848588d93e66465455b8788f8d9f36a7ce67e33087",
+    "bytes": 653732,
+    "sections": 11,
+    "file": "epub/william-shakespeare_loves-labours-lost.epub",
+    "entries": [
+      [
+        26,
+        "Love's Labour's Lost"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/virginia-woolf/to-the-lighthouse": {
+    "title": "To the Lighthouse",
+    "author": "Virginia Woolf",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/virginia-woolf/to-the-lighthouse",
+    "sha256": "0288565b959d033135053660f70a0fe42b244adc709f37e682f6b24f1649a0e2",
+    "bytes": 1116132,
+    "sections": 49,
+    "file": "bonus/epub/virginia-woolf_to-the-lighthouse.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/geoffrey-chaucer/the-canterbury-tales": {
+    "title": "The Canterbury Tales",
+    "author": "Geoffrey Chaucer",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/geoffrey-chaucer/the-canterbury-tales",
+    "sha256": "be22d0395af950335a171ec40ff629d095877ac121c337a5e753eabf74502993",
+    "bytes": 1171646,
+    "sections": 40,
+    "file": "epub/geoffrey-chaucer_the-canterbury-tales.epub",
+    "entries": [
+      [
+        22,
+        "The Canterbury Tales"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/marcel-proust/in-search-of-lost-time/c-k-scott-moncrieff": {
+    "title": "In Search of Lost Time",
+    "author": "Marcel Proust",
+    "translator": [
+      "C. K. Scott Moncrieff"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/marcel-proust/in-search-of-lost-time/c-k-scott-moncrieff",
+    "sha256": "8097e98673274255a6939be1df1da8220652d4fc9b5c44a071e6989852658e9c",
+    "bytes": 3085971,
+    "sections": 52,
+    "file": "bonus/epub/marcel-proust_in-search-of-lost-time_c-k-scott-moncrieff.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/william-shakespeare/the-winters-tale": {
+    "title": "The Winter’s Tale",
+    "author": "William Shakespeare",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-shakespeare/the-winters-tale",
+    "sha256": "0ad4a9f9c6644021687c7feb11e42ecd86dc9c9246400b252f6367e3ddcb868f",
+    "bytes": 544453,
+    "sections": 11,
+    "file": "epub/william-shakespeare_the-winters-tale.epub",
+    "entries": [
+      [
+        27,
+        "The Winter's Tale"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/william-james/pragmatism": {
+    "title": "Pragmatism",
+    "author": "William James",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/william-james/pragmatism",
+    "sha256": "9028b58d689bf41b83f84fb3f6d220ab8e19cf66024df928802d80c4dc4c4398",
+    "bytes": 733608,
+    "sections": 16,
+    "file": "bonus/epub/william-james_pragmatism.epub",
+    "entries": [],
+    "collection": "Bonus reading"
+  },
+  "https://standardebooks.org/ebooks/virgil/the-eclogues/john-dryden": {
+    "title": "The Eclogues",
+    "author": "Virgil",
+    "translator": [
+      "John Dryden"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/virgil/the-eclogues/john-dryden",
+    "sha256": "0bed44ecb207e5ea4036788800ea59986983c0e8e553c3e039d7912ae64240aa",
+    "bytes": 596502,
+    "sections": 14,
+    "file": "epub/virgil_the-eclogues_john-dryden.epub",
+    "entries": [
+      [
+        13,
+        "Eclogues"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/virgil/the-georgics/john-dryden": {
+    "title": "The Georgics",
+    "author": "Virgil",
+    "translator": [
+      "John Dryden"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/virgil/the-georgics/john-dryden",
+    "sha256": "1c7d9f24a06e161b9be9c493a38c9faca7fce642aff3c970143c8b08919025b6",
+    "bytes": 862881,
+    "sections": 8,
+    "file": "epub/virgil_the-georgics_john-dryden.epub",
+    "entries": [
+      [
+        13,
+        "Georgics"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/herodotus/histories/g-c-macaulay": {
+    "title": "Histories",
+    "author": "Herodotus",
+    "translator": [
+      "G. C. Macaulay"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/herodotus/histories/g-c-macaulay",
+    "sha256": "b7de1775adac2a7003a0cad8a9703cbb12718c29b479688c5e6e8f85dc17adce",
+    "bytes": 1137697,
+    "sections": 18,
+    "file": "epub/herodotus_histories_g-c-macaulay.epub",
+    "entries": [
+      [
+        6,
+        "The History"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-human-understanding": {
+    "title": "An Enquiry Concerning Human Understanding",
+    "author": "David Hume",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-human-understanding",
+    "sha256": "275aff3f7afd94d0eadee57decfabfff9a58add7b6df7238ba4c2d06958f02a4",
+    "bytes": 701394,
+    "sections": 17,
+    "file": "epub/david-hume_an-enquiry-concerning-human-understanding.epub",
+    "entries": [
+      [
+        35,
+        "An Enquiry Concerning Human Understanding"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/aeschylus/the-libation-bearers/gilbert-murray": {
+    "title": "The Libation Bearers",
+    "author": "Aeschylus",
+    "translator": [
+      "Gilbert Murray"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/aeschylus/the-libation-bearers/gilbert-murray",
+    "sha256": "f59436acde4936ff84f1f11bcac7b3fccf366699693142eab29dfd24baa1121c",
+    "bytes": 435537,
+    "sections": 9,
+    "file": "epub/aeschylus_the-libation-bearers_gilbert-murray.epub",
+    "entries": [
+      [
+        5,
+        "Choephoroe"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/aeschylus/the-eumenides/gilbert-murray": {
+    "title": "The Eumenides",
+    "author": "Aeschylus",
+    "translator": [
+      "Gilbert Murray"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/aeschylus/the-eumenides/gilbert-murray",
+    "sha256": "c7156814404d9e94a037ab2f42a9c98b97a3d5196968f13fa26f0afabd52db84",
+    "bytes": 473307,
+    "sections": 9,
+    "file": "epub/aeschylus_the-eumenides_gilbert-murray.epub",
+    "entries": [
+      [
+        5,
+        "The Eumenides"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/jean-jacques-rousseau/the-social-contract/g-d-h-cole": {
+    "title": "The Social Contract",
+    "author": "Jean-Jacques Rousseau",
+    "translator": [
+      "G. D. H. Cole"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/jean-jacques-rousseau/the-social-contract/g-d-h-cole",
+    "sha256": "d72c2e90479a594eb0e9746b383934e93b56095b01a7513f25ab324ccacbdd24",
+    "bytes": 612078,
+    "sections": 61,
+    "file": "epub/jean-jacques-rousseau_the-social-contract_g-d-h-cole.epub",
+    "entries": [
+      [
+        38,
+        "The Social Contract"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/thucydides/history-of-the-peloponnesian-war/richard-crawley": {
+    "title": "History of the Peloponnesian War",
+    "author": "Thucydides",
+    "translator": [
+      "Richard Crawley"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/thucydides/history-of-the-peloponnesian-war/richard-crawley",
+    "sha256": "3cc66f7007d19756610358c693817f05797e9c40cd4b2c3ab061c15eb52c763f",
+    "bytes": 2606378,
+    "sections": 41,
+    "file": "epub/thucydides_history-of-the-peloponnesian-war_richard-crawley.epub",
+    "entries": [
+      [
+        6,
+        "History of the Peloponnesian War"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/thomas-hobbes/leviathan": {
+    "title": "Leviathan",
+    "author": "Thomas Hobbes",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/thomas-hobbes/leviathan",
+    "sha256": "24eab7a9810eaaa3636cc655db45e64ac0ecdc3d747f3a46f8bcc2ef14b82ccf",
+    "bytes": 998266,
+    "sections": 60,
+    "file": "epub/thomas-hobbes_leviathan.epub",
+    "entries": [
+      [
+        23,
+        "Leviathan"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/sophocles/oedipus-rex/francis-storr": {
+    "title": "Oedipus Rex",
+    "author": "Sophocles",
+    "translator": [
+      "Francis Storr"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/sophocles/oedipus-rex/francis-storr",
+    "sha256": "748f1011de50da49074ed4ba3e11ba503a48977a6f9db934b0c94e46e4b284d1",
+    "bytes": 457799,
+    "sections": 9,
+    "file": "epub/sophocles_oedipus-rex_francis-storr.epub",
+    "entries": [
+      [
+        5,
+        "Oedipus the King"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/john-locke/two-treatises-of-government": {
+    "title": "Two Treatises of Government",
+    "author": "John Locke",
+    "translator": [],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/john-locke/two-treatises-of-government",
+    "sha256": "22fdffdd824615b58e678b2a741d1809ec3c7d9471c722c58709d10488a2e185",
+    "bytes": 740206,
+    "sections": 39,
+    "file": "epub/john-locke_two-treatises-of-government.epub",
+    "entries": [
+      [
+        35,
+        "Concerning Civil Government, Second Essay"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/sophocles/oedipus-at-colonus/francis-storr": {
+    "title": "Oedipus at Colonus",
+    "author": "Sophocles",
+    "translator": [
+      "Francis Storr"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/sophocles/oedipus-at-colonus/francis-storr",
+    "sha256": "27abff4d4e607c884ab91fa10eaa672a5a69a62b44405e08d18cd573a8ebef41",
+    "bytes": 490413,
+    "sections": 9,
+    "file": "epub/sophocles_oedipus-at-colonus_francis-storr.epub",
+    "entries": [
+      [
+        5,
+        "Oedipus at Colonus"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/sophocles/antigone/francis-storr": {
+    "title": "Antigone",
+    "author": "Sophocles",
+    "translator": [
+      "Francis Storr"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/sophocles/antigone/francis-storr",
+    "sha256": "f52b527665544dc20a820a91cfa94636bbb7f1a955676f84d965cc07b7dddc64",
+    "bytes": 480326,
+    "sections": 8,
+    "file": "epub/sophocles_antigone_francis-storr.epub",
+    "entries": [
+      [
+        5,
+        "Antigone"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/rene-descartes/philosophical-works/john-veitch": {
+    "title": "Philosophical Works",
+    "author": "René Descartes",
+    "translator": [
+      "John Veitch"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/rene-descartes/philosophical-works/john-veitch",
+    "sha256": "d1d0f9f358dd46cde2d71b677a44f00eecdfadd174dadf017cab833dccc81a97",
+    "bytes": 582905,
+    "sections": 9,
+    "file": "epub/rene-descartes_philosophical-works_john-veitch.epub",
+    "entries": [
+      [
+        31,
+        "Discourse on the Method"
+      ],
+      [
+        31,
+        "Meditations on First Philosophy"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/sophocles/electra/francis-storr": {
+    "title": "Electra",
+    "author": "Sophocles",
+    "translator": [
+      "Francis Storr"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/sophocles/electra/francis-storr",
+    "sha256": "5e0898c1da283a534eb693b8ade2f640899e384b2c85f74e248a1a500d2fe2bf",
+    "bytes": 425066,
+    "sections": 9,
+    "file": "epub/sophocles_electra_francis-storr.epub",
+    "entries": [
+      [
+        5,
+        "Electra"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/sophocles/the-trachiniae/francis-storr": {
+    "title": "The Trachiniae",
+    "author": "Sophocles",
+    "translator": [
+      "Francis Storr"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/sophocles/the-trachiniae/francis-storr",
+    "sha256": "5af46e2818ab06c9cc54de0e04eea00397a3c36757a6c845781bc5eb459cca09",
+    "bytes": 350507,
+    "sections": 9,
+    "file": "epub/sophocles_the-trachiniae_francis-storr.epub",
+    "entries": [
+      [
+        5,
+        "The Trachiniae"
+      ]
+    ]
+  },
+  "https://standardebooks.org/ebooks/sophocles/philoctetes/francis-storr": {
+    "title": "Philoctetes",
+    "author": "Sophocles",
+    "translator": [
+      "Francis Storr"
+    ],
+    "rights": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "language": "en-GB",
+    "identifier": "https://standardebooks.org/ebooks/sophocles/philoctetes/francis-storr",
+    "sha256": "227565de97368c0b883d81cf2529aca4743e86b78bb361cce5a86de1b9194634",
+    "bytes": 526648,
+    "sections": 9,
+    "file": "epub/sophocles_philoctetes_francis-storr.epub",
+    "entries": [
+      [
+        5,
+        "Philoctetes"
       ]
     ]
   }

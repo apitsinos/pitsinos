@@ -17,18 +17,42 @@ const pendingCount=D.filter(r=>!available(r)).length;
 const pdfActions=r=>'<a class="btn solid" href="'+root+esc(r.pdfFile)+'">Open PDF</a><a class="btn" href="'+root+esc(r.pdfFile)+'" download>Download PDF ↓</a>';
 const pdfLink=(i,label)=>'<a href="'+root+IDEAS[i].file+'">'+esc(label)+'</a>';
 function editionSource(k){
- const {source,sourceUrl}=B[k],label=esc(source||(k==='agamemnon'?'Standard Ebooks':'Gutenberg '+k.slice(2)));
+ const {source,sourceUrl}=B[k],label=esc(source||(k.startsWith('pg')?'Project Gutenberg '+k.slice(2):'Local EPUB'));
  return sourceUrl?'<a href="'+esc(sourceUrl)+'">'+label+'</a>':label;
 }
+function translation(k,r){
+ const names=B[k].source==='Standard Ebooks'?B[k].translator.join(', '):r?.hostedTranslator||'';
+ return names?' · '+esc(names):'';
+}
+function editionButtons(r){
+ const preferred=r.files.some(k=>B[k].source==='Standard Ebooks');
+ if(!preferred&&r.files.length===1)return openBtn(r.files[0],r.id)+epub(r.files[0]);
+ return r.files.map((k,i)=>{
+  const primary=preferred&&i===0;
+  const partNumber=i+(preferred?0:1);
+  const part=r.files.length>(preferred?2:1)&&partNumber?' · Part '+partNumber:'';
+  return '<div class="actions edition-option"><small>'+editionSource(k)+part+translation(k,r)+(primary&&r.files.length>1?' · Preferred':'')+'</small>'+openBtn(k,r.id)+epub(k)+'</div>';
+ }).join('');
+}
 function row(r){
- const [k,...others]=r.files;
- return '<article class="row">'+icon(r.v)+'<div class="content"><span class="tag">Vol. '+pad(r.v)+' · '+esc(r.a)+'</span><h3>'+esc(r.b)+'</h3>'+(r.note?'<p class="muted">'+esc(r.note)+'</p>':'')+
- (r.t||r.sub.length||k||r.pdfFile?'<details><summary>Edition &amp; contents</summary>'+(r.t?'<p>1952 edition · '+esc(r.t)+'</p>':'')+r.files.map(i=>'<p>'+esc(B[i].title)+' · '+editionSource(i)+(r.hostedTranslator?' · '+esc(r.hostedTranslator):'')+' · '+(B[i].bytes/1e6).toFixed(2)+' MB</p>').join('')+(r.pdfEdition?'<p>'+esc(r.pdfEdition)+'</p>':'')+(r.sub.length?'<ul>'+r.sub.map((x,j)=>'<li>'+(r.pdfStart?pdfLink(r.pdfStart+j,x):esc(x))+'</li>').join('')+'</ul>':'')+'</details>':'')+'</div><div class="actions">'+(k?(others.length?'<div>'+r.files.map((f,i)=>'<div class="actions"><small>'+(r.id===284?'Ed. ':'Part ')+(i+1)+'</small>'+openBtn(f,r.id)+epub(f)+'</div>').join('')+'</div>':openBtn(k,r.id)+epub(k)):r.pdfStart?'<a class="btn solid" href="ideas/index.html?vol='+r.v+'">Browse PDFs</a>':r.pdfFile?pdfActions(r):'<span class="pending">Edition pending</span>')+'<button data-save="'+r.id+'" aria-label="Save '+esc(r.b)+'" aria-pressed="'+saved.has(r.id)+'">'+(saved.has(r.id)?'★':'☆')+'</button></div></article>'
+ const [first]=r.files;
+ const details=r.t||r.sub.length||first||r.pdfFile
+  ?'<details><summary>Edition &amp; contents</summary>'+(r.t?'<p>1952 edition · '+esc(r.t)+'</p>':'')+
+   r.files.map(k=>'<p>'+esc(B[k].title)+' · '+editionSource(k)+translation(k,r)+' · '+(B[k].bytes/1e6).toFixed(2)+' MB</p>').join('')+
+   (r.pdfEdition?'<p>'+esc(r.pdfEdition)+'</p>':'')+
+   (r.sub.length?'<ul>'+r.sub.map((x,j)=>'<li>'+(r.pdfStart?pdfLink(r.pdfStart+j,x):esc(x))+'</li>').join('')+'</ul>':'')+'</details>'
+  :'';
+ const actions=first?editionButtons(r):r.pdfStart?'<a class="btn solid" href="ideas/index.html?vol='+r.v+'">Browse PDFs</a>':
+  r.pdfFile?pdfActions(r):'<span class="pending">Edition pending</span>';
+ return '<article class="row">'+icon(r.v)+'<div class="content"><span class="tag">Vol. '+pad(r.v)+' · '+esc(r.a)+'</span><h3>'+esc(r.b)+'</h3>'+
+  (r.note?'<p class="muted">'+esc(r.note)+'</p>':'')+details+'</div><div class="actions">'+
+  (first&&(r.files.length>1||B[first].source==='Standard Ebooks')?'<div class="edition-options">'+actions+'</div>':actions)+
+  '<button data-save="'+r.id+'" aria-label="Save '+esc(r.b)+'" aria-pressed="'+saved.has(r.id)+'">'+(saved.has(r.id)?'★':'☆')+'</button></div></article>';
 }
 document.addEventListener('click',e=>{let id=+e.target.dataset.save;if(!id)return;if(saved.has(id))saved.delete(id);else saved.add(id);save('saved',[...saved]);e.target.textContent=saved.has(id)?'★':'☆';e.target.setAttribute('aria-pressed',saved.has(id));if($('saved')?.classList.contains('active'))render()});
 let group=params.get('status')||'available',running=false;
 function catalog(){
- main.innerHTML='<div class="hero"><div class="wrap"><span class="eyebrow">The 1952 collection &nbsp; / &nbsp; 54 volumes</span><h1>Great Books<br><em>of the Western World</em></h1><div class="stats">'+D.length+' entries <span>·</span> '+keys.length+' EPUBs <span>·</span> '+(IDEAS.length-1)+' Great Ideas</div></div><small>Gustave Doré · The Divine Comedy</small></div><div class="wrap"><div class="filters">'+search('Search titles, authors or topics')+volumeSelect+'<button id="full">Search book text</button></div><div class="line"><div class="actions">'+[['available','Available'],['all','All entries'],['pending','Pending'],['saved','Saved']].map(([a,t])=>'<button class="chip" id="'+a+'">'+t+'</button>').join('')+'</div><p class="muted" id="count" aria-live="polite"></p></div><div id="pack"></div><div id="results"></div></div>';
+ main.innerHTML='<div class="hero"><div class="wrap"><span class="eyebrow">The 1952 collection &nbsp; / &nbsp; 54 volumes</span><h1>Great Books<br><em>of the Western World</em></h1><div class="stats">'+D.length+' entries <span>·</span> '+books().length+' EPUBs <span>·</span> '+(IDEAS.length-1)+' Great Ideas</div></div><small>Gustave Doré · The Divine Comedy</small></div><div class="wrap"><div class="filters">'+search('Search titles, authors or topics')+volumeSelect+'<button id="full">Search book text</button></div><div class="line"><div class="actions">'+[['available','Available'],['all','All entries'],['pending','Pending'],['saved','Saved']].map(([a,t])=>'<button class="chip" id="'+a+'">'+t+'</button>').join('')+'</div><p class="muted" id="count" aria-live="polite"></p></div><div id="pack"></div><div id="results"></div></div>';
  $('volume').value=params.get('vol')||'';$('q').value=params.get('q')||'';
  for(let id of ['available','all','pending','saved'])$(id).onclick=()=>{group=id;render()};
  $('volume').onchange=()=>{if($('volume').value)group='all';render()};$('q').oninput=render;
@@ -78,10 +102,10 @@ function plan(){
 }
 function files(){
  const read=page=='read';
- main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser. Your place is saved on this device.':keys.length+' EPUBs from Project Gutenberg, Standard Ebooks, and the Internet Archive. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
+ main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser. Your place is saved on this device.':books().length+' EPUBs from Project Gutenberg, Standard Ebooks, and the Internet Archive. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
  let l=get('last');if(read&&l&&keys.includes(l.k))$('last').innerHTML='<a class="btn solid" href="'+url(l.k,l.id)+'">Resume reading →</a>';
  function show(){let v=$('volume').value,a=books(v).filter(k=>norm(B[k].title+' '+B[k].by+' '+k+' '+D.filter(r=>r.files.includes(k)).map(r=>r.b).join(' ')).includes(norm($('q').value)));
- $('tools').innerHTML='<small>'+a.length+' files</small>'+(!read?zipButton(v):'');$('results').innerHTML=a.map(k=>'<article class="row"><div class="content"><small>'+esc(B[k].by)+' · '+(B[k].bytes/1e6).toFixed(2)+' MB</small><h3>'+esc(B[k].title)+'</h3></div><div class="actions">'+openBtn(k)+epub(k)+'</div></article>').join('')||no}
+ $('tools').innerHTML='<small>'+a.length+' files</small>'+(!read?zipButton(v):'');$('results').innerHTML=a.map(k=>'<article class="row"><div class="content"><small>'+esc(B[k].by)+' · '+editionSource(k)+translation(k)+' · '+(B[k].bytes/1e6).toFixed(2)+' MB</small><h3>'+esc(B[k].title)+'</h3></div><div class="actions">'+openBtn(k)+epub(k)+'</div></article>').join('')||no}
  $('q').oninput=$('volume').onchange=show;show()
 }
 async function loadBook(k,plain=false){
@@ -99,10 +123,23 @@ async function loadBook(k,plain=false){
  let sp=all(o,'itemref').map(e=>man[e.getAttribute('idref')]).filter(Boolean),nc=Object.values(man).find(n=>n.endsWith('.ncx'));
  let html=new Set(items.filter(e=>e.getAttribute('media-type')==='text/html').map(e=>man[e.id]));
  function dest(n,x){let i=sp.indexOf(path(n,x));return i<0?null:i+'#'+decodeURIComponent(x.split('#')[1]||'')}
- let toc=[];
+ let toc=[],start=null;
  if(nc)for(let e of all(xml(await file(nc)),'navPoint')){let loc=dest(nc,all(e,'content')[0].getAttribute('src'));if(loc)toc.push([all(e,'text')[0].textContent.trim().slice(0,160),loc])}
+ const navItem=items.find(e=>(e.getAttribute('properties')||'').split(/\s+/).includes('nav'));
+ if(navItem&&(!toc.length||B[k].source==='Standard Ebooks')){
+  const navPath=man[navItem.id],navs=all(xml(await file(navPath)),'nav');
+  const type=e=>e.getAttributeNS('http://www.idpf.org/2007/ops','type')||'';
+  const contents=navs.find(e=>type(e)==='toc');
+  const landmarks=navs.find(e=>type(e)==='landmarks');
+  if(!toc.length&&contents)for(const link of all(contents,'a')){
+   const loc=dest(navPath,link.getAttribute('href'));
+   if(loc)toc.push([link.textContent.trim().slice(0,160),loc]);
+  }
+  const body=landmarks&&all(landmarks,'a').find(e=>type(e).split(/\s+/).includes('bodymatter'));
+  if(body)start=dest(navPath,body.getAttribute('href'));
+ }
  if(!toc.length&&B[k].toc)toc=B[k].toc;
- if(!nc&&k==='agamemnon')toc=[['Preface','2#'],['Dramatis personae','3#'],['Agamemnon','6#'],['Endnotes','7#']];
+ if(!toc.length&&k==='agamemnon')toc=[['Preface','2#'],['Dramatis personae','3#'],['Agamemnon','6#'],['Endnotes','7#']];
  let pics={};
  async function section(i){
  let n=sp[i],str=await file(n);
@@ -125,7 +162,7 @@ async function loadBook(k,plain=false){
  for(let c of el.childNodes)node.appendChild(copy(c));return node}
  let view=copy(body);await Promise.all(wait);return view.innerHTML
  }
- return {n:sp.length,toc,section}
+ return {n:sp.length,toc,section,start}
 }
 async function scan(q){
  let ticket=++seq;running=true;$('full').textContent='Stop search';$('results').innerHTML='';$('pack').innerHTML='';let list=books($('volume').value),hits=0,fail=0;
@@ -142,12 +179,12 @@ async function scan(q){
 }
 async function reader(k){
  let r=find(params.get('work')),b=B[k],id=r?.id||'',pos='position'+k+'-'+id,sz=get('size',21);
- main.innerHTML=intro(esc(r?.b||b.title),esc(b.by)+' · '+esc(b.title))+'<div class="line"><a href="'+root+'index.html'+(r?'?vol='+r.v+'&status=all':'')+'">← Back to catalog</a>'+epub(k)+'</div><div class="actions toc"><select id="contents" aria-label="Contents"></select><button id="prev">← Prev</button><button id="next">Next →</button><button id="sm" aria-label="Smaller type">A−</button><button id="lg" aria-label="Larger type">A+</button></div><div class="line"><small id="status">Opening book…</small><button class="ghost" id="start">Start over</button></div><article id="article" class="reader"></article><div class="line"><button id="back">Previous section</button><button id="forward">Next section</button></div></div>';
+ main.innerHTML=intro(esc(r?.b||b.bonusTitle||b.title),esc(b.by)+' · '+editionSource(k)+translation(k,r))+'<div class="line"><a href="'+root+(b.bonus?'bonus/index.html':'index.html'+(r?'?vol='+r.v+'&status=all':''))+'">← Back to '+(b.bonus?'bonus reading':'catalog')+'</a>'+epub(k)+'</div><div class="actions toc"><select id="contents" aria-label="Contents"></select><button id="prev">← Prev</button><button id="next">Next →</button><button id="sm" aria-label="Smaller type">A−</button><button id="lg" aria-label="Larger type">A+</button></div><div class="line"><small id="status">Opening book…</small><button class="ghost" id="start">Start over</button></div><article id="article" class="reader"></article><div class="line"><button id="back">Previous section</button><button id="forward">Next section</button></div></div>';
  let bk=await loadBook(k),idx=0,view=$('article'),toc=$('contents'),ready=false,loadId=0;
  toc.innerHTML='<option value="">Contents</option>'+bk.toc.map(([t,p])=>'<option value="'+esc(p)+'">'+esc(t)+'</option>').join('');
  function resize(n){sz=Math.max(15,Math.min(36,sz+n));view.style.fontSize=sz+'px';save('size',sz)}
  resize(0);$('sm').onclick=()=>resize(-2);$('lg').onclick=()=>resize(2);
- const first=(r?.files[0]===k?r?.loc:null)||bk.toc[0]?.[1]||'0#';
+ const first=r?.editionLocations?.[k]||(r?.files[0]===k?r?.loc:null)||b.start||bk.start||bk.toc[0]?.[1]||'0#';
  async function go(loc,restore=0,initial=false){
  let [num,anchor]=loc.split('#'),i=+num;if(!Number.isInteger(i)||i<0||i>=bk.n)return;
  ready=false;let token=++loadId;let content=await bk.section(i);if(token!==loadId)return;idx=i;view.innerHTML=content;
@@ -171,6 +208,21 @@ async function reader(k){
  await go(last[0],last[1],true);
  addEventListener('pagehide',()=>{if(ready)save(pos,[idx+'#',Math.max(0,scrollY-view.offsetTop+125)])})
 }
+function bonus(){
+ const titles=keys.filter(k=>B[k].bonus).sort((a,b)=>(B[a].bonusTitle||B[a].title).localeCompare(B[b].bonusTitle||B[b].title));
+ main.innerHTML=intro('Bonus reading','Standard Ebooks editions from outside the original 54-volume collection.')+
+  '<div class="filters">'+search('Find a bonus title or author')+'</div><div id="results"></div></div>';
+ function show(){
+  $('results').innerHTML=titles.filter(k=>norm([B[k].title,B[k].bonusTitle,B[k].by].join(' ')).includes(norm($('q').value))).map(k=>{
+   const book=B[k];
+   return '<article class="row"><div class="content"><span class="tag">'+esc(book.by)+'</span><h3>'+
+    esc(book.bonusTitle||book.title)+'</h3><small>'+editionSource(k)+translation(k)+'</small></div><div class="actions">'+openBtn(k)+epub(k)+'</div></article>';
+  }).join('')||no;
+ }
+ $('q').oninput=show;
+ show();
+}
+if(page==='bonus')bonus();
 if(page==='catalog')catalog();
 if(page==='plan')plan();
 if(page==='ideas')ideas();
