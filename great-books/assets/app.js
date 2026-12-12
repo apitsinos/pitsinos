@@ -12,10 +12,12 @@ const volumeSelect='<select id="volume" aria-label="Volume"><option value="">All
 const icon=v=>'<div aria-hidden="true" class="book" style="--cover:'+['#31475b','#25544b','#833e37','#776039','#294456','#675064'][v%6]+'">'+pad(v)+'</div>';
 const no='<div class="empty">No matching entries. Try another title or volume.</div>';
 const meta=r=>[r.a,r.b,r.g,r.t,V[r.v],...r.sub].join(' ');
+const chapterSource=i=>i===70?'https://drive.google.com/file/d/1FY9wbEVyTXV7TTusf-9N-jeXwsGr03ZH/view':root+IDEAS[i].file;
+const pdfLink=(i,label)=>'<a href="'+chapterSource(i)+'">'+esc(label)+'</a>';
 function row(r){
  const [k,...others]=r.files;
  return '<article class="row">'+icon(r.v)+'<div class="content"><span class="tag">Vol. '+pad(r.v)+' · '+esc(r.a)+'</span><h3>'+esc(r.b)+'</h3>'+(r.note?'<p class="muted">'+esc(r.note)+'</p>':'')+
- (r.t||r.sub.length||k?'<details><summary>Edition &amp; contents</summary>'+(r.t?'<p>1952 edition · '+esc(r.t)+'</p>':'')+r.files.map(i=>'<p>'+esc(B[i].title)+' · '+(i==='agamemnon'?'Standard Ebooks':'Gutenberg '+i.slice(2))+' · '+(B[i].bytes/1e6).toFixed(2)+' MB</p>').join('')+(r.sub.length?'<ul>'+r.sub.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+'</details>':'')+'</div><div class="actions">'+(k?(others.length?'<div>'+r.files.map((f,i)=>'<div class="actions"><small>'+(r.id===284?'Ed. ':'Part ')+(i+1)+'</small>'+openBtn(f,r.id)+epub(f)+'</div>').join('')+'</div>':openBtn(k,r.id)+epub(k)):'<span class="pending">Edition pending</span>')+'<button data-save="'+r.id+'" aria-label="Save '+esc(r.b)+'" aria-pressed="'+saved.has(r.id)+'">'+(saved.has(r.id)?'★':'☆')+'</button></div></article>'
+ (r.t||r.sub.length||k?'<details><summary>Edition &amp; contents</summary>'+(r.t?'<p>1952 edition · '+esc(r.t)+'</p>':'')+r.files.map(i=>'<p>'+esc(B[i].title)+' · '+(i==='agamemnon'?'Standard Ebooks':'Gutenberg '+i.slice(2))+' · '+(B[i].bytes/1e6).toFixed(2)+' MB</p>').join('')+(r.sub.length?'<ul>'+r.sub.map((x,j)=>'<li>'+(r.pdfStart?pdfLink(r.pdfStart+j,x):esc(x))+'</li>').join('')+'</ul>':'')+'</details>':'')+'</div><div class="actions">'+(k?(others.length?'<div>'+r.files.map((f,i)=>'<div class="actions"><small>'+(r.id===284?'Ed. ':'Part ')+(i+1)+'</small>'+openBtn(f,r.id)+epub(f)+'</div>').join('')+'</div>':openBtn(k,r.id)+epub(k)):r.pdfStart?'<a class="btn solid" href="ideas/index.html?vol='+r.v+'">Browse PDFs</a>':'<span class="pending">Edition pending</span>')+'<button data-save="'+r.id+'" aria-label="Save '+esc(r.b)+'" aria-pressed="'+saved.has(r.id)+'">'+(saved.has(r.id)?'★':'☆')+'</button></div></article>'
 }
 document.addEventListener('click',e=>{let id=+e.target.dataset.save;if(!id)return;if(saved.has(id))saved.delete(id);else saved.add(id);save('saved',[...saved]);e.target.textContent=saved.has(id)?'★':'☆';e.target.setAttribute('aria-pressed',saved.has(id));if($('saved')?.classList.contains('active'))render()});
 let group=params.get('status')||'available',running=false;
@@ -29,7 +31,7 @@ function catalog(){
 let seq=0;
 function render(){
  seq++;running=false;$('full').textContent='Search book text';
- let v=$('volume').value,terms=norm($('q').value).split(' '),a=D.filter(r=>(!v||v==r.v)&&terms.every(t=>norm(meta(r)).includes(t))&&(group=='all'||group=='available'&&r.files.length||group=='pending'&&!r.files.length||group=='saved'&&saved.has(r.id)));
+ let v=$('volume').value,terms=norm($('q').value).split(' '),a=D.filter(r=>(!v||v==r.v)&&terms.every(t=>norm(meta(r)).includes(t))&&(group=='all'||group=='available'&&(r.files.length||r.pdfStart)||group=='pending'&&!r.files.length&&!r.pdfStart||group=='saved'&&saved.has(r.id)));
  for(let id of ['available','all','pending','saved']){$(id).classList.toggle('active',group==id);$(id).setAttribute('aria-pressed',group==id)}
  $('count').textContent=a.length+' '+(a.length===1?'entry':'entries');
  $('results').innerHTML=a.map(row).join('')||no;
@@ -48,9 +50,19 @@ document.addEventListener('click',async e=>{
  }catch{alert('Could not package all files. Try a smaller volume or download each EPUB separately.')}finally{b.disabled=false;b.textContent=old}
 });
 function ideas(){
- let a=D[1].sub.concat(D[2].sub);
- main.innerHTML=intro('The 102 Great Ideas','Explore the topics of the two-volume Syntopicon. Each topic has a suggested starting point in this library. These pairings are independent recommendations. The original essays and page references are pending.')+'<div class="filters">'+search('Find an idea')+'<select id="part" aria-label="Part"><option value="">Both volumes</option><option value="2">II · Angel to Love</option><option value="3">III · Man to World</option></select></div><div class="grid" id="results"></div></div>';
- function show(){$('results').innerHTML=a.map((x,i)=>{let r=find(IDEAS[i]),v=i<50?2:3;return ($('part').value&&$('part').value!=v)||!norm(x).includes(norm($('q').value))?'':'<article class="tile"><span class="tag">Vol. '+v+' / Idea '+pad(i+1)+'</span><h3>'+esc(x)+'</h3><a href="'+url(r.files[0],r.id)+'">'+esc(r.b)+' →</a><small>'+esc(r.a)+'</small></article>'}).join('')||no}
+ main.innerHTML=intro('The 102 Great Ideas','Read the individual chapters of the <em>Syntopicon</em> in volumes II and III. To look up a related term, open the '+pdfLink(0,'Inventory of Terms (PDF)')+'.')+'<div class="filters">'+search('Find an idea by name or number')+'<select id="part" aria-label="Volume"><option value="">Both volumes</option><option value="2">II · Angel to Love</option><option value="3">III · Man to World</option></select></div><div class="grid" id="results"></div></div>';
+ $('part').value=['2','3'].includes(params.get('vol'))?params.get('vol'):'';
+ $('q').value=params.get('q')||'';
+ function show(){
+  let term=norm($('q').value.replaceAll('&',' and ')),vol=$('part').value;
+  $('results').innerHTML=IDEAS.map((book,i)=>{
+   let v=i<=50?2:3;
+   if(!i||(vol&&vol!=v)||(/^\d+$/.test(term)?+term!==i:!norm(book.title+(i===95?' and despotism':'')).includes(term)))return '';
+   return '<article class="tile chapter"><span class="tag">Vol. '+(v===2?'II':'III')+' · Idea '+pad(i)+'</span><h3>'+pdfLink(i,book.title)+'</h3><div class="line"><small>PDF · '+book.pages+' pages · '+(book.bytes/1e6).toFixed(1)+' MB</small>'+(i===70?'<a href="'+chapterSource(i)+'">Google Drive ↗</a>':'<a download aria-label="Download '+esc(book.title)+' PDF" href="'+root+book.file+'">Download ↓</a>')+'</div></article>'
+  }).join('')||'<p class="empty">No matching ideas. Try another title or volume.</p>';
+  let query=new URLSearchParams();if(vol)query.set('vol',vol);if($('q').value)query.set('q',$('q').value);
+  if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+(query.size?'?'+query:''))
+ }
  $('part').onchange=$('q').oninput=show;show()
 }
 function plan(){
@@ -155,4 +167,4 @@ if(page==='plan')plan();
 if(page==='ideas')ideas();
 if(page==='epub'||page==='read'&&!keys.includes(params.get('book')))files();
 if(page==='read'&&keys.includes(params.get('book')))reader(params.get('book')).catch(()=>{$('status').textContent='The browser reader could not load this book. Use the EPUB download above.'});
-if(page==='pdf')main.innerHTML=intro('PDF shelf','No scanned book editions are available yet. The two printable guides below document the library and its gaps.')+'<div class="grid"><section class="tile"><span class="tag">319 entries</span><h2>Catalog</h2><a href="catalog.pdf">Download catalog ↓</a></section><section class="tile"><span class="tag">137 entries</span><h2>Outstanding works</h2><a href="outstanding.pdf">Download checklist ↓</a></section></div></div>';
+if(page==='pdf')main.innerHTML=intro('PDF shelf','Read the Syntopicon by chapter or download a printable guide to the collection.')+'<div class="grid"><section class="tile"><span class="tag">Volumes II and III</span><h2>The Syntopicon</h2><a href="../ideas/index.html">Browse all 102 chapters →</a>'+pdfLink(0,'Inventory of Terms ↗')+'</section><section class="tile"><span class="tag">319 entries</span><h2>Catalog</h2><a href="catalog.pdf">Download catalog ↓</a></section><section class="tile"><span class="tag">135 entries</span><h2>Outstanding works</h2><a href="outstanding.pdf">Download checklist ↓</a></section></div></div>';
