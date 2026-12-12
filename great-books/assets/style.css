@@ -13,3 +13,96 @@
 .chapter .line small{font:13px system-ui}
 
 .edition-options{display:grid;gap:8px}.edition-option small{flex-basis:100%}.edition-option:not(:first-child)>.solid{background:#fffef9;color:var(--green);border-color:#ccd1c6}
+
+/* Illustrated 1952 table of contents */
+.contents-heading {
+  padding: 32px 0 17px;
+  text-align: center;
+}
+.contents-heading h1 {
+  margin: 7px 0 9px;
+  font-size: clamp(32px, 4.5vw, 58px);
+}
+.contents-heading p {
+  margin: 0;
+  color: #556963;
+}
+.contents-spread {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  width: min(1250px, 96%);
+  margin: 0 auto;
+  aspect-ratio: 3 / 2;
+}
+.contents-leaf {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 5%;
+  padding: 15% 6% 13% 15%;
+  color: #472d1d;
+  background: #f8e4b9 url(illustrated-index.jpg) left center / 200% 100% no-repeat;
+}
+.contents-leaf + .contents-leaf {
+  padding-inline: 6% 15%;
+  background-position: right center;
+}
+.contents-column {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.contents-column a {
+  display: grid;
+  grid-template-columns: 2ch minmax(0, 1fr);
+  gap: .65em;
+  align-items: baseline;
+  padding: 5px 4px;
+  border-radius: 3px;
+  color: inherit;
+  font: 600 clamp(15px, 1.4vw, 18px)/1.25 Georgia, serif;
+  text-decoration: none;
+}
+.contents-column a:hover,
+.contents-column a:focus-visible {
+  background: #89522324;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.contents-number {
+  color: #784628;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+@media (max-width: 860px) {
+  .contents-spread {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    width: min(650px, 96%);
+    aspect-ratio: auto;
+  }
+  .contents-leaf,
+  .contents-leaf + .contents-leaf {
+    gap: 6%;
+    padding: 11% 12%;
+    background-size: 200% 100%;
+  }
+  .contents-column a {
+    min-height: 32px;
+    padding-block: 6px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 430px) {
+  .contents-leaf,
+  .contents-leaf + .contents-leaf {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 13% 12%;
+  }
+  .contents-column a {
+    min-height: 44px;
+    align-content: center;
+  }
+}

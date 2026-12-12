@@ -51,6 +51,25 @@ function row(r){
 }
 document.addEventListener('click',e=>{let id=+e.target.dataset.save;if(!id)return;if(saved.has(id))saved.delete(id);else saved.add(id);save('saved',[...saved]);e.target.textContent=saved.has(id)?'★':'☆';e.target.setAttribute('aria-pressed',saved.has(id));if($('saved')?.classList.contains('active'))render()});
 let group=params.get('status')||'available',running=false;
+function illustratedContents(){
+ const printedNames={
+  5:'Aeschylus, Sophocles, Euripides & Aristophanes',
+  11:'Euclid, Archimedes, Apollonius & Nicomachus',
+  30:'Francis Bacon',
+  43:'American State Papers, The Federalist & J. S. Mill'
+ };
+ const column=(first,last)=>'<ol class="contents-column" start="'+first+'">'+
+  V.slice(first,last+1).map((name,index)=>{
+   const volume=first+index;
+   return '<li><a href="index.html?vol='+volume+'&amp;status=all"><span class="contents-number">'+
+    volume+'.</span><span>'+esc(printedNames[volume]||name)+'</span></a></li>';
+  }).join('')+'</ol>';
+ main.innerHTML='<div class="contents-heading wrap"><span class="eyebrow">The 1952 collection</span>'+
+  '<h1>Great Books <em>of the Western World</em></h1><p>Select a volume to explore its works.</p></div>'+
+  '<div class="contents-spread" role="group" aria-label="Table of contents">'+
+  '<div class="contents-leaf">'+column(1,11)+column(12,27)+'</div>'+
+  '<div class="contents-leaf">'+column(28,40)+column(41,54)+'</div></div>';
+}
 function catalog(){
  main.innerHTML='<div class="hero"><div class="wrap"><span class="eyebrow">The 1952 collection &nbsp; / &nbsp; 54 volumes</span><h1>Great Books<br><em>of the Western World</em></h1><div class="stats">'+D.length+' entries <span>·</span> '+books().length+' EPUBs <span>·</span> '+(IDEAS.length-1)+' Great Ideas</div></div><small>Gustave Doré · The Divine Comedy</small></div><div class="wrap"><div class="filters">'+search('Search titles, authors or topics')+volumeSelect+'<button id="full">Search book text</button></div><div class="line"><div class="actions">'+[['available','Available'],['all','All entries'],['pending','Pending'],['saved','Saved']].map(([a,t])=>'<button class="chip" id="'+a+'">'+t+'</button>').join('')+'</div><p class="muted" id="count" aria-live="polite"></p></div><div id="pack"></div><div id="results"></div></div>';
  $('volume').value=params.get('vol')||'';$('q').value=params.get('q')||'';
@@ -179,7 +198,7 @@ async function scan(q){
 }
 async function reader(k){
  let r=find(params.get('work')),b=B[k],id=r?.id||'',pos='position'+k+'-'+id,sz=get('size',21);
- main.innerHTML=intro(esc(r?.b||b.bonusTitle||b.title),esc(b.by)+' · '+editionSource(k)+translation(k,r))+'<div class="line"><a href="'+root+(b.bonus?'bonus/index.html':'index.html'+(r?'?vol='+r.v+'&status=all':''))+'">← Back to '+(b.bonus?'bonus reading':'catalog')+'</a>'+epub(k)+'</div><div class="actions toc"><select id="contents" aria-label="Contents"></select><button id="prev">← Prev</button><button id="next">Next →</button><button id="sm" aria-label="Smaller type">A−</button><button id="lg" aria-label="Larger type">A+</button></div><div class="line"><small id="status">Opening book…</small><button class="ghost" id="start">Start over</button></div><article id="article" class="reader"></article><div class="line"><button id="back">Previous section</button><button id="forward">Next section</button></div></div>';
+ main.innerHTML=intro(esc(r?.b||b.bonusTitle||b.title),esc(b.by)+' · '+editionSource(k)+translation(k,r))+'<div class="line"><a href="'+root+(b.bonus?'bonus/index.html':'index.html'+(r?'?vol='+r.v+'&status=all':'?view=catalog'))+'">← Back to '+(b.bonus?'bonus reading':'catalog')+'</a>'+epub(k)+'</div><div class="actions toc"><select id="contents" aria-label="Contents"></select><button id="prev">← Prev</button><button id="next">Next →</button><button id="sm" aria-label="Smaller type">A−</button><button id="lg" aria-label="Larger type">A+</button></div><div class="line"><small id="status">Opening book…</small><button class="ghost" id="start">Start over</button></div><article id="article" class="reader"></article><div class="line"><button id="back">Previous section</button><button id="forward">Next section</button></div></div>';
  let bk=await loadBook(k),idx=0,view=$('article'),toc=$('contents'),ready=false,loadId=0;
  toc.innerHTML='<option value="">Contents</option>'+bk.toc.map(([t,p])=>'<option value="'+esc(p)+'">'+esc(t)+'</option>').join('');
  function resize(n){sz=Math.max(15,Math.min(36,sz+n));view.style.fontSize=sz+'px';save('size',sz)}
@@ -223,7 +242,12 @@ function bonus(){
  show();
 }
 if(page==='bonus')bonus();
-if(page==='catalog')catalog();
+if(page==='catalog'){
+ const showCatalog=params.get('view')==='catalog'||['vol','q','status'].some(key=>params.has(key));
+ $(showCatalog?'catalog-link':'contents-link').setAttribute('aria-current','page');
+ if(showCatalog)catalog();
+ else illustratedContents();
+}
 if(page==='plan')plan();
 if(page==='ideas')ideas();
 if(page==='epub'||page==='read'&&!keys.includes(params.get('book')))files();
