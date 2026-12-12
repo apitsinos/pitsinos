@@ -2214,5 +2214,630 @@
         "The History of Don Quixote de la Mancha"
       ]
     ]
+  },
+  "https://www.gutenberg.org/ebooks/8714": {
+    "sha256": "993d4c2659c5eeeffb3b145f6c89fadb7533a3151236b44ee6efbe51b4745d9d",
+    "bytes": 296610,
+    "entries": [
+      [
+        5,
+        "The Suppliant Maidens"
+      ],
+      [
+        5,
+        "The Persians"
+      ],
+      [
+        5,
+        "Seven Against Thebes"
+      ],
+      [
+        5,
+        "Prometheus Bound"
+      ]
+    ],
+    "title": "Four Plays of Aeschylus",
+    "author": "Aeschylus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/8714",
+    "translator": [
+      "E. D. A. Morshead"
+    ],
+    "sections": 10,
+    "file": "epub/pg8714.epub"
+  },
+  "https://www.gutenberg.org/ebooks/77336": {
+    "sha256": "16de66dedb4710d7536f563bccac6e2eec25dfe9371203031cecf242fe7f23e0",
+    "bytes": 544809,
+    "entries": [
+      [
+        5,
+        "Rhesus"
+      ],
+      [
+        5,
+        "The Trojan Women"
+      ],
+      [
+        5,
+        "Helen"
+      ],
+      [
+        5,
+        "Andromache"
+      ],
+      [
+        5,
+        "Heracles Mad"
+      ],
+      [
+        5,
+        "Cyclops"
+      ]
+    ],
+    "title": "Hecuba and other plays",
+    "author": "Euripides",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/77336",
+    "translator": [
+      "Michael Wodhull"
+    ],
+    "sections": 14,
+    "file": "epub/pg77336.epub"
+  },
+  "https://www.gutenberg.org/ebooks/15081": {
+    "sha256": "5ec855326106772a45d20e62d06f6b32a026dacb7920bdc526629e8a520a7da0",
+    "bytes": 465534,
+    "entries": [
+      [
+        5,
+        "Medea"
+      ],
+      [
+        5,
+        "Hippolytus"
+      ],
+      [
+        5,
+        "Alcestis"
+      ],
+      [
+        5,
+        "Heracleidae"
+      ],
+      [
+        5,
+        "Bacchantes"
+      ],
+      [
+        5,
+        "Hecuba"
+      ],
+      [
+        5,
+        "The Phoenician Women"
+      ],
+      [
+        5,
+        "Orestes"
+      ],
+      [
+        5,
+        "Iphigenia in Tauris"
+      ],
+      [
+        5,
+        "Iphigenia in Aulis"
+      ]
+    ],
+    "title": "The Tragedies of Euripides, Volume I.",
+    "author": "Euripides",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/15081",
+    "translator": [
+      "Theodore Alois Buckley"
+    ],
+    "sections": 9,
+    "file": "epub/pg15081.epub"
+  },
+  "https://www.gutenberg.org/ebooks/14322": {
+    "sha256": "1ddc30821babef60249b5c0563823db55f8a026d30d815f773f61761bb9cf621",
+    "bytes": 125059,
+    "entries": [
+      [
+        5,
+        "Electra"
+      ]
+    ],
+    "title": "The Electra of Euripides / Translated into English rhyming verse",
+    "author": "Euripides",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/14322",
+    "translator": [
+      "Gilbert Murray"
+    ],
+    "sections": 4,
+    "file": "epub/pg14322.epub"
+  },
+  "https://www.gutenberg.org/ebooks/8688": {
+    "sha256": "d6b7650216a1641afa9f9d4482ade434da27a4f5780ea0e6ad02458b382e4c7e",
+    "bytes": 305117,
+    "entries": [
+      [
+        5,
+        "The Acharnians"
+      ],
+      [
+        5,
+        "The Knights"
+      ],
+      [
+        5,
+        "The Clouds"
+      ],
+      [
+        5,
+        "Peace"
+      ]
+    ],
+    "title": "The Eleven Comedies, Volume 1",
+    "author": "Aristophanes",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/8688",
+    "translator": [
+      "Athenian Society translation (translator uncredited)"
+    ],
+    "sections": 7,
+    "file": "epub/pg8688.epub"
+  },
+  "https://www.gutenberg.org/ebooks/8689": {
+    "sha256": "4811da5e1dffd9cb241e3ab8257f12be83abfa721416b44aa7a34c98042c49d9",
+    "bytes": 345102,
+    "entries": [
+      [
+        5,
+        "The Wasps"
+      ],
+      [
+        5,
+        "The Frogs"
+      ],
+      [
+        5,
+        "Thesmophoriazusae"
+      ],
+      [
+        5,
+        "Ecclesiazousae"
+      ],
+      [
+        5,
+        "Plutus"
+      ]
+    ],
+    "title": "The Eleven Comedies, Volume 2",
+    "author": "Aristophanes",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/8689",
+    "translator": [
+      "Athenian Society translation (translator uncredited)"
+    ],
+    "sections": 8,
+    "file": "epub/pg8689.epub"
+  },
+  "https://www.gutenberg.org/ebooks/2412": {
+    "sha256": "d908a1129d9e4381a70bdfdb60d6a54f5ff0ef462c96889ed39f8bb502c06baa",
+    "bytes": 91810,
+    "entries": [
+      [
+        8,
+        "Categories"
+      ]
+    ],
+    "title": "The Categories",
+    "author": "Aristotle",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/2412",
+    "translator": [
+      "E. M. Edghill"
+    ],
+    "sections": 3,
+    "file": "epub/pg2412.epub"
+  },
+  "https://www.gutenberg.org/ebooks/59058": {
+    "sha256": "8c2bb0f7715bc6de2d40e2c967ff734c912fb57b6ae91e00f58357a47767ba4b",
+    "bytes": 434392,
+    "entries": [
+      [
+        9,
+        "History of Animals"
+      ]
+    ],
+    "title": "Aristotle's History of Animals / In Ten Books",
+    "author": "Aristotle",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/59058",
+    "translator": [
+      "Richard Cresswell"
+    ],
+    "sections": 19,
+    "file": "epub/pg59058.epub"
+  },
+  "https://www.gutenberg.org/ebooks/6762": {
+    "sha256": "08eda686808cb1b3b0cea00a20a3883e8ce6e41d7dbce0b82894b1bf6b7cd28b",
+    "bytes": 288408,
+    "entries": [
+      [
+        9,
+        "Politics"
+      ]
+    ],
+    "title": "Politics: A Treatise on Government",
+    "author": "Aristotle",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/6762",
+    "translator": [
+      "William Ellis"
+    ],
+    "sections": 7,
+    "file": "epub/pg6762.epub"
+  },
+  "https://www.gutenberg.org/ebooks/26095": {
+    "sha256": "dd50af61a61e6e1f32705e1a74e22a23f6c1b913cc3ec4b79e4da8955c178dbd",
+    "bytes": 131623,
+    "entries": [
+      [
+        9,
+        "The Athenian Constitution"
+      ]
+    ],
+    "title": "The Athenian Constitution",
+    "author": "Aristotle",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/26095",
+    "translator": [
+      "Sir Frederic G. Kenyon"
+    ],
+    "sections": 4,
+    "file": "epub/pg26095.epub"
+  },
+  "https://www.gutenberg.org/ebooks/1974": {
+    "sha256": "1f567490ec7aedab0e26a16fcba9ada78be5671aee383299fd9663a0d16beb33",
+    "bytes": 103187,
+    "entries": [
+      [
+        9,
+        "Poetics"
+      ]
+    ],
+    "title": "The Poetics of Aristotle",
+    "author": "Aristotle",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/1974",
+    "translator": [
+      "S. H. Butcher"
+    ],
+    "sections": 3,
+    "file": "epub/pg1974.epub"
+  },
+  "https://www.gutenberg.org/ebooks/5694": {
+    "sha256": "04bbf955f70d0bb9a96c6aa6347d93400f0d9e98b142a213dad78264d51b711b",
+    "bytes": 428163,
+    "entries": [
+      [
+        10,
+        "The Hippocratic Oath"
+      ],
+      [
+        10,
+        "The Law"
+      ]
+    ],
+    "title": "The Harvard Classics Volume 38 / Scientific Papers (Physiology, Medicine, Surgery, Geology)",
+    "author": "Various",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/5694",
+    "translator": [
+      "Francis Adams"
+    ],
+    "sections": 7,
+    "file": "epub/pg5694.epub"
+  },
+  "https://www.gutenberg.org/ebooks/72583": {
+    "sha256": "45f324d4698446e386b0fd96ce58309cffbfa345a9b1ab5cb0dffcefa8a17f51",
+    "bytes": 1086869,
+    "entries": [
+      [
+        10,
+        "On Ancient Medicine"
+      ],
+      [
+        10,
+        "On Airs, Waters, and Places"
+      ],
+      [
+        10,
+        "The Book of Prognostics"
+      ],
+      [
+        10,
+        "On Regimen in Acute Diseases"
+      ],
+      [
+        10,
+        "Of the Epidemics"
+      ],
+      [
+        10,
+        "On Injuries of the Head"
+      ]
+    ],
+    "title": "The genuine works of Hippocrates, Vol. 1 (of 2)",
+    "author": "Hippocrates",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/72583",
+    "translator": [
+      "Francis Adams"
+    ],
+    "sections": 27,
+    "file": "epub/pg72583.epub"
+  },
+  "https://www.gutenberg.org/ebooks/43383": {
+    "sha256": "d2a8abceffeca352bd732e08892fcfdea253577dbb4a987741123e2ffacd34b1",
+    "bytes": 499530,
+    "entries": [
+      [
+        10,
+        "On the Natural Faculties"
+      ]
+    ],
+    "title": "Galen: On the Natural Faculties",
+    "author": "Galen",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/43383",
+    "translator": [
+      "Arthur John Brock"
+    ],
+    "sections": 9,
+    "file": "epub/pg43383.epub"
+  },
+  "https://www.gutenberg.org/ebooks/7825": {
+    "sha256": "7b08dfe5ee1f5cc16ed20b2416b78bed6478d7dd34bcc31911eb22eb7f3e9778",
+    "bytes": 427615,
+    "entries": [
+      [
+        11,
+        "The Method Treating of Mechanical Problems"
+      ]
+    ],
+    "title": "Geometrical Solutions Derived from Mechanics",
+    "author": "Archimedes",
+    "translator": [
+      "Lydia G. Robinson"
+    ],
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "https://www.gutenberg.org/ebooks/7825",
+    "pages": 59,
+    "file": "pdf/pg7825.pdf"
+  },
+  "https://www.gutenberg.org/ebooks/16927": {
+    "sha256": "7a50271dd1a4320cc3f107f575e5ad41e00ae6b9d07d97e38c956ceacc6c8714",
+    "bytes": 858628,
+    "entries": [
+      [
+        15,
+        "The Histories"
+      ]
+    ],
+    "title": "Tacitus: The Histories, Volumes I and II",
+    "author": "Cornelius Tacitus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/16927",
+    "translator": [
+      "W. Hamilton Fyfe"
+    ],
+    "sections": 17,
+    "file": "epub/pg16927.epub"
+  },
+  "https://www.gutenberg.org/ebooks/42930": {
+    "sha256": "46e6dd98966de3fca18bf08f256df382b9b1cb78ddaecd6b1c371b325f372feb",
+    "bytes": 311773,
+    "entries": [
+      [
+        17,
+        "The Six Enneads"
+      ]
+    ],
+    "title": "Plotinos: Complete Works, v. 1 / In Chronological Order, Grouped in Four Periods",
+    "author": "Plotinus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/42930",
+    "translator": [
+      "Kenneth Sylvan Guthrie"
+    ],
+    "sections": 6,
+    "file": "epub/pg42930.epub"
+  },
+  "https://www.gutenberg.org/ebooks/42931": {
+    "sha256": "f3382d42f73e2222e0eb5b6cc2fad5849beceb3fb36a1f821a268212b239689d",
+    "bytes": 359666,
+    "entries": [
+      [
+        17,
+        "The Six Enneads"
+      ]
+    ],
+    "title": "Plotinos: Complete Works, v. 2 / In Chronological Order, Grouped in Four Periods",
+    "author": "Plotinus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/42931",
+    "translator": [
+      "Kenneth Sylvan Guthrie"
+    ],
+    "sections": 7,
+    "file": "epub/pg42931.epub"
+  },
+  "https://www.gutenberg.org/ebooks/42932": {
+    "sha256": "46204eba3e23b4f800a9a08d4c1fa1a31b4c1f37e4c4785cc3e3e2f42dae134e",
+    "bytes": 366467,
+    "entries": [
+      [
+        17,
+        "The Six Enneads"
+      ]
+    ],
+    "title": "Plotinos: Complete Works, v. 3 / In Chronological Order, Grouped in Four Periods",
+    "author": "Plotinus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/42932",
+    "translator": [
+      "Kenneth Sylvan Guthrie"
+    ],
+    "sections": 7,
+    "file": "epub/pg42932.epub"
+  },
+  "https://www.gutenberg.org/ebooks/42933": {
+    "sha256": "e2ec04fd0ac22bea063ca34c7b288e679ac656eb9e05b19825121ce79bcb7bfd",
+    "bytes": 505826,
+    "entries": [
+      [
+        17,
+        "The Six Enneads"
+      ]
+    ],
+    "title": "Plotinos: Complete Works, v. 4 / In Chronological Order, Grouped in Four Periods",
+    "author": "Plotinus",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/42933",
+    "translator": [
+      "Kenneth Sylvan Guthrie"
+    ],
+    "sections": 13,
+    "file": "epub/pg42933.epub"
+  },
+  "https://www.gutenberg.org/ebooks/17611": {
+    "sha256": "d563df400a5a33778324336ffe3adb7bf33a7eb2d9c33ff223211689897d6347",
+    "bytes": 976340,
+    "entries": [
+      [
+        19,
+        "Summa Theologica"
+      ]
+    ],
+    "title": "Summa Theologica, Part I (Prima Pars) / From the Complete American Edition",
+    "author": "Saint Aquinas Thomas",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/17611",
+    "translator": [
+      "Fathers of the English Dominican Province"
+    ],
+    "sections": 18,
+    "file": "epub/pg17611.epub"
+  },
+  "https://www.gutenberg.org/ebooks/17897": {
+    "sha256": "a51275cfb6bde3b08280325a9e828f2bf03671cc4102f6df500e00039d5f8f2d",
+    "bytes": 986669,
+    "entries": [
+      [
+        19,
+        "Summa Theologica"
+      ]
+    ],
+    "title": "Summa Theologica, Part I-II (Pars Prima Secundae) / From the Complete American Edition",
+    "author": "Saint Aquinas Thomas",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/17897",
+    "translator": [
+      "Fathers of the English Dominican Province"
+    ],
+    "sections": 19,
+    "file": "epub/pg17897.epub"
+  },
+  "https://www.gutenberg.org/ebooks/54394": {
+    "sha256": "f5061626e33ff1645ed02624115248c7b4578c26d053ed41c89ccf44c04b1f0c",
+    "bytes": 645582,
+    "entries": [
+      [
+        43,
+        "Articles of Confederation"
+      ]
+    ],
+    "title": "A Biography of the Signers of the Declaration of Independence, and of Washington and Patrick Henry / With an appendix, containing the Constitution of the United States, and other documents",
+    "author": "L. Carroll Judson",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/54394",
+    "translator": [],
+    "sections": 71,
+    "file": "epub/pg54394.epub"
+  },
+  "https://www.gutenberg.org/ebooks/5": {
+    "sha256": "d17f5af0b825c2796bf9332da2bec84ce79b741e6684de9713924e04ef6b7bd5",
+    "bytes": 270316,
+    "entries": [
+      [
+        43,
+        "The Constitution of the United States of America"
+      ]
+    ],
+    "title": "The United States Constitution",
+    "author": "United States",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/5",
+    "translator": [],
+    "sections": 3,
+    "file": "epub/pg5.epub"
+  },
+  "https://www.gutenberg.org/ebooks/79872": {
+    "sha256": "f39f859059a2cfe24ccfaa4d5fc6546e26c8a74ff4409402ded43eca868d6c7c",
+    "bytes": 463910,
+    "entries": [
+      [
+        54,
+        "The Sexual Enlightenment of Children"
+      ],
+      [
+        54,
+        "The Future Prospects of Psycho-Analytic Therapy"
+      ],
+      [
+        54,
+        "Observations on \"Wild\" Psycho-Analysis"
+      ]
+    ],
+    "title": "Collected papers, Volume II",
+    "author": "Sigmund Freud",
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "http://www.gutenberg.org/79872",
+    "translator": [
+      "E. B. M. Herford",
+      "Joan Riviere"
+    ],
+    "sections": 8,
+    "file": "epub/pg79872.epub"
   }
 }
