@@ -2839,5 +2839,21 @@
     ],
     "sections": 8,
     "file": "epub/pg79872.epub"
+  },
+  "https://archive.org/details/greatconversatio030336mbp": {
+    "title": "The Great Conversation: The Substance of a Liberal Education",
+    "author": "Robert Maynard Hutchins",
+    "language": "en",
+    "identifier": "ark:/13960/t6c24rm3p",
+    "sha256": "fc6ac88b1341004ceb84907e2184934ab3935d98d1d4a2ab3f4564934ed549d1",
+    "bytes": 203665,
+    "sections": 191,
+    "file": "epub/greatconversatio030336mbp.epub",
+    "entries": [
+      [
+        1,
+        "The Great Conversation • The Substance of a Liberal Education"
+      ]
+    ]
   }
 }

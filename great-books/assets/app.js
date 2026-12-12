@@ -16,10 +16,14 @@ const available=r=>Boolean(r.files.length||r.pdfStart||r.pdfFile);
 const pendingCount=D.filter(r=>!available(r)).length;
 const pdfActions=r=>'<a class="btn solid" href="'+root+esc(r.pdfFile)+'">Open PDF</a><a class="btn" href="'+root+esc(r.pdfFile)+'" download>Download PDF ↓</a>';
 const pdfLink=(i,label)=>'<a href="'+root+IDEAS[i].file+'">'+esc(label)+'</a>';
+function editionSource(k){
+ const {source,sourceUrl}=B[k],label=esc(source||(k==='agamemnon'?'Standard Ebooks':'Gutenberg '+k.slice(2)));
+ return sourceUrl?'<a href="'+esc(sourceUrl)+'">'+label+'</a>':label;
+}
 function row(r){
  const [k,...others]=r.files;
  return '<article class="row">'+icon(r.v)+'<div class="content"><span class="tag">Vol. '+pad(r.v)+' · '+esc(r.a)+'</span><h3>'+esc(r.b)+'</h3>'+(r.note?'<p class="muted">'+esc(r.note)+'</p>':'')+
- (r.t||r.sub.length||k||r.pdfFile?'<details><summary>Edition &amp; contents</summary>'+(r.t?'<p>1952 edition · '+esc(r.t)+'</p>':'')+r.files.map(i=>'<p>'+esc(B[i].title)+' · '+(i==='agamemnon'?'Standard Ebooks':'Gutenberg '+i.slice(2))+(r.hostedTranslator?' · '+esc(r.hostedTranslator):'')+' · '+(B[i].bytes/1e6).toFixed(2)+' MB</p>').join('')+(r.pdfEdition?'<p>'+esc(r.pdfEdition)+'</p>':'')+(r.sub.length?'<ul>'+r.sub.map((x,j)=>'<li>'+(r.pdfStart?pdfLink(r.pdfStart+j,x):esc(x))+'</li>').join('')+'</ul>':'')+'</details>':'')+'</div><div class="actions">'+(k?(others.length?'<div>'+r.files.map((f,i)=>'<div class="actions"><small>'+(r.id===284?'Ed. ':'Part ')+(i+1)+'</small>'+openBtn(f,r.id)+epub(f)+'</div>').join('')+'</div>':openBtn(k,r.id)+epub(k)):r.pdfStart?'<a class="btn solid" href="ideas/index.html?vol='+r.v+'">Browse PDFs</a>':r.pdfFile?pdfActions(r):'<span class="pending">Edition pending</span>')+'<button data-save="'+r.id+'" aria-label="Save '+esc(r.b)+'" aria-pressed="'+saved.has(r.id)+'">'+(saved.has(r.id)?'★':'☆')+'</button></div></article>'
+ (r.t||r.sub.length||k||r.pdfFile?'<details><summary>Edition &amp; contents</summary>'+(r.t?'<p>1952 edition · '+esc(r.t)+'</p>':'')+r.files.map(i=>'<p>'+esc(B[i].title)+' · '+editionSource(i)+(r.hostedTranslator?' · '+esc(r.hostedTranslator):'')+' · '+(B[i].bytes/1e6).toFixed(2)+' MB</p>').join('')+(r.pdfEdition?'<p>'+esc(r.pdfEdition)+'</p>':'')+(r.sub.length?'<ul>'+r.sub.map((x,j)=>'<li>'+(r.pdfStart?pdfLink(r.pdfStart+j,x):esc(x))+'</li>').join('')+'</ul>':'')+'</details>':'')+'</div><div class="actions">'+(k?(others.length?'<div>'+r.files.map((f,i)=>'<div class="actions"><small>'+(r.id===284?'Ed. ':'Part ')+(i+1)+'</small>'+openBtn(f,r.id)+epub(f)+'</div>').join('')+'</div>':openBtn(k,r.id)+epub(k)):r.pdfStart?'<a class="btn solid" href="ideas/index.html?vol='+r.v+'">Browse PDFs</a>':r.pdfFile?pdfActions(r):'<span class="pending">Edition pending</span>')+'<button data-save="'+r.id+'" aria-label="Save '+esc(r.b)+'" aria-pressed="'+saved.has(r.id)+'">'+(saved.has(r.id)?'★':'☆')+'</button></div></article>'
 }
 document.addEventListener('click',e=>{let id=+e.target.dataset.save;if(!id)return;if(saved.has(id))saved.delete(id);else saved.add(id);save('saved',[...saved]);e.target.textContent=saved.has(id)?'★':'☆';e.target.setAttribute('aria-pressed',saved.has(id));if($('saved')?.classList.contains('active'))render()});
 let group=params.get('status')||'available',running=false;
@@ -74,7 +78,7 @@ function plan(){
 }
 function files(){
  const read=page=='read';
- main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser. Your place is saved on this device.':keys.length+' original EPUBs from Project Gutenberg and Standard Ebooks. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
+ main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser. Your place is saved on this device.':keys.length+' EPUBs from Project Gutenberg, Standard Ebooks, and the Internet Archive. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
  let l=get('last');if(read&&l&&keys.includes(l.k))$('last').innerHTML='<a class="btn solid" href="'+url(l.k,l.id)+'">Resume reading →</a>';
  function show(){let v=$('volume').value,a=books(v).filter(k=>norm(B[k].title+' '+B[k].by+' '+k+' '+D.filter(r=>r.files.includes(k)).map(r=>r.b).join(' ')).includes(norm($('q').value)));
  $('tools').innerHTML='<small>'+a.length+' files</small>'+(!read?zipButton(v):'');$('results').innerHTML=a.map(k=>'<article class="row"><div class="content"><small>'+esc(B[k].by)+' · '+(B[k].bytes/1e6).toFixed(2)+' MB</small><h3>'+esc(B[k].title)+'</h3></div><div class="actions">'+openBtn(k)+epub(k)+'</div></article>').join('')||no}
@@ -91,16 +95,19 @@ async function loadBook(k,plain=false){
  let z=await JSZip.loadAsync(await res.arrayBuffer()),xml=s=>new DOMParser().parseFromString(s,'application/xml'),all=(n,s)=>Array.from(n.getElementsByTagNameNS('*',s)),file=p=>z.file(p).async('string');
  let op=all(xml(await file('META-INF/container.xml')),'rootfile')[0].getAttribute('full-path'),o=xml(await file(op));
  const path=(base,x)=>decodeURIComponent(new URL(x,'https://library.invalid/'+base).pathname.slice(1));
- let man=Object.fromEntries(all(o,'item').map(e=>[e.id,path(op,e.getAttribute('href'))])),sp=all(o,'itemref').map(e=>man[e.getAttribute('idref')]),nc=Object.values(man).find(n=>n.endsWith('.ncx'));
+ let items=all(o,'item'),man=Object.fromEntries(items.map(e=>[e.id,path(op,e.getAttribute('href'))]));
+ let sp=all(o,'itemref').map(e=>man[e.getAttribute('idref')]).filter(Boolean),nc=Object.values(man).find(n=>n.endsWith('.ncx'));
+ let html=new Set(items.filter(e=>e.getAttribute('media-type')==='text/html').map(e=>man[e.id]));
  function dest(n,x){let i=sp.indexOf(path(n,x));return i<0?null:i+'#'+decodeURIComponent(x.split('#')[1]||'')}
  let toc=[];
  if(nc)for(let e of all(xml(await file(nc)),'navPoint')){let loc=dest(nc,all(e,'content')[0].getAttribute('src'));if(loc)toc.push([all(e,'text')[0].textContent.trim().slice(0,160),loc])}
+ if(!toc.length&&B[k].toc)toc=B[k].toc;
  if(!nc&&k==='agamemnon')toc=[['Preface','2#'],['Dramatis personae','3#'],['Agamemnon','6#'],['Endnotes','7#']];
  let pics={};
  async function section(i){
  let n=sp[i],str=await file(n);
  if(plain)return str.replace(/<head[\s\S]*?<\/head>/i,'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
- let doc=xml(str),body=all(doc,'body')[0];if(!body)throw Error('Section unreadable');
+ let doc=html.has(n)?new DOMParser().parseFromString(str,'text/html'):xml(str),body=all(doc,'body')[0];if(!body)throw Error('Section unreadable');
  const allowed=new Set('a p section article div aside main header footer h1 h2 h3 h4 h5 h6 strong em i b blockquote br hr ul li ol dl dt dd sup sub small u code pre table caption thead tbody tfoot tr td th span figure figcaption abbr cite q address s samp ins del ruby rt var'.split(' '));
  let wait=[];
  function copy(el){
