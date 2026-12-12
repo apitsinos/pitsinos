@@ -12,8 +12,7 @@ const volumeSelect='<select id="volume" aria-label="Volume"><option value="">All
 const icon=v=>'<div aria-hidden="true" class="book" style="--cover:'+['#31475b','#25544b','#833e37','#776039','#294456','#675064'][v%6]+'">'+pad(v)+'</div>';
 const no='<div class="empty">No matching entries. Try another title or volume.</div>';
 const meta=r=>[r.a,r.b,r.g,r.t,V[r.v],...r.sub].join(' ');
-const chapterSource=i=>i===70?'https://drive.google.com/file/d/1FY9wbEVyTXV7TTusf-9N-jeXwsGr03ZH/view':root+IDEAS[i].file;
-const pdfLink=(i,label)=>'<a href="'+chapterSource(i)+'">'+esc(label)+'</a>';
+const pdfLink=(i,label)=>'<a href="'+root+IDEAS[i].file+'">'+esc(label)+'</a>';
 function row(r){
  const [k,...others]=r.files;
  return '<article class="row">'+icon(r.v)+'<div class="content"><span class="tag">Vol. '+pad(r.v)+' · '+esc(r.a)+'</span><h3>'+esc(r.b)+'</h3>'+(r.note?'<p class="muted">'+esc(r.note)+'</p>':'')+
@@ -58,7 +57,7 @@ function ideas(){
   $('results').innerHTML=IDEAS.map((book,i)=>{
    let v=i<=50?2:3;
    if(!i||(vol&&vol!=v)||(/^\d+$/.test(term)?+term!==i:!norm(book.title+(i===95?' and despotism':'')).includes(term)))return '';
-   return '<article class="tile chapter"><span class="tag">Vol. '+(v===2?'II':'III')+' · Idea '+pad(i)+'</span><h3>'+pdfLink(i,book.title)+'</h3><div class="line"><small>PDF · '+book.pages+' pages · '+(book.bytes/1e6).toFixed(1)+' MB</small>'+(i===70?'<a href="'+chapterSource(i)+'">Google Drive ↗</a>':'<a download aria-label="Download '+esc(book.title)+' PDF" href="'+root+book.file+'">Download ↓</a>')+'</div></article>'
+   return '<article class="tile chapter"><span class="tag">Vol. '+(v===2?'II':'III')+' · Idea '+pad(i)+'</span><h3>'+pdfLink(i,book.title)+'</h3><div class="line"><small>PDF · '+book.pages+' pages · '+(book.bytes/1e6).toFixed(1)+' MB</small><a download aria-label="Download '+esc(book.title)+' PDF" href="'+root+book.file+'">Download ↓</a></div></article>'
   }).join('')||'<p class="empty">No matching ideas. Try another title or volume.</p>';
   let query=new URLSearchParams();if(vol)query.set('vol',vol);if($('q').value)query.set('q',$('q').value);
   if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+(query.size?'?'+query:''))
