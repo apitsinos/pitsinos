@@ -93,7 +93,8 @@ function render(){
  $('results').innerHTML=a.map(row).join('')||no;
  $('pack').innerHTML=v?'<div class="line"><h2>'+esc(V[+v])+'</h2>'+zipButton(v)+'</div>':'';
  if(!$('q').value&&!v&&group=='available'&&get('last',null)){let l=get('last');if(keys.includes(l.k))$('pack').innerHTML='<div class="notice"><a href="'+url(l.k,l.id)+'">Continue reading · '+esc(find(l.id)?.b||B[l.k].title)+'</a></div>'}
- if(group=='pending')$('pack').innerHTML+='<p class="muted">These entries still need a local edition. <a href="pdf/outstanding.pdf">Download checklist</a></p>'
+ if(group=='pending'&&!pendingCount)$('results').innerHTML='<div class="empty">All '+D.length+' catalog entries have an edition.</div>';
+ else if(group=='pending')$('pack').innerHTML+='<p class="muted">These entries still need a local edition. <a href="pdf/outstanding.pdf">Download checklist</a></p>';
 }
 function zipButton(v){let a=books(v);if(!a.length)return '';return '<button data-zip="'+v+'">Download '+(v?'volume files':'all EPUBs')+' · '+Math.ceil(a.reduce((n,k)=>n+B[k].bytes,0)/1e6)+' MB ↓</button>'}
 document.addEventListener('click',async e=>{

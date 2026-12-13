@@ -5900,5 +5900,154 @@
       ]
     ],
     "pages": 109
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_16-ptolemy_copernicus_kepler.pdf#page=7": {
+    "title": "The Almagest",
+    "author": "Ptolemy",
+    "translator": [
+      "R. Catesby Taliaferro"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_16-ptolemy_copernicus_kepler.pdf#page=7",
+    "sha256": "d8c1a4c26d19d9218dfef48bfc3f5e26efcff383d8299a64ea59cb9bff86ad71",
+    "bytes": 61102066,
+    "file": "pdf/ptolemy-almagest.pdf",
+    "entries": [
+      [
+        16,
+        "The Almagest"
+      ]
+    ],
+    "pages": 486
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_16-ptolemy_copernicus_kepler.pdf#page=493": {
+    "title": "On the Revolutions of the Heavenly Spheres",
+    "author": "Nicolaus Copernicus",
+    "translator": [
+      "Charles Glenn Wallis"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_16-ptolemy_copernicus_kepler.pdf#page=493",
+    "sha256": "28d92a012f0498f8a0f05906a7732457cb7156b75ca78a2a1f983ab38d3a7d73",
+    "bytes": 45118119,
+    "file": "pdf/copernicus-revolutions.pdf",
+    "entries": [
+      [
+        16,
+        "On the Revolutions of the Heavenly Spheres"
+      ]
+    ],
+    "pages": 360
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_16-ptolemy_copernicus_kepler.pdf#page=853": {
+    "title": "Epitome of Copernican Astronomy (Books IV–V)",
+    "author": "Johannes Kepler",
+    "translator": [
+      "Charles Glenn Wallis"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_16-ptolemy_copernicus_kepler.pdf#page=853",
+    "sha256": "abf15e68320ae8287450b6ebb761e35ad57870b2b1c3889de9da245d46935d02",
+    "bytes": 24850380,
+    "file": "pdf/kepler-epitome.pdf",
+    "entries": [
+      [
+        16,
+        "Epitome of Copernican Astronomy (Books IV–V)"
+      ]
+    ],
+    "pages": 166
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_16-ptolemy_copernicus_kepler.pdf#page=1019": {
+    "title": "The Harmonies of the World (Book V)",
+    "author": "Johannes Kepler",
+    "translator": [
+      "Charles Glenn Wallis"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_16-ptolemy_copernicus_kepler.pdf#page=1019",
+    "sha256": "621f2215701abdf1cd945ca8e682405ea2997d7e1da9f73900a4303f9500f0cd",
+    "bytes": 11806188,
+    "file": "pdf/kepler-harmonies.pdf",
+    "entries": [
+      [
+        16,
+        "The Harmonies of the World (Book V)"
+      ]
+    ],
+    "pages": 81
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_31-descartes_spinoza.pdf#page=120": {
+    "title": "Objections Against the Meditations and Replies",
+    "author": "René Descartes",
+    "translator": [
+      "Elizabeth S. Haldane and G. R. T. Ross"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_31-descartes_spinoza.pdf#page=120",
+    "sha256": "89aeb2088906848355f0ddcf12f98403dc2055dee90ce2e8e1c82a02138697c6",
+    "bytes": 39174113,
+    "file": "pdf/descartes-objections.pdf",
+    "entries": [
+      [
+        31,
+        "Objections Against the Meditations and Replies"
+      ]
+    ],
+    "pages": 190
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_33-pascal.pdf#page=363": {
+    "title": "Scientific Treatises",
+    "author": "Blaise Pascal",
+    "translator": [
+      "Richard Scofield"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_33-pascal.pdf#page=363",
+    "sha256": "be3e51376ff1ecec2ba9316a001f75eae8d4e920a575131ab5422992ad97704f",
+    "bytes": 19849191,
+    "file": "pdf/pascal-scientific-treatises.pdf",
+    "entries": [
+      [
+        33,
+        "New Experiments Concerning the Vacuum"
+      ],
+      [
+        33,
+        "Account of the Great Experiment Concerning the Equilibrium of Fluids"
+      ],
+      [
+        33,
+        "Treatises on the Equilibrium of Liquids and on the Weight of the Mass of the Air"
+      ],
+      [
+        33,
+        "Treatise on the Arithmetical Triangle"
+      ],
+      [
+        33,
+        "Correspondence with Fermat on the Theory of Probabilities"
+      ]
+    ],
+    "pages": 135
+  },
+  "https://archive.org/details/newintroductoryl00freu_1": {
+    "title": "New Introductory Lectures on Psycho-Analysis",
+    "author": "Sigmund Freud",
+    "translator": [
+      "W. J. H. Sprott"
+    ],
+    "language": "en",
+    "identifier": "https://archive.org/details/newintroductoryl00freu_1",
+    "sha256": "95e1495ee99fc4322b51892d9903d5b39c2601dfb7e90516822754313ac611d6",
+    "bytes": 15814861,
+    "file": "pdf/freud-new-introductory-lectures.pdf",
+    "entries": [
+      [
+        54,
+        "New Introductory Lectures on Psycho-Analysis"
+      ]
+    ],
+    "pages": 270
   }
 }
