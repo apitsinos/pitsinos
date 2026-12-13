@@ -2847,15 +2847,14 @@
     "sections": 8,
     "file": "epub/pg79872.epub"
   },
-  "https://archive.org/details/greatconversatio030336mbp": {
+  "https://dn710100.ca.archive.org/0/items/encyclopaedia-britannica-great-books-of-the-western-world-volume-2-the-great-ideas-i/Encyclop%C3%A6dia%20Britannica%20-%20Great%20Books%20of%20the%20Western%20World%2C%20Volume%201%20-%20The%20Great%20Conversation.pdf": {
     "title": "The Great Conversation: The Substance of a Liberal Education",
     "author": "Robert Maynard Hutchins",
     "language": "en",
-    "identifier": "ark:/13960/t6c24rm3p",
-    "sha256": "fc6ac88b1341004ceb84907e2184934ab3935d98d1d4a2ab3f4564934ed549d1",
-    "bytes": 203665,
-    "sections": 191,
-    "file": "epub/greatconversatio030336mbp.epub",
+    "identifier": "https://dn710100.ca.archive.org/0/items/encyclopaedia-britannica-great-books-of-the-western-world-volume-2-the-great-ideas-i/Encyclop%C3%A6dia%20Britannica%20-%20Great%20Books%20of%20the%20Western%20World%2C%20Volume%201%20-%20The%20Great%20Conversation.pdf",
+    "sha256": "7db00e4de99a21995bc30e5f792a61c6042f857d64b6bdb882a69b02f7d6336a",
+    "bytes": 23230270,
+    "file": "pdf/the-great-conversation.pdf",
     "entries": [
       [
         1,
