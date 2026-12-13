@@ -14,14 +14,21 @@ const no='<div class="empty">No matching entries. Try another title or volume.</
 const meta=r=>[r.a,r.b,r.g,r.t,V[r.v],...r.sub].join(' ');
 const available=r=>Boolean(r.files.length||r.pdfStart||r.pdfFile);
 const pendingCount=D.filter(r=>!available(r)).length;
-const pdfActions=r=>'<a class="btn solid" href="'+root+esc(r.pdfFile)+'">Open PDF</a><a class="btn" href="'+root+esc(r.pdfFile)+'" download>Download PDF ↓</a>';
+function pdfActions(r){
+ const editions=[{file:r.pdfFile,page:r.pdfPage,title:r.pdfEdition},...(r.pdfParts||[])];
+ return editions.map(({file,page,title})=>{
+  const href=root+esc(file),start=page?'#page='+page:'';
+  return '<div class="actions edition-option">'+(editions.length>1||r.files.length?'<small>'+esc(title)+'</small>':'')+
+   '<a class="btn solid" href="'+href+start+'">Open PDF</a><a class="btn" href="'+href+'" download>Download PDF ↓</a></div>';
+ }).join('');
+}
 const pdfLink=(i,label)=>'<a href="'+root+IDEAS[i].file+'">'+esc(label)+'</a>';
 function editionSource(k){
  const {source,sourceUrl}=B[k],label=esc(source||(k.startsWith('pg')?'Project Gutenberg '+k.slice(2):'Local EPUB'));
  return sourceUrl?'<a href="'+esc(sourceUrl)+'">'+label+'</a>':label;
 }
 function translation(k,r){
- const names=B[k].source==='Standard Ebooks'?B[k].translator.join(', '):r?.hostedTranslator||'';
+ const names=B[k].source&&B[k].translator?.length?B[k].translator.join(', '):r?.hostedTranslator||'';
  return names?' · '+esc(names):'';
 }
 function editionButtons(r){
@@ -39,14 +46,14 @@ function row(r){
  const details=r.t||r.sub.length||first||r.pdfFile
   ?'<details><summary>Edition &amp; contents</summary>'+(r.t?'<p>1952 edition · '+esc(r.t)+'</p>':'')+
    r.files.map(k=>'<p>'+esc(B[k].title)+' · '+editionSource(k)+translation(k,r)+' · '+(B[k].bytes/1e6).toFixed(2)+' MB</p>').join('')+
-   (r.pdfEdition?'<p>'+esc(r.pdfEdition)+'</p>':'')+
+   (r.pdfEdition?'<p>'+esc(r.pdfEdition)+(r.pdfSource?' · <a href="'+esc(r.pdfSource)+'">Source scan</a>':'')+'</p>':'')+
    (r.sub.length?'<ul>'+r.sub.map((x,j)=>'<li>'+(r.pdfStart?pdfLink(r.pdfStart+j,x):esc(x))+'</li>').join('')+'</ul>':'')+'</details>'
   :'';
- const actions=first?editionButtons(r):r.pdfStart?'<a class="btn solid" href="ideas/index.html?vol='+r.v+'">Browse PDFs</a>':
+ const actions=first?editionButtons(r)+(r.pdfFile?pdfActions(r):''):r.pdfStart?'<a class="btn solid" href="ideas/index.html?vol='+r.v+'">Browse PDFs</a>':
   r.pdfFile?pdfActions(r):'<span class="pending">Edition pending</span>';
  return '<article class="row">'+icon(r.v)+'<div class="content"><span class="tag">Vol. '+pad(r.v)+' · '+esc(r.a)+'</span><h3>'+esc(r.b)+'</h3>'+
   (r.note?'<p class="muted">'+esc(r.note)+'</p>':'')+details+'</div><div class="actions">'+
-  (first&&(r.files.length>1||B[first].source==='Standard Ebooks')?'<div class="edition-options">'+actions+'</div>':actions)+
+  (r.pdfParts?.length||first&&(r.pdfFile||r.files.length>1||B[first].source==='Standard Ebooks')?'<div class="edition-options">'+actions+'</div>':actions)+
   '<button data-save="'+r.id+'" aria-label="Save '+esc(r.b)+'" aria-pressed="'+saved.has(r.id)+'">'+(saved.has(r.id)?'★':'☆')+'</button></div></article>';
 }
 document.addEventListener('click',e=>{let id=+e.target.dataset.save;if(!id)return;if(saved.has(id))saved.delete(id);else saved.add(id);save('saved',[...saved]);e.target.textContent=saved.has(id)?'★':'☆';e.target.setAttribute('aria-pressed',saved.has(id));if($('saved')?.classList.contains('active'))render()});
@@ -121,7 +128,7 @@ function plan(){
 }
 function files(){
  const read=page=='read';
- main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser. Your place is saved on this device.':books().length+' EPUBs from Project Gutenberg, Standard Ebooks, and the Internet Archive. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
+ main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser. Your place is saved on this device.':books().length+' EPUBs from Project Gutenberg, Standard Ebooks and other digital libraries. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
  let l=get('last');if(read&&l&&keys.includes(l.k))$('last').innerHTML='<a class="btn solid" href="'+url(l.k,l.id)+'">Resume reading →</a>';
  function show(){let v=$('volume').value,a=books(v).filter(k=>norm(B[k].title+' '+B[k].by+' '+k+' '+D.filter(r=>r.files.includes(k)).map(r=>r.b).join(' ')).includes(norm($('q').value)));
  $('tools').innerHTML='<small>'+a.length+' files</small>'+(!read?zipButton(v):'');$('results').innerHTML=a.map(k=>'<article class="row"><div class="content"><small>'+esc(B[k].by)+' · '+editionSource(k)+translation(k)+' · '+(B[k].bytes/1e6).toFixed(2)+' MB</small><h3>'+esc(B[k].title)+'</h3></div><div class="actions">'+openBtn(k)+epub(k)+'</div></article>').join('')||no}
@@ -254,7 +261,7 @@ if(page==='epub'||page==='read'&&!keys.includes(params.get('book')))files();
 if(page==='read'&&keys.includes(params.get('book')))reader(params.get('book')).catch(()=>{$('status').textContent='The browser reader could not load this book. Use the EPUB download above.'});
 if(page==='pdf'){
  const chapters=IDEAS.length-1;
- const standalone=D.filter(r=>r.pdfFile).map(r=>'<section class="tile"><span class="tag">Volume '+pad(r.v)+' · '+esc(r.a)+'</span><h2>'+esc(r.b)+'</h2><p>'+esc(r.note)+'</p><div class="actions">'+pdfActions(r)+'</div></section>').join('');
+ const standalone=D.filter(r=>r.pdfFile).map(r=>'<section class="tile"><span class="tag">Volume '+pad(r.v)+' · '+esc(r.a)+'</span><h2>'+esc(r.b)+'</h2><p>'+esc(r.note)+'</p><div class="edition-options">'+pdfActions(r)+'</div></section>').join('');
  main.innerHTML=intro('PDF shelf','Read the Syntopicon by chapter, open individual works or download a printable guide.')+
  '<div class="grid"><section class="tile"><span class="tag">Volumes II and III</span><h2>The Syntopicon</h2><a href="../ideas/index.html">Browse all '+chapters+' chapters →</a>'+pdfLink(0,'Inventory of Terms ↗')+'</section>'+
  '<section class="tile"><span class="tag">'+D.length+' entries</span><h2>Catalog</h2><a href="catalog.pdf">Download catalog ↓</a></section>'+

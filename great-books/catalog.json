@@ -2765,6 +2765,10 @@
       [
         19,
         "Summa Theologica"
+      ],
+      [
+        20,
+        "Summa Theologica"
       ]
     ],
     "title": "Summa Theologica, Part I-II (Pars Prima Secundae) / From the Complete American Edition",
@@ -4717,5 +4721,1185 @@
         "Philoctetes"
       ]
     ]
+  },
+  "https://classics.mit.edu/Aristotle/interpretation.html": {
+    "title": "On Interpretation",
+    "author": "Aristotle",
+    "translator": [
+      "E. M. Edghill"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/interpretation.html",
+    "sha256": "788b725eda5cfa19b78182dfcfd5126e951ff8f88b2c1551292d5984ee4a8f22",
+    "bytes": 17703,
+    "file": "epub/hist-371.epub",
+    "entries": [
+      [
+        8,
+        "On Interpretation"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/prior.html": {
+    "title": "Prior Analytics",
+    "author": "Aristotle",
+    "translator": [
+      "A. J. Jenkinson"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/prior.html",
+    "sha256": "db1110e2ebb7c22f967323046cb22ff0e32203c89346de06061b206db91bd8a8",
+    "bytes": 64558,
+    "file": "epub/hist-372.epub",
+    "entries": [
+      [
+        8,
+        "Prior Analytics"
+      ]
+    ],
+    "sections": 3
+  },
+  "https://classics.mit.edu/Aristotle/posterior.html": {
+    "title": "Posterior Analytics",
+    "author": "Aristotle",
+    "translator": [
+      "G. R. G. Mure"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/posterior.html",
+    "sha256": "80b58b3189a262ae2fa41d08cab1590acd86a65c67b4769eab8a25973e2a767a",
+    "bytes": 60819,
+    "file": "epub/hist-373.epub",
+    "entries": [
+      [
+        8,
+        "Posterior Analytics"
+      ]
+    ],
+    "sections": 3
+  },
+  "https://classics.mit.edu/Aristotle/topics.html": {
+    "title": "Topics",
+    "author": "Aristotle",
+    "translator": [
+      "W. A. Pickard-Cambridge"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/topics.html",
+    "sha256": "da86865e6b5a4b82c03f3bef1154e339659d7e1be8f37c9eae385f09edbc39d8",
+    "bytes": 117112,
+    "file": "epub/hist-374.epub",
+    "entries": [
+      [
+        8,
+        "Topics"
+      ]
+    ],
+    "sections": 9
+  },
+  "https://classics.mit.edu/Aristotle/sophist_refut.html": {
+    "title": "Sophistical Refutations",
+    "author": "Aristotle",
+    "translator": [
+      "W. A. Pickard-Cambridge"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/sophist_refut.html",
+    "sha256": "3a41ca3cb1a8f17dd2a70374b061355468a6e2ea1ef5bb270084860d0a611835",
+    "bytes": 43138,
+    "file": "epub/hist-375.epub",
+    "entries": [
+      [
+        8,
+        "Sophistical Refutations"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/physics.html": {
+    "title": "Physics",
+    "author": "Aristotle",
+    "translator": [
+      "R. P. Hardie and R. K. Gaye"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/physics.html",
+    "sha256": "9057f5b355a9abdcc65ff71b0c03329d5c6ada8281a709e761ff1bb29a68d51f",
+    "bytes": 144394,
+    "file": "epub/hist-376.epub",
+    "entries": [
+      [
+        8,
+        "Physics"
+      ]
+    ],
+    "sections": 9
+  },
+  "https://classics.mit.edu/Aristotle/heavens.html": {
+    "title": "On the Heavens",
+    "author": "Aristotle",
+    "translator": [
+      "J. L. Stocks"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/heavens.html",
+    "sha256": "d1a1c2098ba58fb4b68e71f669233bdf30a476fd8bba8fc58cefb8f7bbb734c7",
+    "bytes": 75341,
+    "file": "epub/hist-377.epub",
+    "entries": [
+      [
+        8,
+        "On the Heavens"
+      ]
+    ],
+    "sections": 5
+  },
+  "https://classics.mit.edu/Aristotle/gener_corr.html": {
+    "title": "On Generation and Corruption",
+    "author": "Aristotle",
+    "translator": [
+      "H. H. Joachim"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/gener_corr.html",
+    "sha256": "c78474228d62b1ee36b349be2667a85b7616bc1a8952d7469619e11518877dbd",
+    "bytes": 52417,
+    "file": "epub/hist-378.epub",
+    "entries": [
+      [
+        8,
+        "On Generation and Corruption"
+      ]
+    ],
+    "sections": 3
+  },
+  "https://classics.mit.edu/Aristotle/meteorology.html": {
+    "title": "Meteorology",
+    "author": "Aristotle",
+    "translator": [
+      "E. W. Webster"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/meteorology.html",
+    "sha256": "ac8238527739d64aec41f33caf0629b0378b71fb33d322c1650bfdc2ffe399e7",
+    "bytes": 81285,
+    "file": "epub/hist-379.epub",
+    "entries": [
+      [
+        8,
+        "Meteorology"
+      ]
+    ],
+    "sections": 5
+  },
+  "https://classics.mit.edu/Aristotle/metaphysics.html": {
+    "title": "Metaphysics",
+    "author": "Aristotle",
+    "translator": [
+      "W. D. Ross"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/metaphysics.html",
+    "sha256": "694ded06cfeb8e7272b55cb21a5af4cf5858c91de264cba42c339afeccbd7af9",
+    "bytes": 201512,
+    "file": "epub/hist-380.epub",
+    "entries": [
+      [
+        8,
+        "Metaphysics"
+      ]
+    ],
+    "sections": 15
+  },
+  "https://classics.mit.edu/Aristotle/soul.html": {
+    "title": "On the Soul",
+    "author": "Aristotle",
+    "translator": [
+      "J. A. Smith"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/soul.html",
+    "sha256": "14ea380a6b0374c220cebf93626e2e8bba508f9b62898908134009878991c4b6",
+    "bytes": 62299,
+    "file": "epub/hist-381.epub",
+    "entries": [
+      [
+        8,
+        "On the Soul"
+      ]
+    ],
+    "sections": 4
+  },
+  "https://classics.mit.edu/Aristotle/sense.html": {
+    "title": "On Sense and the Sensible",
+    "author": "Aristotle",
+    "translator": [
+      "J. I. Beare"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/sense.html",
+    "sha256": "3bf10827ef7d269ad66975a6d4dfca8af933c9e2db9209f3e38ddfde2012ad95",
+    "bytes": 28162,
+    "file": "epub/hist-383.epub",
+    "entries": [
+      [
+        8,
+        "On Sense and the Sensible"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/memory.html": {
+    "title": "On Memory and Reminiscence",
+    "author": "Aristotle",
+    "translator": [
+      "J. I. Beare"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/memory.html",
+    "sha256": "4e254010be3707c08cfc4ee5a6e7e9b41cf556bb8f41bb4cdad7684951d65a0a",
+    "bytes": 12112,
+    "file": "epub/hist-384.epub",
+    "entries": [
+      [
+        8,
+        "On Memory and Reminiscence"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/sleep.html": {
+    "title": "On Sleep and Sleeplessness",
+    "author": "Aristotle",
+    "translator": [
+      "J. I. Beare"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/sleep.html",
+    "sha256": "9b64f36f97601eb3ea5aad70d13f1fdb1d901f6b6113bbbca81920986fb0c6c0",
+    "bytes": 11903,
+    "file": "epub/hist-385.epub",
+    "entries": [
+      [
+        8,
+        "On Sleep and Sleeplessness"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/dreams.html": {
+    "title": "On Dreams",
+    "author": "Aristotle",
+    "translator": [
+      "J. I. Beare"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/dreams.html",
+    "sha256": "91bc29cf8c3750b9f3cd614b93ba42ec5d7d6aa899cc66df2f8eb935d3f2ee37",
+    "bytes": 10829,
+    "file": "epub/hist-386.epub",
+    "entries": [
+      [
+        8,
+        "On Dreams"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/prophesying.html": {
+    "title": "On Prophesying by Dreams",
+    "author": "Aristotle",
+    "translator": [
+      "J. I. Beare"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/prophesying.html",
+    "sha256": "f86c18fbfecc5f15a52bfd73fcde1664720234d5983c51dc6fb0e959e8048023",
+    "bytes": 6900,
+    "file": "epub/hist-387.epub",
+    "entries": [
+      [
+        8,
+        "On Prophesying by Dreams"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/longev_short.html": {
+    "title": "On Longevity and Shortness of Life",
+    "author": "Aristotle",
+    "translator": [
+      "G. R. T. Ross"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/longev_short.html",
+    "sha256": "ed7d11e047a52f59f9a6168dcf150e94945e8fcc263f905f77915427a04be8b4",
+    "bytes": 7680,
+    "file": "epub/hist-388.epub",
+    "entries": [
+      [
+        8,
+        "On Longevity and Shortness of Life"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/youth_old.html": {
+    "title": "On Youth and Old Age, On Life and Death, On Breathing",
+    "author": "Aristotle",
+    "translator": [
+      "G. R. T. Ross"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/youth_old.html",
+    "sha256": "9ba2fe3369e761b0eb3e80d704087bde3b29747355dba71921412adcfc64ea56",
+    "bytes": 22575,
+    "file": "epub/hist-389.epub",
+    "entries": [
+      [
+        8,
+        "On Youth and Old Age, On Life and Death, On Breathing"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/parts_animals.html": {
+    "title": "Parts of Animals",
+    "author": "Aristotle",
+    "translator": [
+      "William Ogle"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/parts_animals.html",
+    "sha256": "48fcea88ad0aefbe5fbeda2844af465496886042ad89d34efedd0b7ecc85637a",
+    "bytes": 114156,
+    "file": "epub/hist-395.epub",
+    "entries": [
+      [
+        9,
+        "Parts of Animals"
+      ]
+    ],
+    "sections": 5
+  },
+  "https://classics.mit.edu/Aristotle/motion_animals.html": {
+    "title": "On the Motion of Animals",
+    "author": "Aristotle",
+    "translator": [
+      "A. S. L. Farquharson"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/motion_animals.html",
+    "sha256": "4f0f9cf1b9c90a2e8b36f7d6a12d6bb863f3cd1c8fda441b8be08c6a4eddf1fb",
+    "bytes": 12940,
+    "file": "epub/hist-396.epub",
+    "entries": [
+      [
+        9,
+        "On the Motion of Animals"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/gait_anim.html": {
+    "title": "On the Gait of Animals",
+    "author": "Aristotle",
+    "translator": [
+      "A. S. L. Farquharson"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/gait_anim.html",
+    "sha256": "962a616155c2a4893b11621f97b4d223b9c1c6fa0d1ed63d556c0e7ec1f2b731",
+    "bytes": 16859,
+    "file": "epub/hist-397.epub",
+    "entries": [
+      [
+        9,
+        "On the Gait of Animals"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://classics.mit.edu/Aristotle/rhetoric.html": {
+    "title": "Rhetoric",
+    "author": "Aristotle",
+    "translator": [
+      "W. Rhys Roberts"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Aristotle/rhetoric.html",
+    "sha256": "a8eca7acf87b5f1be67be51207ec23352a66a4a59150d6478681c923f7cf3f9d",
+    "bytes": 137056,
+    "file": "epub/hist-402.epub",
+    "entries": [
+      [
+        9,
+        "Rhetoric"
+      ]
+    ],
+    "sections": 4
+  },
+  "https://classics.mit.edu/Tacitus/annals.html": {
+    "title": "The Annals",
+    "author": "P. Cornelius Tacitus",
+    "translator": [
+      "Alfred John Church and William Jackson Brodribb"
+    ],
+    "rights": "Internet Classics Archive transcription. Text adapted for EPUB with attribution for educational distribution under https://web.mit.edu/classics/Help/permissions.html © Daniel C. Stevenson, Web Atomics.",
+    "language": "en",
+    "identifier": "https://classics.mit.edu/Tacitus/annals.html",
+    "sha256": "ce1a45b25649de0ffed032293465a345e7fa6885756396e333112fcbf0abd3be",
+    "bytes": 364402,
+    "file": "epub/hist-480.epub",
+    "entries": [
+      [
+        15,
+        "The Annals"
+      ]
+    ],
+    "sections": 13
+  },
+  "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml": {
+    "title": "The Suppliants",
+    "author": "Euripides",
+    "translator": [
+      "Edward P. Coleridge"
+    ],
+    "rights": "Perseus Digital Library, Tufts University. TEI adapted to EPUB. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "language": "en",
+    "identifier": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+    "sha256": "955acffc08901b6bd2892f1d6374a71bdc5da637726cb695bb798297204d1fcd",
+    "bytes": 31797,
+    "file": "epub/hist-302.epub",
+    "entries": [
+      [
+        5,
+        "The Suppliants"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0006/tlg010/tlg0006.tlg010.perseus-eng2.xml": {
+    "title": "Ion",
+    "author": "Euripides",
+    "translator": [
+      "Edward P. Coleridge"
+    ],
+    "rights": "Perseus Digital Library, Tufts University. TEI adapted to EPUB. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "language": "en",
+    "identifier": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0006/tlg010/tlg0006.tlg010.perseus-eng2.xml",
+    "sha256": "2c7dbba9254ab6e1cb5ee5606d4124a7beb3cfecdc08a6470a8c9d318fae0547",
+    "bytes": 37067,
+    "file": "epub/hist-304.epub",
+    "entries": [
+      [
+        5,
+        "Ion"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://moderntranslationproject.com/plato/letters/bury/letter-7/": {
+    "title": "The Seventh Letter",
+    "author": "Plato",
+    "translator": [
+      "R. G. Bury"
+    ],
+    "rights": "1929 Loeb translation. Perseus Digital Library text as collated by the Modern Translation Project. Converted to EPUB. CC BY-SA https://creativecommons.org/licenses/by-sa/4.0/",
+    "language": "en",
+    "identifier": "https://moderntranslationproject.com/plato/letters/bury/letter-7/",
+    "sha256": "f93de501606f208787729ec291ea4593a4f343926c948a34443ae02e6680ca98",
+    "bytes": 33869,
+    "file": "epub/hist-365.epub",
+    "entries": [
+      [
+        7,
+        "The Seventh Letter"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://en.wikisource.org/wiki/On_the_Generation_of_Animals": {
+    "title": "On the Generation of Animals",
+    "author": "Aristotle",
+    "translator": [
+      "Arthur Platt"
+    ],
+    "rights": "Wikisource transcription of the early Oxford translation. Adapted for EPUB. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "language": "en",
+    "identifier": "https://en.wikisource.org/wiki/On_the_Generation_of_Animals",
+    "sha256": "b156e3fc33d0c77af43c6d0eb2fabf0204a54982c7c427ef4c86bef6ca02f839",
+    "bytes": 126316,
+    "file": "epub/hist-398.epub",
+    "entries": [
+      [
+        9,
+        "On the Generation of Animals"
+      ]
+    ],
+    "sections": 6
+  },
+  "https://ccel.org/ccel/augustine/doctrine/index.html": {
+    "title": "On Christian Doctrine",
+    "author": "Augustine of Hippo",
+    "translator": [
+      "J. F. Shaw"
+    ],
+    "rights": "Public-domain Christian Classics Ethereal Library transcription. Reformatted for EPUB.",
+    "language": "en",
+    "identifier": "https://ccel.org/ccel/augustine/doctrine/index.html",
+    "sha256": "e5821e75629f157d330f558b27c778cf35467438a53be2d9b61ad43985eea643",
+    "bytes": 139917,
+    "file": "epub/hist-507.epub",
+    "entries": [
+      [
+        18,
+        "On Christian Doctrine"
+      ]
+    ],
+    "sections": 6
+  },
+  "https://github.com/textcreationpartnership/A48884": {
+    "title": "A Letter Concerning Toleration",
+    "author": "John Locke",
+    "translator": [
+      "William Popple"
+    ],
+    "rights": "Text Creation Partnership EEBO-TCP A48884. 1689 translation. CC0. Converted from TEI to EPUB.",
+    "language": "en",
+    "identifier": "https://github.com/textcreationpartnership/A48884",
+    "sha256": "9f118b5a29a341c3c81a7401bf214bab2e4c9ba7aa115d90dd7c700ba43589d0",
+    "bytes": 44264,
+    "file": "epub/hist-702.epub",
+    "entries": [
+      [
+        35,
+        "A Letter Concerning Toleration"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://en.wikisource.org/wiki/The_American_Journal_of_Psychology/Volume_21/The_Origin_and_Development_of_Psychoanalysis": {
+    "title": "The Origin and Development of Psycho-Analysis",
+    "author": "Sigmund Freud",
+    "translator": [
+      "Harry W. Chase"
+    ],
+    "rights": "The American Journal of Psychology, 1910. Wikisource transcription adapted to EPUB. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "language": "en",
+    "identifier": "https://en.wikisource.org/wiki/The_American_Journal_of_Psychology/Volume_21/The_Origin_and_Development_of_Psychoanalysis",
+    "sha256": "fb59f832615bf9c5155ce34567b7bdcce3a35f3a347b866fc897525d06a29369",
+    "bytes": 41588,
+    "file": "epub/hist-857.epub",
+    "entries": [
+      [
+        54,
+        "The Origin and Development of Psycho-Analysis"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://dhspriory.org/kenny/PhilTexts/Pascal/minorworks/10.html": {
+    "title": "Preface to the Treatise on the Vacuum",
+    "author": "Blaise Pascal",
+    "translator": [
+      "O. W. Wight"
+    ],
+    "rights": "The Harvard Classics, vol. 48. Historical English text reformatted for EPUB.",
+    "language": "en",
+    "identifier": "https://dhspriory.org/kenny/PhilTexts/Pascal/minorworks/10.html",
+    "sha256": "f0628060d0e0063aab8db1e27d918646099f6b56d3ef214c16e16d65e6f33cb2",
+    "bytes": 8008,
+    "file": "epub/hist-681.epub",
+    "entries": [
+      [
+        33,
+        "Preface to the Treatise on the Vacuum"
+      ]
+    ],
+    "sections": 2
+  },
+  "https://dhspriory.org/kenny/PhilTexts/Pascal/minorworks/9.html": {
+    "title": "On Geometrical Demonstration",
+    "author": "Blaise Pascal",
+    "translator": [
+      "O. W. Wight"
+    ],
+    "rights": "The Harvard Classics, vol. 48. Historical English text reformatted for EPUB.",
+    "language": "en",
+    "identifier": "https://dhspriory.org/kenny/PhilTexts/Pascal/minorworks/9.html",
+    "sha256": "b8eb72b57ef696858626e589b208bafc45bf25a8870bfa5294f6111ac282241e",
+    "bytes": 25234,
+    "file": "epub/hist-685.epub",
+    "entries": [
+      [
+        33,
+        "On Geometrical Demonstration"
+      ]
+    ],
+    "sections": 3
+  },
+  "https://archive.org/details/worksofarchimede00arch": {
+    "title": "The Works of Archimedes (1897)",
+    "author": "Archimedes",
+    "translator": [
+      "T. L. Heath"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/worksofarchimede00arch",
+    "sha256": "146476e580719fa8388194da7ecbbeb8be23170e00960ff4e8d2858e56a82a7e",
+    "bytes": 25032933,
+    "file": "pdf/heath-archimedes.pdf",
+    "entries": [
+      [
+        11,
+        "On the Sphere and Cylinder"
+      ],
+      [
+        11,
+        "Measurement of a Circle"
+      ],
+      [
+        11,
+        "On Conoids and Spheroids"
+      ],
+      [
+        11,
+        "On Spirals"
+      ],
+      [
+        11,
+        "On the Equilibrium of Planes"
+      ],
+      [
+        11,
+        "The Sand Reckoner"
+      ],
+      [
+        11,
+        "The Quadrature of the Parabola"
+      ],
+      [
+        11,
+        "On Floating Bodies"
+      ],
+      [
+        11,
+        "Book of Lemmas"
+      ]
+    ],
+    "pages": 524
+  },
+  "https://archive.org/details/genuineworksofhi02hippuoft": {
+    "title": "The Genuine Works of Hippocrates, vol. II (1849)",
+    "author": "Hippocrates",
+    "translator": [
+      "Francis Adams"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/genuineworksofhi02hippuoft",
+    "sha256": "edd9f406ad633c722bab0470453af58c114a0295e62475d009f99b4f5aa8b9fe",
+    "bytes": 24574922,
+    "file": "pdf/adams-hippocrates-2.pdf",
+    "entries": [
+      [
+        10,
+        "On the Surgery"
+      ],
+      [
+        10,
+        "On Fractures"
+      ],
+      [
+        10,
+        "On the Articulations"
+      ],
+      [
+        10,
+        "Instruments of Reduction"
+      ],
+      [
+        10,
+        "Aphorisms"
+      ],
+      [
+        10,
+        "On Ulcers"
+      ],
+      [
+        10,
+        "On Fistulae"
+      ],
+      [
+        10,
+        "On Hemorrhoids"
+      ],
+      [
+        10,
+        "On the Sacred Disease"
+      ]
+    ],
+    "pages": 436
+  },
+  "https://archive.org/details/treatiseonconics00apolrich": {
+    "title": "Treatise on Conic Sections (1896)",
+    "author": "Apollonius of Perga",
+    "translator": [
+      "T. L. Heath"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/treatiseonconics00apolrich",
+    "sha256": "b8c059610cfdb28c5a3ca0d397223327d6dce1803a791dc278daf2ff576ed7ad",
+    "bytes": 20397578,
+    "file": "pdf/heath-apollonius.pdf",
+    "entries": [
+      [
+        11,
+        "On Conic Sections"
+      ]
+    ],
+    "pages": 440
+  },
+  "https://zenodo.org/records/6060110": {
+    "title": "Introduction to Arithmetic (1926)",
+    "author": "Nicomachus of Gerasa",
+    "translator": [
+      "Martin Luther D’Ooge"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://zenodo.org/records/6060110",
+    "sha256": "2a07b6bfcc336b1e06d63e31b4adb1f9b82513411eda67ab6a07416677d47b07",
+    "bytes": 27276827,
+    "file": "pdf/dooge-nicomachus.pdf",
+    "entries": [
+      [
+        11,
+        "Introduction to Arithmetic"
+      ]
+    ],
+    "pages": 348
+  },
+  "https://archive.org/details/geometryofrene00desc": {
+    "title": "The Geometry of René Descartes (1925)",
+    "author": "René Descartes",
+    "translator": [
+      "David Eugene Smith and Marcia L. Latham"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/geometryofrene00desc",
+    "sha256": "8afcb34be07835583be4eb612b1a1e11c826affab99641e3326bb0abc011bf59",
+    "bytes": 13712796,
+    "file": "pdf/smith-latham-geometry.pdf",
+    "entries": [
+      [
+        31,
+        "The Geometry"
+      ]
+    ],
+    "pages": 274
+  },
+  "https://archive.org/details/analyticaltheory00fourrich": {
+    "title": "The Analytical Theory of Heat (1878)",
+    "author": "Jean Baptiste Joseph Fourier",
+    "translator": [
+      "Alexander Freeman"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/analyticaltheory00fourrich",
+    "sha256": "8d5c1ba5e453bd246d8ece078a3f2303a6a3d7298cd8d363b77554f3be855b35",
+    "bytes": 37046882,
+    "file": "pdf/freeman-fourier.pdf",
+    "entries": [
+      [
+        45,
+        "Analytical Theory of Heat"
+      ]
+    ],
+    "pages": 508
+  },
+  "https://archive.org/details/cu31924014578979": {
+    "title": "Hegel’s Philosophy of Right (1896)",
+    "author": "Georg Wilhelm Friedrich Hegel",
+    "translator": [
+      "S. W. Dyde"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/cu31924014578979",
+    "sha256": "a56f68309c0674bdb4c3214abfe86ae3458bce56d670825c3c5fcd6faf97da21",
+    "bytes": 8527054,
+    "file": "pdf/dyde-hegel-right.pdf",
+    "entries": [
+      [
+        46,
+        "The Philosophy of Right"
+      ]
+    ],
+    "pages": 410
+  },
+  "https://archive.org/details/lecturesonphilos00hege_0": {
+    "title": "Lectures on the Philosophy of History",
+    "author": "Georg Wilhelm Friedrich Hegel",
+    "translator": [
+      "J. Sibree"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/lecturesonphilos00hege_0",
+    "sha256": "abfebbf6568bf5d0cc086e2ea052bab9904eb75e454380d3fee81db9a0645b83",
+    "bytes": 41690188,
+    "file": "pdf/sibree-hegel-history.pdf",
+    "entries": [
+      [
+        46,
+        "The Philosophy of History"
+      ]
+    ],
+    "pages": 524
+  },
+  "https://archive.org/details/fausttragedy00goetuoft": {
+    "title": "Faust: A Tragedy, Parts I and II",
+    "author": "Johann Wolfgang von Goethe",
+    "translator": [
+      "Bayard Taylor"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/fausttragedy00goetuoft",
+    "sha256": "8ec658f083913f6282d76f1d6cbecbf4aaa363061b7cba4dc9c40939a003c55b",
+    "bytes": 31116039,
+    "file": "pdf/taylor-faust.pdf",
+    "entries": [
+      [
+        47,
+        "Faust"
+      ]
+    ],
+    "pages": 686
+  },
+  "https://oll.libertyfund.org/titles/galilei-dialogues-concerning-two-new-sciences": {
+    "title": "Dialogues Concerning Two New Sciences",
+    "author": "Galileo Galilei",
+    "translator": [
+      "Henry Crew and Alfonso de Salvio"
+    ],
+    "rights": "Historical public-domain English text. Portable Library of Liberty edition.",
+    "language": "en",
+    "identifier": "https://oll.libertyfund.org/titles/galilei-dialogues-concerning-two-new-sciences",
+    "sha256": "985d24be154665792bf6df0145367631f6159ef4f5a5862d36f8babc9370e591",
+    "bytes": 2998650,
+    "file": "epub/oll-galileo.epub",
+    "entries": [
+      [
+        28,
+        "Dialogues Concerning the Two New Sciences"
+      ]
+    ],
+    "sections": 6
+  },
+  "https://oll.libertyfund.org/titles/hastie-the-philosophy-of-law": {
+    "title": "The Philosophy of Law",
+    "author": "Immanuel Kant",
+    "translator": [
+      "William Hastie"
+    ],
+    "rights": "Historical public-domain English text. Portable Library of Liberty edition.",
+    "language": "en",
+    "identifier": "https://oll.libertyfund.org/titles/hastie-the-philosophy-of-law",
+    "sha256": "1b2651272ace2ea073b9feee3256264212ab3d39510717fc1358472b2b135c4c",
+    "bytes": 322360,
+    "file": "epub/oll-kant-law.epub",
+    "entries": [
+      [
+        42,
+        "General Introduction to the Metaphysic of Morals"
+      ],
+      [
+        42,
+        "The Science of Right"
+      ]
+    ],
+    "sections": 6
+  },
+  "https://oll.libertyfund.org/titles/montesquieu-complete-works-vol-1-the-spirit-of-laws": {
+    "title": "The Spirit of the Laws, vol. 1",
+    "author": "Montesquieu",
+    "translator": [
+      "Thomas Nugent"
+    ],
+    "rights": "Historical public-domain English text. Portable Library of Liberty edition.",
+    "language": "en",
+    "identifier": "https://oll.libertyfund.org/titles/montesquieu-complete-works-vol-1-the-spirit-of-laws",
+    "sha256": "a5eadb4c32b54ff474f48ad51fdf819b1f180b5b5994abee087b13c50f66c66d",
+    "bytes": 414011,
+    "file": "epub/oll-montesquieu-1.epub",
+    "entries": [
+      [
+        38,
+        "The Spirit of the Laws"
+      ]
+    ],
+    "sections": 6
+  },
+  "https://oll.libertyfund.org/titles/montesquieu-complete-works-vol-2-the-spirit-of-laws": {
+    "title": "The Spirit of the Laws, vol. 2",
+    "author": "Montesquieu",
+    "translator": [
+      "Thomas Nugent"
+    ],
+    "rights": "Historical public-domain English text. Portable Library of Liberty edition.",
+    "language": "en",
+    "identifier": "https://oll.libertyfund.org/titles/montesquieu-complete-works-vol-2-the-spirit-of-laws",
+    "sha256": "e9a0412cdb284392cfabaf391ccb11e8fe45066fa1610117fab384bfbe2e1fb2",
+    "bytes": 449109,
+    "file": "epub/oll-montesquieu-2.epub",
+    "entries": [
+      [
+        38,
+        "The Spirit of the Laws"
+      ]
+    ],
+    "sections": 6
+  },
+  "https://archive.org/details/thirteenbookseu02heibgoog": {
+    "title": "Euclid’s Elements, Books I–II (1908)",
+    "author": "Euclid",
+    "translator": [
+      "Thomas Heath"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/thirteenbookseu02heibgoog",
+    "sha256": "79dbcba256dd42f928df7375a642da0cc7d2bdf5353ce0967c5f112f988525a9",
+    "bytes": 16777247,
+    "file": "pdf/heath-euclid-1.pdf",
+    "entries": [
+      [
+        11,
+        "The Thirteen Books of Euclid's Elements"
+      ]
+    ],
+    "pages": 449
+  },
+  "https://archive.org/details/thirteenbookseu00heibgoog": {
+    "title": "Euclid’s Elements, Books III–IX (1908)",
+    "author": "Euclid",
+    "translator": [
+      "Thomas Heath"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/thirteenbookseu00heibgoog",
+    "sha256": "eaea6a79a119ecc1545fcef45ba3f920ac246c55fa03fd5e952b94847268890e",
+    "bytes": 8442899,
+    "file": "pdf/heath-euclid-2.pdf",
+    "entries": [
+      [
+        11,
+        "The Thirteen Books of Euclid's Elements"
+      ]
+    ],
+    "pages": 456
+  },
+  "https://archive.org/details/thirteenbookseu03heibgoog": {
+    "title": "Euclid’s Elements, Books X–XIII (1908)",
+    "author": "Euclid",
+    "translator": [
+      "Thomas Heath"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/thirteenbookseu03heibgoog",
+    "sha256": "0facc62275bcd52dc70e01cdd77f7bae98dea96230c0c7fcb18457b53ad8b82e",
+    "bytes": 18456324,
+    "file": "pdf/heath-euclid-3.pdf",
+    "entries": [
+      [
+        11,
+        "The Thirteen Books of Euclid's Elements"
+      ]
+    ],
+    "pages": 570
+  },
+  "https://archive.org/details/summatheologicao0020thom_q5p9": {
+    "title": "Summa Theologica, Supplement QQ 69–86 (1921)",
+    "author": "Thomas Aquinas",
+    "translator": [
+      "Fathers of the English Dominican Province"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/summatheologicao0020thom_q5p9",
+    "sha256": "c5c30f583c1d4581e70a2ef9b09d135cc951a22336957997b5156132a9ea8188",
+    "bytes": 13548141,
+    "file": "pdf/aquinas-supplement-69-86.pdf",
+    "entries": [
+      [
+        20,
+        "Summa Theologica"
+      ]
+    ],
+    "pages": 280
+  },
+  "https://archive.org/details/summatheologicao0000unse_f4n0": {
+    "title": "Summa Theologica, Supplement QQ 87–99 (1922)",
+    "author": "Thomas Aquinas",
+    "translator": [
+      "Fathers of the English Dominican Province"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/summatheologicao0000unse_f4n0",
+    "sha256": "5e375be1b264b1b005997c04b6d64a1e00babc98ed388593d3ef76087c9a390d",
+    "bytes": 13018602,
+    "file": "pdf/aquinas-supplement-87-99.pdf",
+    "entries": [
+      [
+        20,
+        "Summa Theologica"
+      ]
+    ],
+    "pages": 254
+  },
+  "https://archive.org/details/philosophicalwor01desc": {
+    "title": "Rules for the Direction of the Mind (1911)",
+    "author": "René Descartes",
+    "translator": [
+      "Elizabeth S. Haldane and G. R. T. Ross"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/philosophicalwor01desc",
+    "sha256": "873ecfd2abda99c81ad84144d745a1dd3f33d7acf324a10e5b14de5026a68491",
+    "bytes": 6470588,
+    "file": "pdf/haldane-ross-descartes-rules.pdf",
+    "entries": [
+      [
+        31,
+        "Rules for the Direction of the Mind"
+      ]
+    ],
+    "pages": 79
+  },
+  "https://archive.org/details/capitalcritiqueo00marxiala": {
+    "title": "Capital, Volume I (1906)",
+    "author": "Karl Marx",
+    "translator": [
+      "Samuel Moore and Edward Aveling"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/capitalcritiqueo00marxiala",
+    "sha256": "b6f24526e100d2209b7db0c6f3ecdc7ab0d32209b327fa3ef0b5bb26d3294179",
+    "bytes": 49943222,
+    "file": "pdf/moore-aveling-capital-1.pdf",
+    "entries": [
+      [
+        50,
+        "Capital"
+      ]
+    ],
+    "pages": 880
+  },
+  "https://www.gutenberg.org/ebooks/18755": {
+    "title": "Summa Theologica, Part II–II",
+    "author": "Thomas Aquinas",
+    "translator": [
+      "Fathers of the English Dominican Province"
+    ],
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "https://www.gutenberg.org/ebooks/18755",
+    "sha256": "0b05c02b8514ffe23758b435ad8ca0eb9bd82f100d4df3be8a314cdca8435919",
+    "bytes": 1451796,
+    "file": "epub/pg18755.epub",
+    "entries": [
+      [
+        20,
+        "Summa Theologica"
+      ]
+    ],
+    "sections": 26
+  },
+  "https://www.gutenberg.org/ebooks/19950": {
+    "title": "Summa Theologica, Part III",
+    "author": "Thomas Aquinas",
+    "translator": [
+      "Fathers of the English Dominican Province"
+    ],
+    "rights": "Public domain in the USA.",
+    "language": "en",
+    "identifier": "https://www.gutenberg.org/ebooks/19950",
+    "sha256": "fc839abb6d2abd056e089f481325f4e2cead70f084a378ece5dc9348923e1f42",
+    "bytes": 957969,
+    "file": "epub/pg19950.epub",
+    "entries": [
+      [
+        20,
+        "Summa Theologica"
+      ]
+    ],
+    "sections": 18
+  },
+  "https://archive.org/details/freud-1925-cp-5": {
+    "title": "Collected Papers, Volume IV · Four papers on metapsychology (1925)",
+    "author": "Sigmund Freud",
+    "translator": [
+      "Cecil M. Baines"
+    ],
+    "rights": "Historical English edition in the U.S. public domain.",
+    "language": "en",
+    "identifier": "https://archive.org/details/freud-1925-cp-5",
+    "sha256": "63876d24c7ca548184e4d9f0f2755fb2b008f0e923d81bd85e0f935bfd923fd7",
+    "bytes": 61190733,
+    "file": "pdf/baines-freud-metapsychology.pdf",
+    "entries": [
+      [
+        54,
+        "On Narcissism"
+      ],
+      [
+        54,
+        "Instincts and Their Vicissitudes"
+      ],
+      [
+        54,
+        "Repression"
+      ],
+      [
+        54,
+        "The Unconscious"
+      ]
+    ],
+    "pages": 109
   }
 }
