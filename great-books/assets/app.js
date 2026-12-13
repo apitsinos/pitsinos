@@ -127,9 +127,19 @@ function plan(){
  function show(){let y=+$('year').value;$('results').innerHTML=PLAN[y].map(([t,v],j)=>'<div class="row"><label><input type="checkbox" value="'+(18*y+j)+'" '+(done.has(18*y+j)?'checked':'')+'><span>'+pad(j+1)+' · '+esc(t.charAt(0)+t.slice(1).toLowerCase().replace(/\b[ivxl]+\b/g,x=>x.toUpperCase()))+'</span></label>'+(v?'<a href="../index.html?vol='+v+'&status=all">Vol. '+pad(v)+' →</a>':'<small>Supplement</small>')+'</div>').join('');$('progress').textContent=done.size+' of 180 complete'}
  $('year').onchange=show;$('results').onchange=e=>{if(e.target.checked)done.add(+e.target.value);else done.delete(+e.target.value);save('plan',[...done]);$('progress').textContent=done.size+' of 180 complete'};show()
 }
+function savedEdition(row){
+ const book=B[row.edition_id], work=find(row.work_id);
+ if(!book||row.work_id&&!work?.files.includes(row.edition_id))return null;
+ return {title:work?work.b+' · '+book.title:book.bonusTitle||book.title,
+  href:url(row.edition_id,row.work_id)};
+}
 function files(){
  const read=page=='read';
- main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser. Your place is saved on this device.':books().length+' EPUBs from Project Gutenberg, Standard Ebooks and other digital libraries. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
+ main.innerHTML=intro(read?'Reading room':'EPUB downloads',read?'Choose a book to read in your browser.':books().length+' EPUBs from Project Gutenberg, Standard Ebooks and other digital libraries. Multi-work collections appear once. A volume download includes the available files, which can contain additional texts.')+'<div id="last"></div><div class="filters">'+search('Find a book or author')+volumeSelect+'</div><div class="line" id="tools"></div><div id="results"></div></div>';
+ if(read&&readerAccount){
+  $('last').insertAdjacentHTML('beforebegin','<section id="reader-account"></section><section id="reading-shelf" class="reading-shelf"></section>');
+  readerAccount.mount($('reader-account'),$('reading-shelf'),savedEdition);
+ }
  let l=get('last');if(read&&l&&keys.includes(l.k))$('last').innerHTML='<a class="btn solid" href="'+url(l.k,l.id)+'">Resume reading →</a>';
  function show(){let v=$('volume').value,a=books(v).filter(k=>norm(B[k].title+' '+B[k].by+' '+k+' '+D.filter(r=>r.files.includes(k)).map(r=>r.b).join(' ')).includes(norm($('q').value)));
  $('tools').innerHTML='<small>'+a.length+' files</small>'+(!read?zipButton(v):'');$('results').innerHTML=a.map(k=>'<article class="row"><div class="content"><small>'+esc(B[k].by)+' · '+editionSource(k)+translation(k)+' · '+(B[k].bytes/1e6).toFixed(2)+' MB</small><h3>'+esc(B[k].title)+'</h3></div><div class="actions">'+openBtn(k)+epub(k)+'</div></article>').join('')||no}
@@ -205,16 +215,35 @@ async function scan(q){
  if(ticket!==seq)return;$('count').textContent=hits+' matching books'+(fail?' · '+fail+' unavailable':'');$('full').textContent='Search book text';running=false;if(!hits)$('results').innerHTML=no
 }
 async function reader(k){
- let r=find(params.get('work')),b=B[k],id=r?.id||'',pos='position'+k+'-'+id,sz=get('size',21);
+ const requestedWork=find(params.get('work'));
+ let r=requestedWork?.files.includes(k)?requestedWork:null,b=B[k],id=r?.id||'',pos='position'+k+'-'+id,sz=get('size',21);
  main.innerHTML=intro(esc(r?.b||b.bonusTitle||b.title),esc(b.by)+' · '+editionSource(k)+translation(k,r))+'<div class="line"><a href="'+root+(b.bonus?'bonus/index.html':'index.html'+(r?'?vol='+r.v+'&status=all':'?view=catalog'))+'">← Back to '+(b.bonus?'bonus reading':'catalog')+'</a>'+epub(k)+'</div><div class="actions toc"><select id="contents" aria-label="Contents"></select><button id="prev">← Prev</button><button id="next">Next →</button><button id="sm" aria-label="Smaller type">A−</button><button id="lg" aria-label="Larger type">A+</button></div><div class="line"><small id="status">Opening book…</small><button class="ghost" id="start">Start over</button></div><article id="article" class="reader"></article><div class="line"><button id="back">Previous section</button><button id="forward">Next section</button></div></div>';
- let bk=await loadBook(k),idx=0,view=$('article'),toc=$('contents'),ready=false,loadId=0;
+ if(readerAccount){
+  $('article').insertAdjacentHTML('beforebegin','<section id="reader-account"></section><small id="reader-sync-status" role="status"></small>');
+  readerAccount.mount($('reader-account'));
+ }
+ const [bk,remote]=await Promise.all([loadBook(k),readerAccount?.restore(k,id)]);
+ const readingAccount=readerAccount?.identity;
+ let idx=0,view=$('article'),toc=$('contents'),ready=false,loadId=0,userScrollUntil=0;
+ const syncStatus=text=>{const status=$('reader-sync-status');if(status&&status.textContent!==text)status.textContent=text};
+ const sectionLength=()=>Math.max(1,view.getBoundingClientRect().height);
+ function record(loc=idx+'#',intentional=false){
+  if(!ready||readingAccount!==readerAccount?.identity)return;
+  const offset=Math.max(0,scrollY-view.offsetTop+125);
+  if(readerAccount?.signedIn)
+   readerAccount.savePosition(k,id,loc,Math.min(1,offset/sectionLength()),syncStatus,intentional);
+  else{
+   save('last',{k,id});
+   save(pos,[loc,offset]);
+  }
+ }
  toc.innerHTML='<option value="">Contents</option>'+bk.toc.map(([t,p])=>'<option value="'+esc(p)+'">'+esc(t)+'</option>').join('');
  function resize(n){sz=Math.max(15,Math.min(36,sz+n));view.style.fontSize=sz+'px';save('size',sz)}
  resize(0);$('sm').onclick=()=>resize(-2);$('lg').onclick=()=>resize(2);
  const first=r?.editionLocations?.[k]||(r?.files[0]===k?r?.loc:null)||b.start||bk.start||bk.toc[0]?.[1]||'0#';
- async function go(loc,restore=0,initial=false){
+ async function go(loc,restore=0,initial=false,fraction=null){
  let [num,anchor]=loc.split('#'),i=+num;if(!Number.isInteger(i)||i<0||i>=bk.n)return;
- ready=false;let token=++loadId;let content=await bk.section(i);if(token!==loadId)return;idx=i;view.innerHTML=content;
+ ready=false;userScrollUntil=0;let token=++loadId;let content=await bk.section(i);if(token!==loadId)return;idx=i;view.innerHTML=content;
  $('status').textContent='Section '+(idx+1)+' of '+bk.n;
  for(let el of ['prev','back'])$(el).disabled=idx===0;
  for(let el of ['next','forward'])$(el).disabled=idx===bk.n-1;
@@ -224,16 +253,42 @@ async function reader(k){
  let walker=document.createTreeWalker(view,NodeFilter.SHOW_TEXT),n,q=params.get('term').toLowerCase();
  while(n=walker.nextNode()){let ix=n.nodeValue.toLowerCase().indexOf(q);if(ix<0)continue;let range=document.createRange();range.setStart(n,ix);range.setEnd(n,ix+q.length);el=document.createElement('mark');range.surroundContents(el);break}
  }
- if(restore>0)scrollTo(0,view.offsetTop+restore-125);else if(el)el.scrollIntoView();else if(!initial)scrollTo(0,view.offsetTop-120);
- save('last',{k,id});save(pos,[loc,restore]);ready=true
+ if(fraction>0)scrollTo(0,view.offsetTop+sectionLength()*fraction-125);
+ else if(restore>0)scrollTo(0,view.offsetTop+restore-125);
+ else if(el)el.scrollIntoView();
+ else if(!initial||remote?.location)scrollTo(0,view.offsetTop-120);
+ ready=true;
+ if(!initial)record(loc,true);
+ else if(!readerAccount?.signedIn){save('last',{k,id});save(pos,[loc,restore])}
  }
  const error=()=>{$('status').textContent='This section could not open. Download the EPUB to read it.'};
  $('back').onclick=$('prev').onclick=()=>go(idx-1+'#').catch(error);$('forward').onclick=$('next').onclick=()=>go(idx+1+'#').catch(error);
  $('start').onclick=()=>go(first).catch(error);toc.onchange=()=>toc.value&&go(toc.value).catch(error);
  view.onclick=e=>{let a=e.target.closest('a');if(!a)return;e.preventDefault();let h=a.getAttribute('href');if(h)go(h.slice(1)).catch(error)};
- let last=get(pos,[first,0]);if(params.get('at'))last=[params.get('at'),0];
- await go(last[0],last[1],true);
- addEventListener('pagehide',()=>{if(ready)save(pos,[idx+'#',Math.max(0,scrollY-view.offsetTop+125)])})
+ let last=readerAccount?.signedIn?[remote?.location||first,0]:get(pos,[first,0]);
+ const explicit=params.get('at');
+ if(explicit)last=[explicit,0];
+ const initialIndex=Number(last[0].split('#')[0]);
+ if(!Number.isInteger(initialIndex)||initialIndex<0||initialIndex>=bk.n)last=[first,0];
+ await go(last[0],last[1],true,!explicit&&last[0]===remote?.location?remote.section_fraction:null);
+ if(readerAccount?.signedIn)syncStatus(remote?.location?'Resumed synced progress.':'Progress sync is on.');
+ function noteUserScroll(){userScrollUntil=Date.now()+1800}
+ addEventListener('wheel',noteUserScroll,{passive:true});
+ addEventListener('touchmove',noteUserScroll,{passive:true});
+ addEventListener('pointerdown',event=>{
+  if(event.target===document.documentElement)noteUserScroll();
+ },{passive:true});
+ addEventListener('keydown',event=>{
+  if(!event.target.closest?.('input,select,textarea,button,dialog')&&
+   ['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(event.key))noteUserScroll();
+ });
+ addEventListener('scroll',()=>{
+  if(Date.now()<userScrollUntil)record();
+ },{passive:true});
+ addEventListener('pagehide',()=>{
+  if(!readerAccount?.signedIn)record();
+  else readerAccount.flush();
+ })
 }
 function bonus(){
  const titles=keys.filter(k=>B[k].bonus).sort((a,b)=>(B[a].bonusTitle||B[a].title).localeCompare(B[b].bonusTitle||B[b].title));

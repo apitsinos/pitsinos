@@ -106,3 +106,21 @@
     align-content: center;
   }
 }
+
+.reader-account-dialog {
+ width: min(28rem, calc(100% - 2rem));
+ max-height: 90vh;
+ padding: 1.5rem;
+ border: 1px solid currentColor;
+ border-radius: .5rem;
+ background: var(--paper, #fff);
+ color: inherit;
+}
+.reader-account-dialog::backdrop { background: #17272088; }
+.reader-account-dialog label { display: block; margin-block: .75rem; }
+.reader-account-dialog input { display: block; width: 100%; margin-top: .35rem; }
+.reader-account-dialog [hidden] { display: none; }
+.reader-account-dialog form[method="dialog"] { margin-top: 1rem; }
+.reading-shelf { margin-block: 1rem 1.5rem; }
+.reading-shelf li { margin-block: .35rem; }
+#reader-sync-status { display: block; margin-block: .5rem; }

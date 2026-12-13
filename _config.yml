@@ -13,3 +13,5 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - theme-source
+  - supabase
+  - READER-ACCOUNTS.md
