@@ -6010,6 +6010,10 @@
     "entries": [
       [
         33,
+        "Preface to the Treatise on the Vacuum"
+      ],
+      [
+        33,
         "New Experiments Concerning the Vacuum"
       ],
       [
@@ -6019,6 +6023,10 @@
       [
         33,
         "Treatises on the Equilibrium of Liquids and on the Weight of the Mass of the Air"
+      ],
+      [
+        33,
+        "On Geometrical Demonstration"
       ],
       [
         33,
@@ -6049,5 +6057,233 @@
       ]
     ],
     "pages": 270
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_05-aeschylus_sophocles_euripides_aristophanes.pdf#page=7": {
+    "title": "The Plays of Aeschylus",
+    "author": "Aeschylus",
+    "translator": [
+      "G. M. Cookson"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_05-aeschylus_sophocles_euripides_aristophanes.pdf#page=7",
+    "sha256": "543e9df42ca88dc89f207c016171961aa3ea7b1b28c79b7742e41488e857e586",
+    "bytes": 6512213,
+    "file": "pdf/series-aeschylus.pdf",
+    "entries": [
+      [
+        5,
+        "The Suppliant Maidens"
+      ],
+      [
+        5,
+        "The Persians"
+      ],
+      [
+        5,
+        "Seven Against Thebes"
+      ],
+      [
+        5,
+        "Prometheus Bound"
+      ],
+      [
+        5,
+        "Agamemnon"
+      ],
+      [
+        5,
+        "Choephoroe"
+      ],
+      [
+        5,
+        "The Eumenides"
+      ]
+    ],
+    "pages": 101
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_05-aeschylus_sophocles_euripides_aristophanes.pdf#page=105": {
+    "title": "The Plays of Sophocles",
+    "author": "Sophocles",
+    "translator": [
+      "Sir Richard C. Jebb"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_05-aeschylus_sophocles_euripides_aristophanes.pdf#page=105",
+    "sha256": "d9a037171f57cddf9da2678a3bbeca16033e25f87c22e79c4cddf567a6270c66",
+    "bytes": 7877325,
+    "file": "pdf/series-sophocles.pdf",
+    "entries": [
+      [
+        5,
+        "Oedipus the King"
+      ],
+      [
+        5,
+        "Oedipus at Colonus"
+      ],
+      [
+        5,
+        "Antigone"
+      ],
+      [
+        5,
+        "Ajax"
+      ],
+      [
+        5,
+        "Electra"
+      ],
+      [
+        5,
+        "The Trachiniae"
+      ],
+      [
+        5,
+        "Philoctetes"
+      ]
+    ],
+    "pages": 107
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_05-aeschylus_sophocles_euripides_aristophanes.pdf#page=209": {
+    "title": "The Plays of Euripides",
+    "author": "Euripides",
+    "translator": [
+      "Edward P. Coleridge"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_05-aeschylus_sophocles_euripides_aristophanes.pdf#page=209",
+    "sha256": "02eddf36ad666c03cfd3eddbf38f5d19a1f9430c9a26de5a2cdd964108fffee6",
+    "bytes": 20287686,
+    "file": "pdf/series-euripides.pdf",
+    "entries": [
+      [
+        5,
+        "Rhesus"
+      ],
+      [
+        5,
+        "Medea"
+      ],
+      [
+        5,
+        "Hippolytus"
+      ],
+      [
+        5,
+        "Alcestis"
+      ],
+      [
+        5,
+        "Heracleidae"
+      ],
+      [
+        5,
+        "The Trojan Women"
+      ],
+      [
+        5,
+        "Helen"
+      ],
+      [
+        5,
+        "Andromache"
+      ],
+      [
+        5,
+        "Electra"
+      ],
+      [
+        5,
+        "Bacchantes"
+      ],
+      [
+        5,
+        "Hecuba"
+      ],
+      [
+        5,
+        "Heracles Mad"
+      ],
+      [
+        5,
+        "The Phoenician Women"
+      ],
+      [
+        5,
+        "Orestes"
+      ],
+      [
+        5,
+        "Iphigenia in Tauris"
+      ],
+      [
+        5,
+        "Iphigenia in Aulis"
+      ],
+      [
+        5,
+        "Cyclops"
+      ]
+    ],
+    "pages": 255
+  },
+  "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_05-aeschylus_sophocles_euripides_aristophanes.pdf#page=461": {
+    "title": "The Plays of Aristophanes",
+    "author": "Aristophanes",
+    "translator": [
+      "Benjamin Bickley Rogers"
+    ],
+    "language": "en",
+    "identifier": "https://www.survivorlibrary.com/library/encyclopedia_britannica_great_books_of_the_western_world-vol_05-aeschylus_sophocles_euripides_aristophanes.pdf#page=461",
+    "sha256": "f8eca0dce23a7ba553fe77efe01ef61850763a15000e6f248205d214048024ea",
+    "bytes": 13339355,
+    "file": "pdf/series-aristophanes.pdf",
+    "entries": [
+      [
+        5,
+        "The Acharnians"
+      ],
+      [
+        5,
+        "The Knights"
+      ],
+      [
+        5,
+        "The Clouds"
+      ],
+      [
+        5,
+        "The Wasps"
+      ],
+      [
+        5,
+        "Peace"
+      ],
+      [
+        5,
+        "The Birds"
+      ],
+      [
+        5,
+        "The Frogs"
+      ],
+      [
+        5,
+        "Lysistrata"
+      ],
+      [
+        5,
+        "Thesmophoriazusae"
+      ],
+      [
+        5,
+        "Ecclesiazousae"
+      ],
+      [
+        5,
+        "Plutus"
+      ]
+    ],
+    "pages": 205
   }
 }
