@@ -103,7 +103,7 @@ document.addEventListener('click',async e=>{
  if(location.protocol==='file:'){alert('The extracted epub folder contains all files. ZIP creation is available on the hosted site.');return}
  b.disabled=true;
  try{let zip=new JSZip();for(let [i,k] of ks.entries()){b.textContent='Packing '+(i+1)+' / '+ks.length;let res=await fetch(root+B[k].file);if(!res.ok)throw Error();let data=await res.arrayBuffer();if(data.byteLength!==B[k].bytes)throw Error();zip.file(B[k].file.split('/')[1],data)}
- let href=URL.createObjectURL(await zip.generateAsync({type:'blob',compression:'STORE'}));let a=document.createElement('a');a.href=href;a.download='Pitsinos-'+(v?'Vol-'+v:'Library')+'.zip';a.click();setTimeout(()=>URL.revokeObjectURL(href),60000)
+ let href=URL.createObjectURL(await zip.generateAsync({type:'blob',compression:'STORE'}));let a=document.createElement('a');a.href=href;a.download='Great-Books-Library'+(v?'-Vol-'+v:'')+'.zip';a.click();setTimeout(()=>URL.revokeObjectURL(href),60000)
  }catch{alert('Could not package all files. Try a smaller volume or download each EPUB separately.')}finally{b.disabled=false;b.textContent=old}
 });
 function ideas(){
